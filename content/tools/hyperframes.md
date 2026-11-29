@@ -1,22 +1,26 @@
 ---
 name: HyperFrames
 url: 'https://github.com/heygen-com/hyperframes'
-category: 'Prompts, Art & Video'
+category: Agentes & Protocolo MCP
 conjunto: recursos
 tags:
   - html
   - video
   - render
+  - hyperframes
+  - agent-skills
+  - codex
 status: to_try
 date_added: '2026-11-23'
 created_at: '2026-11-23T04:20:19.918Z'
-updated_at: '2026-11-27T04:14:38.470Z'
+updated_at: '2026-11-29T04:16:31.701Z'
 source_tweet: 'https://x.com/flxrnc/status/2124231511499026436'
 source_tweets:
   - 'https://x.com/flxrnc/status/2124231511499026436'
   - 'https://x.com/0xAlhimik/status/2125965707842322630'
-author: Alhimik
-author_handle: 0xAlhimik
+  - 'https://x.com/Yarad_ai/status/2126411485404332200'
+author: Yarad
+author_handle: Yarad_ai
 entry_type: tool
 company: Florence
 classified_by: Importado del vault

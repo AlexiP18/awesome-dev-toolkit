@@ -2,6 +2,7 @@
 name: CLI-Anything Hub
 url: 'https://clianything.cc/'
 category: Agentes & Protocolo MCP
+conjunto: recursos
 tags:
   - ai
   - agents
@@ -9,15 +10,21 @@ tags:
   - registry
   - package-manager
   - open-source
+  - agentes
+  - automatizacion
 status: to_try
 date_added: '2026-11-03'
 created_at: '2026-11-03T17:41:34.288Z'
+updated_at: '2026-11-29T04:16:32.401Z'
 source_tweet: 'https://x.com/csaba_kissi/status/2112068533924626841'
+source_tweets:
+  - 'https://x.com/csaba_kissi/status/2112068533924626841'
+  - 'https://x.com/csaba_kissi/status/2126628459736940603'
 author: Csaba Kissi
 author_handle: csaba_kissi
 entry_type: tool
-classified_by: Google Gemini (Flash)
-conjunto: recursos
+company: Csaba Kissi
+classified_by: Importado del vault
 ---
 # CLI-Anything Hub
 

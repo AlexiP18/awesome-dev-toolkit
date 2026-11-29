@@ -9,12 +9,19 @@ tags:
   - planificacion
   - tokens
   - shadcn
+  - auditoria-codigo
+  - ia
+  - open-source
 status: to_try
 date_added: '2026-11-18'
 created_at: '2026-11-18T04:20:53.958Z'
+updated_at: '2026-11-29T04:16:32.354Z'
 source_tweet: 'https://x.com/doodi_dev/status/2121456841767235997'
-author: 두디 Doodi
-author_handle: doodi_dev
+source_tweets:
+  - 'https://x.com/doodi_dev/status/2121456841767235997'
+  - 'https://x.com/csaba_kissi/status/2126628459736940603'
+author: Csaba Kissi
+author_handle: csaba_kissi
 entry_type: tool
 company: 두디 Doodi
 classified_by: Importado del vault
