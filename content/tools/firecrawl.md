@@ -3,7 +3,7 @@ name: Firecrawl
 url: 'https://github.com/firecrawl/firecrawl'
 website_url: 'https://firecrawl.dev/'
 category: Backend & APIs
-conjunto: recursos
+conjunto: producto
 tags:
   - web-scraping
   - crawler
@@ -11,18 +11,21 @@ tags:
   - llm
   - data-extraction
   - rag
+  - api
+  - free-tier
 stars: 199183
 status: to_try
 date_added: '2026-11-06'
 created_at: '2026-11-06T17:51:34.455Z'
-updated_at: '2026-11-26T04:17:17.139Z'
+updated_at: '2026-11-30T04:12:08.648Z'
 source_tweet: 'https://x.com/katsudev/status/2077021776412897641'
 source_tweets:
   - 'https://x.com/katsudev/status/2077021776412897641'
   - 'https://x.com/Lucy_love_AI/status/2125396894784561159'
-author: 露西的百宝箱
-author_handle: Lucy_love_AI
-entry_type: tool
+  - 'https://x.com/calbuldelis69/status/2127024541482582417'
+author: 0xYAS
+author_handle: calbuldelis69
+entry_type: product_showcase
 company: Firecrawl
 classified_by: Importado del vault
 ---

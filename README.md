@@ -2,8 +2,8 @@
 
 > Colección curada en **3 apartados esenciales** (Herramientas, Consejos Técnicos y Trabajo Remoto/Freelance) y clasificada por **Conjuntos** (📦 Recursos, 💡 Inspiración, 🚀 Producto y 🧠 Consejos) descubiertos en **X/Twitter**, sincronizados automáticamente con notas individuales de **Obsidian** y un catálogo interactivo con IA.
 
-[![Herramientas](https://img.shields.io/badge/🛠️_Herramientas-909-blue?style=for-the-badge)]()
-[![Consejos](https://img.shields.io/badge/💡_Consejos-20-8E75C2?style=for-the-badge)]()
+[![Herramientas](https://img.shields.io/badge/🛠️_Herramientas-917-blue?style=for-the-badge)]()
+[![Consejos](https://img.shields.io/badge/💡_Consejos-22-8E75C2?style=for-the-badge)]()
 [![Trabajo Remoto](https://img.shields.io/badge/💼_Trabajo_Remoto-61-0284C7?style=for-the-badge)]()
 [![Obsidian Ready](https://img.shields.io/badge/Obsidian-Segundo_Cerebro-7C3AED?style=for-the-badge&logo=obsidian)]()
 
@@ -11,13 +11,13 @@
 
 ## 📑 Los 3 Apartados del Toolkit
 
-- [🛠️ Apartado 1: Herramientas de Desarrollo](#-apartado-1-herramientas--repositorios-de-software-909) (909)
-- [💡 Apartado 2: Consejos Técnicos & Buenas Prácticas](#-apartado-2-consejos-técnicos--buenas-prácticas-20) (20)
+- [🛠️ Apartado 1: Herramientas de Desarrollo](#-apartado-1-herramientas--repositorios-de-software-917) (917)
+- [💡 Apartado 2: Consejos Técnicos & Buenas Prácticas](#-apartado-2-consejos-técnicos--buenas-prácticas-22) (22)
 - [💼 Apartado 3: Trabajo Remoto & Freelance](#-apartado-3-trabajo-remoto--oportunidades-freelance-61) (61)
 
 ---
 
-## 🛠️ Apartado 1: Herramientas & Repositorios de Software (909)
+## 🛠️ Apartado 1: Herramientas & Repositorios de Software (917)
 
 > Bibliotecas, utilidades CLI, herramientas de desarrollo, devtools, productos técnicos y hardware guardados desde X.
 
@@ -991,7 +991,10 @@
 - **[taste-skill](https://github.com/Leonxlnx/taste-skill)** `📦 Recursos` (`🏢 Sujay.`) ⭐ **102,562** [🌐 Web](https://tasteskill.dev/) [𝕏 Tweet](https://x.com/Fluyeporlaweb/status/1987654321098765432) `🟡 Por probar`  
   Herramienta que dota a los agentes de código de habilidades de dirección de arte, permitiéndoles diseñar interfaces web con un estilo más humano y referencias reales, evitando el aspecto genérico generado por la IA. [📝 Ver ficha](content/tools/taste-skill.md) `#agent-skills` `#ai-agents` `#anti-slop` `#claude-code` `#codex` `#cursor` `#design-system` `#frontend` `#landing-page` `#ui-design` `#web-design` `#design` `#code-generation` `#diseno` `#motion` `#estilo` `#agent-skill` `#ui`
 
-### ⚙️ Backend & APIs (37)
+### ⚙️ Backend & APIs (38)
+
+- **[You.com API](https://you.com/platform)** `🚀 Producto` (`🏢 0xYAS`) [🌐 Web](https://you.com/pricing) [𝕏 Tweet](https://x.com/calbuldelis69/status/2127024541482582417) `🟡 Por probar`  
+  API de búsqueda web para agentes con $100 en créditos sin tarjeta y un MCP gratuito de 100 búsquedas al día. [📝 Ver ficha](content/tools/youcom-api.md) `#web-search` `#api` `#mcp` `#free-credits`
 
 - **[Modular Monolith with DDD](https://github.com/kgrzybek/modular-monolith-with-ddd)** `📦 Recursos` (`🏢 sadkat`) [𝕏 Tweet](https://x.com/sadkatwt/status/2126559895600480538) `🟡 Por probar`  
   Repositorio de referencia de un monolito modular aplicando Domain-Driven Design. [📝 Ver ficha](content/tools/modular-monolith-with-ddd.md) `#ddd` `#monolito-modular` `#arquitectura`
@@ -1077,8 +1080,8 @@
 - **[Sent](https://www.sent.dm/)** `🚀 Producto` (`🏢 Sent`) [𝕏 Tweet](https://x.com/BardhylBytyqi/status/2118838961602748834) `🟡 Por probar`  
   API de envío de SMS a precio muy bajo pensada para integrar notificaciones, verificación de teléfono y alertas transaccionales desde el backend de cualquier aplicación. [📝 Ver ficha](content/tools/sent.md) `#sms` `#api` `#notificaciones` `#backend`
 
-- **[Firecrawl](https://github.com/firecrawl/firecrawl)** `📦 Recursos` (`🏢 Firecrawl`) ⭐ **199,183** [🌐 Web](https://firecrawl.dev/) [𝕏 Tweet](https://x.com/katsudev/status/2077021776412897641) `🟡 Por probar`  
-  API y librería de crawling que convierte cualquier web en texto limpio en markdown listo para alimentar a tus agentes de IA y pipelines RAG. [📝 Ver ficha](content/tools/firecrawl.md) `#web-scraping` `#crawler` `#markdown` `#llm` `#data-extraction` `#rag`
+- **[Firecrawl](https://github.com/firecrawl/firecrawl)** `🚀 Producto` (`🏢 Firecrawl`) ⭐ **199,183** [🌐 Web](https://firecrawl.dev/) [𝕏 Tweet](https://x.com/katsudev/status/2077021776412897641) `🟡 Por probar`  
+  API y librería de crawling que convierte cualquier web en texto limpio en markdown listo para alimentar a tus agentes de IA y pipelines RAG. [📝 Ver ficha](content/tools/firecrawl.md) `#web-scraping` `#crawler` `#markdown` `#llm` `#data-extraction` `#rag` `#api` `#free-tier`
 
 - **[API Finder](https://apifinder.io/)** `📦 Recursos` (`👤 Csaba Kissi`) [𝕏 Tweet](https://x.com/csaba_kissi/status/2077648980528295956) `🟡 Por probar`  
   Directorio navegable de APIs públicas organizadas por categoría que detalla autenticación, soporte CORS y modelo de precios de cada endpoint. [📝 Ver ficha](content/tools/api-finder.md) `#apis` `#directory` `#public-apis` `#cors` `#backend`
@@ -1175,7 +1178,25 @@
 - **[Sevalla.com Hosting](https://sevalla.com/)** `🚀 Producto` (`🏢 Csaba Kissi`) [𝕏 Tweet](https://x.com/csaba_kissi/status/2112068533924626841) `🟡 Por probar`  
   Un servicio de hosting full-stack que soporta múltiples lenguajes de programación como PHP, JavaScript, Go y Python, ideal para desplegar aplicaciones completas. [📝 Ver ficha](content/tools/sevallacom-hosting.md) `#deploy` `#cloud` `#infraestructura` `#hosting` `#full-stack` `#php` `#javascript` `#go` `#python` `#backend` `#paas`
 
-### 🤖 AI & Machine Learning (113)
+### 🤖 AI & Machine Learning (119)
+
+- **[Cohere (trial key)](https://cohere.com/pricing)** `🚀 Producto` (`🏢 0xYAS`) [🌐 Web](https://docs.cohere.com/docs/rate-limits) [𝕏 Tweet](https://x.com/calbuldelis69/status/2127024541482582417) `🟡 Por probar`  
+  API de modelos de lenguaje con trial key gratuita al registrarse, pensada solo para evaluación. [📝 Ver ficha](content/tools/cohere-trial-key.md) `#llm` `#api` `#free-tier` `#cohere`
+
+- **[Openference](https://openference.com/free-ai-api)** `🚀 Producto` (`🏢 0xYAS`) [𝕏 Tweet](https://x.com/calbuldelis69/status/2127024541482582417) `🟡 Por probar`  
+  Proveedor de API compatible con OpenAI con modelos gratuitos temporales (GLM 5.3 Flash, DeepSeek V4.1 Flash 1017 y OFL 26B). [📝 Ver ficha](content/tools/openference.md) `#llm` `#free-tier` `#openai-compatible` `#streaming`
+
+- **[NVIDIA NIM](https://build.nvidia.com/)** `🚀 Producto` (`🏢 0xYAS`) [🌐 Web](https://docs.api.nvidia.com/nim/docs/run-anywhere) [𝕏 Tweet](https://x.com/calbuldelis69/status/2127024541482582417) `🟡 Por probar`  
+  Endpoints de inferencia alojados en GPUs NVIDIA (DGX Cloud), gratis para prototipar al unirse al NVIDIA Developer Program. [📝 Ver ficha](content/tools/nvidia-nim.md) `#nvidia` `#inferencia` `#llm` `#gpu`
+
+- **[SambaNova SambaCloud](https://cloud.sambanova.ai/dashboard)** `🚀 Producto` (`🏢 0xYAS`) [🌐 Web](https://docs.sambanova.ai/docs/en/models/rate-limits) [𝕏 Tweet](https://x.com/calbuldelis69/status/2127024541482582417) `🟡 Por probar`  
+  Nube de inferencia con free tier mientras no registres tarjeta, con gpt-oss-120b y Gemma 4 31B vía API compatible con OpenAI. [📝 Ver ficha](content/tools/sambanova-sambacloud.md) `#llm` `#free-tier` `#openai-compatible` `#inferencia`
+
+- **[Groq (plan Free)](https://console.groq.com/settings/billing/plans)** `🚀 Producto` (`🏢 0xYAS`) [🌐 Web](https://console.groq.com/docs/rate-limits) [𝕏 Tweet](https://x.com/calbuldelis69/status/2127024541482582417) `🟡 Por probar`  
+  API de inferencia muy rápida con plan gratuito que incluye gpt-oss-120b, gpt-oss-20b, Qwen 3.8 27B y Whisper. [📝 Ver ficha](content/tools/groq-plan-free.md) `#llm` `#free-tier` `#inferencia` `#whisper`
+
+- **[Runcrate (inferencia gratuita)](https://runcrate.ai/inference/free)** `🚀 Producto` (`🏢 0xYAS`) [𝕏 Tweet](https://x.com/calbuldelis69/status/2127024541482582417) `🟡 Por probar`  
+  Servicio de inferencia con modelos abiertos gratis (DeepSeek V4.1 Flash, GLM 5.3, gpt-oss 120B, Qwen3.8 Flash) mediante endpoint compatible con OpenAI, ideal para conectar a agentes de código. [📝 Ver ficha](content/tools/runcrate-inferencia-gratuita.md) `#llm` `#free-tier` `#openai-compatible` `#inferencia`
 
 - **[AXTAPI](https://axtapi.com/)** `🚀 Producto` (`🏢 Alan`) [𝕏 Tweet](https://x.com/alannnfx/status/2125822966042866069) `🟡 Por probar`  
   Servicio de API para modelos de IA que regala 3 USD de crédito al registrarse, sin tarjeta. [📝 Ver ficha](content/tools/axtapi.md) `#api` `#llm` `#creditos`
@@ -1516,7 +1537,10 @@
 - **[Cursor Plugins](https://github.com/cursor/plugins)** `🧠 Consejos` (`🏢 Cursor`) (`💰 Gratis`) ⭐ **15,035** [𝕏 Tweet](https://x.com/csaba_kissi/status/2116071103206724053) `🟡 Por probar`  
   Colección de plugins de codificación asistida por IA para la plataforma Cursor, diseñados para mejorar la productividad del desarrollador con funcionalidades inteligentes. [📝 Ver ficha](content/tools/cursor-plugins.md) `#ai` `#coding` `#plugins` `#ia` `#desarrollo` `#typescript` `#gratis`
 
-### 🤖 Agentes & Protocolo MCP (91)
+### 🤖 Agentes & Protocolo MCP (92)
+
+- **[Clipy](https://github.com/clipy-recorder/clipy)** `📦 Recursos` (`🏢 Erick`) [𝕏 Tweet](https://x.com/ErickSky/status/2127187646174888383) `🟡 Por probar`  
+  Herramienta open source para grabar la pantalla mientras explicas un bug en voz alta y pasárselo a un agente de código como Claude con transcripción, momentos clave y capturas. [📝 Ver ficha](content/tools/clipy.md) `#claude-code` `#screen-recording` `#debugging` `#agentes-ia`
 
 - **[Addy's Agent Skills](https://skills.addy.ie/)** `🧠 Consejos` (`🏢 Csaba Kissi`) [𝕏 Tweet](https://x.com/csaba_kissi/status/2126628459736940603) `🟡 Por probar`  
   Sitio con 25 skills gratuitas para agentes de código. [📝 Ver ficha](content/tools/addys-agent-skills.md) `#agent-skills` `#coding-agents`
@@ -1666,7 +1690,7 @@
   Agente de programación que por tiempo limitado incluye DeepSeek V4.1 Flash gratis dentro de la propia herramienta. [📝 Ver ficha](content/tools/opencode.md) `#coding-agent` `#deepseek` `#free-tier`
 
 - **[Nod](https://github.com/n8n-io/nod)** `📦 Recursos` (`🏢 두디 Doodi`) [𝕏 Tweet](https://x.com/doodi_dev/status/2121487040109777033) `🟡 Por probar`  
-  Asistente personal de IA open source del equipo de n8n, con su propio ordenador y navegador, que corre en tu máquina con el modelo que elijas. [📝 Ver ficha](content/tools/nod.md) `#agentes-ia` `#asistente-personal` `#local-first` `#n8n` `#open-source`
+  Asistente personal de IA open source del equipo de n8n, con su propio ordenador y navegador, que corre en tu máquina con el modelo que elijas. [📝 Ver ficha](content/tools/nod.md) `#agentes-ia` `#asistente-personal` `#local-first` `#n8n` `#open-source` `#computer-use`
 
 - **[Open Code Review](https://x.com/josesilesdata/status/2122013045626933360)** `📦 Recursos` (`🏢 José Siles | AI | Data`) [𝕏 Tweet](https://x.com/josesilesdata/status/2122013045626933360) `🟡 Por probar`  
   Revisor de código con IA liberado como open source por Alibaba, compatible con Claude Code, Codex y Cursor; el enlace al repo no venía en el tuit (estaba en los comentarios), por eso se guarda el permalink. [📝 Ver ficha](content/tools/open-code-review.md) `#code-review` `#ia` `#npm` `#claude-code` `#seguridad`
@@ -2778,7 +2802,7 @@
 
 ---
 
-## 💡 Apartado 2: Consejos Técnicos & Buenas Prácticas (20)
+## 💡 Apartado 2: Consejos Técnicos & Buenas Prácticas (22)
 
 > Trucos prácticos, comandos, snippets de código y lecciones de arquitectura e ingeniería de software.
 
@@ -2787,7 +2811,10 @@
 - **[8 skills de diseño para agentes de IA (lista de @wuyi_ai)](https://x.com/wuyi_ai/status/2123315336762228981)** `🧠 Consejos` (`🏢 五一同学`) [𝕏 Tweet](https://x.com/wuyi_ai/status/2123315336762228981) `🟡 Por probar`  
   Lista de ocho skills de diseño para que los agentes de código generen interfaces con mejor criterio visual; el tuit no trae enlaces, solo nombres y estrellas. [📝 Ver ficha](content/tips/8-skills-de-diseo-para-agentes-de-ia-lista-de-wuyi-ai.md) `#agent-skills` `#diseno` `#ui` `#claude-code`
 
-### ⚙️ Backend & APIs (2)
+### ⚙️ Backend & APIs (3)
+
+- **[System design en 5 páginas](https://twitter.com/vineerpasam/status/2126650898353197156)** `🧠 Consejos` (`🏢 santi`) [𝕏 Tweet](https://x.com/santtiagom_/status/2126795599127449919) `🟡 Por probar`  
+  Resumen de system design en 5 páginas (compartido por @vineerpasam y comentado por @santtiagom_) con los conceptos clave para entrevistas y para diseñar sistemas a escala. [📝 Ver ficha](content/tips/system-design-en-5-pginas.md) `#system-design` `#escalabilidad` `#caching` `#bases-de-datos` `#colas`
 
 - **[10 arquitecturas backend que todo ingeniero debería conocer](https://x.com/sadkatwt/status/2126559895600480538)** `🧠 Consejos` (`🏢 sadkat`) [𝕏 Tweet](https://x.com/sadkatwt/status/2126559895600480538) `🟡 Por probar`  
   Guía resumida de 10 arquitecturas backend (monolito, monolito modular, microservicios, eventos, serverless, capas, hexagonal, clean, CQRS y event sourcing) con cuándo usar cada una. [📝 Ver ficha](content/tips/10-arquitecturas-backend-que-todo-ingeniero-debera-conocer.md) `#arquitectura` `#backend` `#microservicios` `#system-design`
@@ -2827,7 +2854,10 @@
 - **[Gemini Pro gratis 3 meses vía certificados de Google](https://grow.google/certificates)** `🧠 Consejos` (`🏢 Mikasa`) [𝕏 Tweet](https://x.com/ishuverse0/status/2124535738817798261) `🟡 Por probar`  
   Truco para obtener 3 meses de Gemini Pro gratis inscribiéndose en un certificado profesional de Google en Coursera, sin carnet de estudiante. [📝 Ver ficha](content/tips/gemini-pro-gratis-3-meses-va-certificados-de-google.md) `#gemini` `#google` `#coursera` `#promocion`
 
-### 📚 Documentation & Resources (6)
+### 📚 Documentation & Resources (7)
+
+- **[Curso completo de Claude para automatizar tareas (@arceyul)](https://twitter.com/i/status/2127050351904010484)** `🧠 Consejos` (`🏢 Erick`) [𝕏 Tweet](https://x.com/ErickSky/status/2127053796467499278) `🟡 Por probar`  
+  Curso en video, compartido en X por @arceyul, que enseña a usar Claude para automatizar tareas repetitivas del día a día. [📝 Ver ficha](content/tips/curso-completo-de-claude-para-automatizar-tareas-arceyul.md) `#claude` `#automatizacion` `#curso` `#ia`
 
 - **[9 repos gratuitos de GitHub para aprender IA (video)](https://x.com/eeelistar/status/2126606867539300814)** `🧠 Consejos` (`🏢 Elisa`) [𝕏 Tweet](https://x.com/eeelistar/status/2126606867539300814) `🟡 Por probar`  
   Video que repasa 9 repositorios gratuitos para aprender IA; el tuit no trae enlaces a los repos. [📝 Ver ficha](content/tips/9-repos-gratuitos-de-github-para-aprender-ia-video.md) `#ia` `#github` `#aprendizaje`

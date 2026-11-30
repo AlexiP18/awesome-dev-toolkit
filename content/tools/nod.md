@@ -9,12 +9,17 @@ tags:
   - local-first
   - n8n
   - open-source
+  - computer-use
 status: to_try
 date_added: '2026-11-18'
 created_at: '2026-11-18T04:20:52.285Z'
+updated_at: '2026-11-30T04:12:08.261Z'
 source_tweet: 'https://x.com/doodi_dev/status/2121487040109777033'
-author: 두디 Doodi
-author_handle: doodi_dev
+source_tweets:
+  - 'https://x.com/doodi_dev/status/2121487040109777033'
+  - 'https://x.com/marcusyul/status/2127143368593678400'
+author: marcus
+author_handle: marcusyul
 entry_type: tool
 company: 두디 Doodi
 classified_by: Importado del vault
