@@ -330,3 +330,67 @@ test('import no trata skills.sh como la landing de un repo ajeno llamado skills'
     fs.rmSync(dir, { recursive: true, force: true });
   }
 });
+
+test('import manda a revisión manual los ítems con tag revisar y la URL del tuit', () => {
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'vault-import-revisar-'));
+  const previous = process.env.CONTENT_DIR;
+  process.env.CONTENT_DIR = dir;
+  try {
+    const tweet = 'https://x.com/leonParkercoder/status/2127254644657365124';
+    const stats = importVaultBatch([
+      bookmark({
+        tweet_id: '2127254644657365124',
+        author_name: 'leon Parker',
+        author_handle: 'leonParkercoder',
+        items: [
+          {
+            name: 'iFixAi',
+            url: tweet,
+            website_url: null,
+            category: 'AI & Machine Learning',
+            conjunto: 'recursos',
+            tags: ['ia', 'revisar'],
+            summary: 'Enlace truncado.',
+            highlights: ['Revisar'],
+            entry_type: 'tool',
+          },
+          {
+            name: 'public-apis',
+            url: tweet,
+            website_url: null,
+            category: 'Backend & APIs',
+            conjunto: 'recursos',
+            tags: ['apis', 'revisar'],
+            summary: 'Enlace truncado.',
+            highlights: ['Revisar'],
+            entry_type: 'tool',
+          },
+          {
+            name: 'Ollama',
+            url: 'https://github.com/ollama/ollama',
+            website_url: null,
+            category: 'AI & Machine Learning',
+            conjunto: 'recursos',
+            tags: ['llm'],
+            summary: 'Ejecuta modelos en local.',
+            highlights: ['Local'],
+            entry_type: 'tool',
+          },
+        ],
+      }),
+    ]);
+    assert.equal(stats.needsReview, 2);
+    assert.equal(stats.created, 1);
+    assert.equal(stats.updated, 0);
+    assert.match(stats.review[0], /iFixAi/);
+    assert.match(stats.review[0], /truncado o no vino/);
+    assert.match(stats.review[1], /public-apis/);
+    assert.equal(fs.existsSync(path.join(dir, 'tools', 'ollama.md')), true);
+    assert.equal(fs.existsSync(path.join(dir, 'tools', 'ifixai.md')), false);
+    assert.equal(fs.existsSync(path.join(dir, 'tools', 'public-apis.md')), false);
+  } finally {
+    if (previous === undefined) delete process.env.CONTENT_DIR;
+    else process.env.CONTENT_DIR = previous;
+    fs.rmSync(dir, { recursive: true, force: true });
+  }
+});

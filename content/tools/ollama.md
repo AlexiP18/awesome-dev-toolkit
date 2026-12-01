@@ -2,21 +2,27 @@
 name: Ollama
 url: 'https://github.com/ollama/ollama'
 category: AI & Machine Learning
+conjunto: recursos
 tags:
   - llm
   - local-inference
   - models
   - cli
+  - modelos-locales
+  - inferencia
 status: to_try
 date_added: '2026-11-06'
 created_at: '2026-11-06T04:24:23.985Z'
+updated_at: '2026-12-01T04:23:05.462Z'
 source_tweet: 'https://x.com/mdancho84/status/2086054601556410832'
-author: Matt Dancho (Business Science)
-author_handle: mdancho84
+source_tweets:
+  - 'https://x.com/mdancho84/status/2086054601556410832'
+  - 'https://x.com/leonParkercoder/status/2127254644657365124'
+author: leon Parker
+author_handle: leonParkercoder
 entry_type: tool
 company: Ollama
-classified_by: DeepSeek Directo (deepseek-flash)
-conjunto: recursos
+classified_by: Importado del vault
 ---
 # Ollama
 

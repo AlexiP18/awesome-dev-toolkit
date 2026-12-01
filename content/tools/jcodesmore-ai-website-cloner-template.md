@@ -2,6 +2,7 @@
 name: JCodesMore AI Website Cloner Template
 url: 'https://github.com/JCodesMore/ai-website-cloner-template'
 category: Frontend & UI
+conjunto: recursos
 tags:
   - nextjs
   - react
@@ -15,21 +16,25 @@ tags:
   - frontend
   - claude-code
   - open-source
+  - clonar-web
+  - agentes-ia
+  - typescript
+  - plantilla
+stars: 38746
 status: to_try
 date_added: '2026-11-06'
 created_at: '2026-11-06T04:14:03.733Z'
+updated_at: '2026-12-01T04:23:04.297Z'
 source_tweet: 'https://x.com/sweexx9/status/2087773229930656127'
-author: Sweex
-author_handle: sweexx9
-entry_type: tool
-company: JCodesMore
-classified_by: DeepSeek Directo (deepseek-flash)
-conjunto: recursos
-stars: 38746
 source_tweets:
   - 'https://x.com/sweexx9/status/2087773229930656127'
   - 'https://x.com/katsudev/status/2077021776412897641'
-updated_at: '2026-11-13T05:00:36.263Z'
+  - 'https://x.com/BenjaminUIX/status/2127296828081357196'
+author: BenjaminUIX
+author_handle: BenjaminUIX
+entry_type: tool
+company: JCodesMore
+classified_by: Importado del vault
 ---
 # JCodesMore AI Website Cloner Template
 

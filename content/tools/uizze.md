@@ -10,17 +10,22 @@ tags:
   - agentes
   - agent-skills
   - diseno
+  - agentes-ia
+  - anti-ai-slop
+  - claude-code
 status: to_try
 date_added: '2026-11-23'
 created_at: '2026-11-23T04:20:20.274Z'
-updated_at: '2026-11-28T04:21:14.862Z'
+updated_at: '2026-12-01T04:23:09.397Z'
 source_tweet: 'https://x.com/Dionisselamii/status/2124246724319297825'
 source_tweets:
   - 'https://x.com/Dionisselamii/status/2124246724319297825'
   - 'https://x.com/Dionisselamii/status/2126253798230224990'
-author: Dionis
-author_handle: Dionisselamii
-entry_type: tool
+  - 'https://x.com/Manixh02/status/2126897469334442353'
+  - 'https://x.com/samuelbushii/status/2127043319444177382'
+author: Samuel Bushi
+author_handle: samuelbushii
+entry_type: product_showcase
 company: Dionis
 classified_by: Importado del vault
 ---

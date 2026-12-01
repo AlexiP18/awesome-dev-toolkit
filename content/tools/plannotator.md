@@ -8,12 +8,19 @@ tags:
   - planificacion
   - code-review
   - anotaciones
+  - coding-agents
+  - claude-code
+  - open-source
 status: to_try
 date_added: '2026-11-20'
 created_at: '2026-11-20T04:21:04.037Z'
+updated_at: '2026-12-01T04:23:09.143Z'
 source_tweet: 'https://x.com/so_ainsight/status/2123252436093829531'
-author: そう@『n8nの教科書』マイナビ出版 10/22発売
-author_handle: so_ainsight
+source_tweets:
+  - 'https://x.com/so_ainsight/status/2123252436093829531'
+  - 'https://x.com/devrchancay/status/2127161850366197883'
+author: Ramón Chancay
+author_handle: devrchancay
 entry_type: tool
 company: そう@『n8nの教科書』マイナビ出版 10/22発売
 classified_by: Importado del vault

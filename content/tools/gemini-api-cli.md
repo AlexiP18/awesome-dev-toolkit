@@ -9,12 +9,17 @@ tags:
   - gemini
   - cli
   - google
+  - claude-code
 status: to_try
 date_added: '2026-11-25'
 created_at: '2026-11-25T04:11:49.850Z'
+updated_at: '2026-12-01T04:23:05.095Z'
 source_tweet: 'https://x.com/hashvibedev/status/2125172005632692502'
-author: HashVibe | AI
-author_handle: hashvibedev
+source_tweets:
+  - 'https://x.com/hashvibedev/status/2125172005632692502'
+  - 'https://x.com/Voxyz_ai/status/2127432479715758283'
+author: Vox
+author_handle: Voxyz_ai
 entry_type: tool
 company: HashVibe | AI
 classified_by: Importado del vault

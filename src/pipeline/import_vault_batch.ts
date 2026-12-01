@@ -40,6 +40,22 @@ function tweetStatusId(url?: string): string {
   return url?.match(/\/status\/(\d{10,})/)?.[1] || '';
 }
 
+function taggedForReview(item: VaultBookmarkItem): boolean {
+  return Array.isArray(item.tags) && item.tags.some((tag) => blank(tag).toLowerCase() === 'revisar');
+}
+
+/**
+ * El lote marca "revisar" y usa la URL del tuit porque el enlace real venía truncado o no venía.
+ * No se escribe ficha: queda en revisión manual.
+ */
+function placeholderLinkForReview(item: VaultBookmarkItem, bookmark: VaultBookmark): boolean {
+  if (!taggedForReview(item)) return false;
+  const url = blank(item.url) || blank(item.website_url);
+  const tweet = sourceTweetFromBookmark(bookmark);
+  if (tweet && canonicalUrlKey(url) === canonicalUrlKey(tweet)) return true;
+  return /^x\.com\/[^/]+\/status\/\d+/.test(canonicalUrlKey(url));
+}
+
 function tweetAlreadyRecorded(tool: ToolItem, tweet?: string): boolean {
   if (!tweet) return true;
   const incoming = tweetStatusId(tweet);
@@ -136,6 +152,14 @@ export function importVaultBatch(bookmarks: VaultBookmark[], options: ImportVaul
       if (!name || !url) {
         stats.needsReview += 1;
         stats.review.push(`falta nombre o url (tweet ${blank(bookmark?.tweet_id) || 'sin id'})`);
+        continue;
+      }
+
+      if (placeholderLinkForReview(item, bookmark)) {
+        stats.needsReview += 1;
+        stats.review.push(
+          `${name} <${url}> queda en revisión manual: el enlace original está truncado o no vino en el tuit`
+        );
         continue;
       }
 

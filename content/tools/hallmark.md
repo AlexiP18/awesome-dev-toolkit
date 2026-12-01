@@ -12,16 +12,19 @@ tags:
   - diseno
   - claude-code
   - cursor
+  - diseno-web
+  - anti-ai-slop
 status: to_try
 date_added: '2026-11-18'
 created_at: '2026-11-18T04:20:52.199Z'
-updated_at: '2026-11-25T04:11:50.398Z'
+updated_at: '2026-12-01T04:23:04.240Z'
 source_tweet: 'https://x.com/Sujay__Raj/status/2121544344138371119'
 source_tweets:
   - 'https://x.com/Sujay__Raj/status/2121544344138371119'
   - 'https://x.com/seeconvm/status/2124956200450052431'
-author: seeco
-author_handle: seeconvm
+  - 'https://x.com/BenjaminUIX/status/2127296828081357196'
+author: BenjaminUIX
+author_handle: BenjaminUIX
 entry_type: tool
 company: Sujay.
 classified_by: Importado del vault

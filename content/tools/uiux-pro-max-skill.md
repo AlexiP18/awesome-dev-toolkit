@@ -20,11 +20,12 @@ tags:
   - ui-ux
   - tipografia
   - agent-skill
+  - claude-code
 stars: 144657
 status: to_try
 date_added: '2026-11-03'
 created_at: '2026-11-03T16:27:28.260Z'
-updated_at: '2026-11-27T04:14:38.087Z'
+updated_at: '2026-12-01T04:23:09.524Z'
 source_tweet: 'https://x.com/csaba_kissi/status/2117522406730572218'
 source_tweets:
   - 'https://x.com/csaba_kissi/status/2117522406730572218'
@@ -32,8 +33,10 @@ source_tweets:
   - 'https://x.com/Sujay__Raj/status/2121544344138371119'
   - 'https://x.com/seeconvm/status/2124956200450052431'
   - 'https://x.com/0xAlhimik/status/2125965707842322630'
-author: Alhimik
-author_handle: 0xAlhimik
+  - 'https://x.com/BenjaminUIX/status/2127296828081357196'
+  - 'https://x.com/samuelbushii/status/2127043319444177382'
+author: Samuel Bushi
+author_handle: samuelbushii
 entry_type: tool
 company: Saurav
 classified_by: Importado del vault

@@ -3,7 +3,7 @@ name: Firecrawl
 url: 'https://github.com/firecrawl/firecrawl'
 website_url: 'https://firecrawl.dev/'
 category: Backend & APIs
-conjunto: producto
+conjunto: recursos
 tags:
   - web-scraping
   - crawler
@@ -13,19 +13,21 @@ tags:
   - rag
   - api
   - free-tier
+  - agentes-ia
 stars: 199183
 status: to_try
 date_added: '2026-11-06'
 created_at: '2026-11-06T17:51:34.455Z'
-updated_at: '2026-11-30T04:12:08.648Z'
+updated_at: '2026-12-01T04:23:09.804Z'
 source_tweet: 'https://x.com/katsudev/status/2077021776412897641'
 source_tweets:
   - 'https://x.com/katsudev/status/2077021776412897641'
   - 'https://x.com/Lucy_love_AI/status/2125396894784561159'
   - 'https://x.com/calbuldelis69/status/2127024541482582417'
-author: 0xYAS
-author_handle: calbuldelis69
-entry_type: product_showcase
+  - 'https://x.com/csaba_kissi/status/2127302915966767520'
+author: Csaba Kissi
+author_handle: csaba_kissi
+entry_type: tool
 company: Firecrawl
 classified_by: Importado del vault
 ---

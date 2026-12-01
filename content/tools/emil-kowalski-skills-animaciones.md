@@ -7,12 +7,18 @@ tags:
   - agent-skills
   - animacion
   - ui
+  - design-engineering
 status: to_try
 date_added: '2026-11-21'
 created_at: '2026-11-21T04:16:52.741Z'
+updated_at: '2026-12-01T04:23:09.456Z'
 source_tweet: 'https://x.com/saluiux/status/2123752991694205295'
-author: Salman
-author_handle: saluiux
+source_tweets:
+  - 'https://x.com/saluiux/status/2123752991694205295'
+  - 'https://x.com/Manixh02/status/2126897469334442353'
+  - 'https://x.com/samuelbushii/status/2127043319444177382'
+author: Samuel Bushi
+author_handle: samuelbushii
 entry_type: tool
 company: Salman
 classified_by: Importado del vault

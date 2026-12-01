@@ -17,11 +17,12 @@ tags:
   - critica-ui
   - agent-skill
   - calidad
+  - anti-ai-slop
 stars: 102958
 status: to_try
 date_added: '2026-11-05'
 created_at: '2026-11-05T03:19:51.928Z'
-updated_at: '2026-11-27T04:14:38.623Z'
+updated_at: '2026-12-01T04:23:08.908Z'
 source_tweet: 'https://x.com/midudev/status/2117981377878524133'
 source_tweets:
   - 'https://x.com/midudev/status/2117981377878524133'
@@ -30,8 +31,9 @@ source_tweets:
   - 'https://x.com/flxrnc/status/2124231511499026436'
   - 'https://x.com/seeconvm/status/2124956200450052431'
   - 'https://x.com/0xAlhimik/status/2125965707842322630'
-author: Alhimik
-author_handle: 0xAlhimik
+  - 'https://x.com/brunosolenne/status/2127108234292912266'
+author: Bruno.
+author_handle: brunosolenne
 entry_type: tool
 company: Sujay.
 classified_by: Importado del vault

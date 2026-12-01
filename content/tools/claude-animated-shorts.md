@@ -16,13 +16,14 @@ stars: 1540
 status: to_try
 date_added: '2026-11-05'
 created_at: '2026-11-05T03:07:54.366Z'
-updated_at: '2026-11-21T04:16:52.787Z'
+updated_at: '2026-12-01T04:23:08.030Z'
 source_tweet: 'https://x.com/Fluyeporlaweb/status/2117951495488389321'
 source_tweets:
   - 'https://x.com/Fluyeporlaweb/status/2117951495488389321'
   - 'https://x.com/Fluyeporlaweb/status/2123793236254654801'
-author: PA13L0
-author_handle: Fluyeporlaweb
+  - 'https://x.com/brunosolenne/status/2127108234292912266'
+author: Bruno.
+author_handle: brunosolenne
 entry_type: tool
 company: mromidev
 classified_by: Importado del vault

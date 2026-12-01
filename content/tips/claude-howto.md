@@ -1,19 +1,25 @@
 ---
 name: claude-howto
 url: 'https://github.com/luongnv89/claude-howto'
-category: Agentes & Protocolo MCP
+category: Documentation & Resources
 conjunto: consejos
 tags:
   - claude-code
   - guia
   - agentes-ia
+  - tutoriales
+  - plantillas
 status: to_try
 date_added: '2026-11-18'
 created_at: '2026-11-18T04:20:53.639Z'
+updated_at: '2026-12-01T04:23:09.201Z'
 source_tweet: 'https://x.com/csaba_kissi/status/2121524078209310803'
-author: Csaba Kissi
-author_handle: csaba_kissi
-entry_type: tool
+source_tweets:
+  - 'https://x.com/csaba_kissi/status/2121524078209310803'
+  - 'https://x.com/Catnologix/status/2127105508280836368'
+author: Catnologix | AI Tools & Apps
+author_handle: Catnologix
+entry_type: tech_tip
 company: Csaba Kissi
 classified_by: Importado del vault
 ---

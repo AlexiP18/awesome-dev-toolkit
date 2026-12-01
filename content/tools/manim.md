@@ -15,14 +15,15 @@ stars: 42142
 status: to_try
 date_added: '2026-11-02'
 created_at: '2026-11-02T16:58:17.533Z'
-updated_at: '2026-11-28T04:21:16.906Z'
+updated_at: '2026-12-01T04:23:08.550Z'
 source_tweet: 'https://x.com/rachiitgr/status/2116982774846419287'
 source_tweets:
   - 'https://x.com/rachiitgr/status/2116982774846419287'
   - 'https://x.com/0xAlhimik/status/2125965707842322630'
   - 'https://x.com/WasimShips/status/2126356476700610837'
-author: Wasim
-author_handle: WasimShips
+  - 'https://x.com/brunosolenne/status/2127108234292912266'
+author: Bruno.
+author_handle: brunosolenne
 entry_type: tool
 company: Alhimik
 classified_by: Importado del vault
