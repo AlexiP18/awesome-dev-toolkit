@@ -8,12 +8,18 @@ tags:
   - ui-ux
   - anti-ai-slop
   - javascript
+  - claude-code
+  - diseno
 status: to_try
 date_added: '2026-12-01'
 created_at: '2026-12-01T04:23:05.342Z'
+updated_at: '2026-12-02T04:20:47.014Z'
 source_tweet: 'https://x.com/erkamyaman_ng/status/2127404363693924504'
-author: erKam
-author_handle: erkamyaman_ng
+source_tweets:
+  - 'https://x.com/erkamyaman_ng/status/2127404363693924504'
+  - 'https://x.com/0xdierich/status/2127796170940387692'
+author: Imadierich
+author_handle: 0xdierich
 entry_type: tool
 company: erKam
 classified_by: Importado del vault

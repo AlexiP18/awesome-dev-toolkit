@@ -8,16 +8,19 @@ tags:
   - inspiracion
   - web-design
   - componentes
+  - galeria-ui
+  - diseno-web
 status: to_try
 date_added: '2026-11-07'
 created_at: '2026-11-07T20:40:41.443Z'
-updated_at: '2026-11-28T04:21:16.003Z'
+updated_at: '2026-12-02T04:20:47.172Z'
 source_tweet: 'https://x.com/BardhylBytyqi/status/2118838961602748834'
 source_tweets:
   - 'https://x.com/BardhylBytyqi/status/2118838961602748834'
   - 'https://x.com/nikosolenne/status/2126078111473074572'
-author: niko.
-author_handle: nikosolenne
+  - 'https://x.com/brunosolenne/status/2127822312284291495'
+author: Bruno.
+author_handle: brunosolenne
 entry_type: tool
 company: niko.
 classified_by: Importado del vault

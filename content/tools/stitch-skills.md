@@ -14,13 +14,14 @@ tags:
 status: to_try
 date_added: '2026-11-25'
 created_at: '2026-11-25T04:11:50.621Z'
-updated_at: '2026-12-01T04:23:04.477Z'
+updated_at: '2026-12-02T04:20:48.071Z'
 source_tweet: 'https://x.com/seeconvm/status/2124956200450052431'
 source_tweets:
   - 'https://x.com/seeconvm/status/2124956200450052431'
   - 'https://x.com/BenjaminUIX/status/2127296828081357196'
-author: BenjaminUIX
-author_handle: BenjaminUIX
+  - 'https://x.com/lucass0x/status/2127880900272652364'
+author: Lucas
+author_handle: lucass0x
 entry_type: tool
 company: seeco
 classified_by: Importado del vault

@@ -10,18 +10,20 @@ tags:
   - typescript
   - render
   - programmatic
+  - programmatic-video
 status: to_try
 date_added: '2026-11-05'
 created_at: '2026-11-05T03:40:13.001Z'
-updated_at: '2026-12-01T04:23:08.780Z'
+updated_at: '2026-12-02T04:20:49.095Z'
 source_tweet: 'https://x.com/Lucy_love_AI/status/2110203192831303920'
 source_tweets:
   - 'https://x.com/Lucy_love_AI/status/2110203192831303920'
   - 'https://x.com/flxrnc/status/2124231511499026436'
   - 'https://x.com/0xAlhimik/status/2125965707842322630'
   - 'https://x.com/brunosolenne/status/2127108234292912266'
-author: Bruno.
-author_handle: brunosolenne
+  - 'https://x.com/flxrnc/status/2127508040735957029'
+author: Florence
+author_handle: flxrnc
 entry_type: tool
 company: Remotion
 classified_by: Importado del vault

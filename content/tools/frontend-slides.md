@@ -11,9 +11,13 @@ tags:
 status: to_try
 date_added: '2026-12-01'
 created_at: '2026-12-01T04:23:04.360Z'
+updated_at: '2026-12-02T04:20:47.976Z'
 source_tweet: 'https://x.com/BenjaminUIX/status/2127296828081357196'
-author: BenjaminUIX
-author_handle: BenjaminUIX
+source_tweets:
+  - 'https://x.com/BenjaminUIX/status/2127296828081357196'
+  - 'https://x.com/lucass0x/status/2127880900272652364'
+author: Lucas
+author_handle: lucass0x
 entry_type: tool
 company: BenjaminUIX
 classified_by: Importado del vault

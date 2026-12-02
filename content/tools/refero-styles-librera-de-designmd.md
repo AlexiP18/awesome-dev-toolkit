@@ -3,6 +3,7 @@ name: Refero Styles — Librería de DESIGN.md
 url: 'https://styles.refero.design/'
 website_url: 'https://refero.design/'
 category: Frontend & UI
+conjunto: inspiracion
 tags:
   - design
   - design-system
@@ -17,21 +18,23 @@ tags:
   - diseno-producto
   - referencias
   - ux
+  - design-systems
+  - colores
 status: to_try
 date_added: '2026-11-06'
 created_at: '2026-11-06T17:32:16.126Z'
+updated_at: '2026-12-02T04:20:47.278Z'
 source_tweet: 'https://x.com/ftcarpe/status/2077683479869833526'
-author: carpe
-author_handle: ftcarpe
-entry_type: tool
-company: Refero
-classified_by: DeepSeek Directo (deepseek-flash)
-conjunto: inspiracion
 source_tweets:
   - 'https://x.com/ftcarpe/status/2077683479869833526'
   - 'https://x.com/himanshubuildss/status/2108738253239255073'
   - 'https://x.com/iamtanzil_/status/2110941301344481761'
-updated_at: '2026-11-13T05:00:36.264Z'
+  - 'https://x.com/brunosolenne/status/2127822312284291495'
+author: Bruno.
+author_handle: brunosolenne
+entry_type: tool
+company: Refero
+classified_by: Importado del vault
 ---
 # Refero Styles — Librería de DESIGN.md
 

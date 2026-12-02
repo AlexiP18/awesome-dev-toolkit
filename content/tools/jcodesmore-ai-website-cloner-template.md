@@ -1,7 +1,7 @@
 ---
 name: JCodesMore AI Website Cloner Template
 url: 'https://github.com/JCodesMore/ai-website-cloner-template'
-category: Frontend & UI
+category: Agentes & Protocolo MCP
 conjunto: recursos
 tags:
   - nextjs
@@ -20,18 +20,21 @@ tags:
   - agentes-ia
   - typescript
   - plantilla
+  - agentes
+  - clonado-web
 stars: 38746
 status: to_try
 date_added: '2026-11-06'
 created_at: '2026-11-06T04:14:03.733Z'
-updated_at: '2026-12-01T04:23:04.297Z'
+updated_at: '2026-12-02T04:20:47.932Z'
 source_tweet: 'https://x.com/sweexx9/status/2087773229930656127'
 source_tweets:
   - 'https://x.com/sweexx9/status/2087773229930656127'
   - 'https://x.com/katsudev/status/2077021776412897641'
   - 'https://x.com/BenjaminUIX/status/2127296828081357196'
-author: BenjaminUIX
-author_handle: BenjaminUIX
+  - 'https://x.com/lucass0x/status/2127880900272652364'
+author: Lucas
+author_handle: lucass0x
 entry_type: tool
 company: JCodesMore
 classified_by: Importado del vault

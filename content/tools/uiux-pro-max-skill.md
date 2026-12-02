@@ -21,11 +21,12 @@ tags:
   - tipografia
   - agent-skill
   - claude-code
+  - claude
 stars: 144657
 status: to_try
 date_added: '2026-11-03'
 created_at: '2026-11-03T16:27:28.260Z'
-updated_at: '2026-12-01T04:23:09.524Z'
+updated_at: '2026-12-02T04:20:47.657Z'
 source_tweet: 'https://x.com/csaba_kissi/status/2117522406730572218'
 source_tweets:
   - 'https://x.com/csaba_kissi/status/2117522406730572218'
@@ -35,8 +36,9 @@ source_tweets:
   - 'https://x.com/0xAlhimik/status/2125965707842322630'
   - 'https://x.com/BenjaminUIX/status/2127296828081357196'
   - 'https://x.com/samuelbushii/status/2127043319444177382'
-author: Samuel Bushi
-author_handle: samuelbushii
+  - 'https://x.com/lucass0x/status/2127880900272652364'
+author: Lucas
+author_handle: lucass0x
 entry_type: tool
 company: Saurav
 classified_by: Importado del vault

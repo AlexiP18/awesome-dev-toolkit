@@ -10,16 +10,20 @@ tags:
   - n8n
   - open-source
   - computer-use
+  - agentes
+  - typescript
+  - automatizacion
 status: to_try
 date_added: '2026-11-18'
 created_at: '2026-11-18T04:20:52.285Z'
-updated_at: '2026-11-30T04:12:08.261Z'
+updated_at: '2026-12-02T04:20:48.466Z'
 source_tweet: 'https://x.com/doodi_dev/status/2121487040109777033'
 source_tweets:
   - 'https://x.com/doodi_dev/status/2121487040109777033'
   - 'https://x.com/marcusyul/status/2127143368593678400'
-author: marcus
-author_handle: marcusyul
+  - 'https://x.com/josesilesdata/status/2127689223843008699'
+author: José Siles | AI | Data
+author_handle: josesilesdata
 entry_type: tool
 company: 두디 Doodi
 classified_by: Importado del vault

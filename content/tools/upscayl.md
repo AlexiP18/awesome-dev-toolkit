@@ -1,6 +1,7 @@
 ---
 name: Upscayl
 url: 'https://github.com/upscayl/upscayl'
+website_url: 'https://upscayl.org/'
 category: 'Prompts, Art & Video'
 conjunto: recursos
 tags:
@@ -10,16 +11,19 @@ tags:
   - escritorio
   - imagen
   - ia-local
+  - open-source
+  - vulkan
 status: to_try
 date_added: '2026-11-14'
 created_at: '2026-11-14T04:14:30.887Z'
-updated_at: '2026-11-18T04:20:54.068Z'
+updated_at: '2026-12-02T04:20:47.593Z'
 source_tweet: 'https://x.com/Fluyeporlaweb/status/2120952769259733282'
 source_tweets:
   - 'https://x.com/Fluyeporlaweb/status/2120952769259733282'
   - 'https://x.com/HeLi8866/status/2121510272880054718'
-author: 何笠同学
-author_handle: HeLi8866
+  - 'https://x.com/Fluyeporlaweb/status/2127761131448238247'
+author: PA13L0
+author_handle: Fluyeporlaweb
 entry_type: tool
 company: PA13L0
 classified_by: Importado del vault

@@ -10,9 +10,13 @@ tags:
 status: to_try
 date_added: '2026-12-01'
 created_at: '2026-12-01T04:23:08.360Z'
+updated_at: '2026-12-02T04:20:48.776Z'
 source_tweet: 'https://x.com/brunosolenne/status/2127108234292912266'
-author: Bruno.
-author_handle: brunosolenne
+source_tweets:
+  - 'https://x.com/brunosolenne/status/2127108234292912266'
+  - 'https://x.com/flxrnc/status/2127508040735957029'
+author: Florence
+author_handle: flxrnc
 entry_type: tool
 company: Bruno.
 classified_by: Importado del vault

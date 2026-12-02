@@ -9,16 +9,19 @@ tags:
   - musica
   - agentes
   - agent-skill
+  - agent-skills
+  - motion-graphics
 status: to_try
 date_added: '2026-11-23'
 created_at: '2026-11-23T04:20:19.510Z'
-updated_at: '2026-11-27T04:14:38.429Z'
+updated_at: '2026-12-02T04:20:48.579Z'
 source_tweet: 'https://x.com/flxrnc/status/2124231511499026436'
 source_tweets:
   - 'https://x.com/flxrnc/status/2124231511499026436'
   - 'https://x.com/0xAlhimik/status/2125965707842322630'
-author: Alhimik
-author_handle: 0xAlhimik
+  - 'https://x.com/flxrnc/status/2127508040735957029'
+author: Florence
+author_handle: flxrnc
 entry_type: tool
 company: Florence
 classified_by: Importado del vault

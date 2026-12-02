@@ -9,18 +9,20 @@ tags:
   - ia
   - edicion
   - retoque
+  - edicion-foto
 status: to_try
 date_added: '2026-11-06'
 created_at: '2026-11-06T03:45:44.012Z'
-updated_at: '2026-11-24T04:17:08.708Z'
+updated_at: '2026-12-02T04:20:46.969Z'
 source_tweet: 'https://x.com/ecommartinez/status/2093765893381595627'
 source_tweets:
   - 'https://x.com/ecommartinez/status/2093765893381595627'
   - 'https://x.com/Elochoaa__/status/2123859657747812733'
   - 'https://x.com/Elochoaa__/status/2123350146956112381'
   - 'https://x.com/Antonio_RodriIA/status/2124890752832434604'
-author: Antonio Rodríguez
-author_handle: Antonio_RodriIA
+  - 'https://x.com/Fluyeporlaweb/status/2127838894070653074'
+author: PA13L0
+author_handle: Fluyeporlaweb
 entry_type: product_showcase
 company: Ochoa
 classified_by: Importado del vault

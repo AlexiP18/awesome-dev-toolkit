@@ -18,15 +18,16 @@ stars: 30117
 status: to_try
 date_added: '2026-11-03'
 created_at: '2026-11-03T17:59:00.157Z'
-updated_at: '2026-12-01T04:23:08.422Z'
+updated_at: '2026-12-02T04:20:48.890Z'
 source_tweet: 'https://x.com/Marlenuii/status/2111419391271186795'
 source_tweets:
   - 'https://x.com/Marlenuii/status/2111419391271186795'
   - 'https://x.com/flxrnc/status/2124231511499026436'
   - 'https://x.com/0xAlhimik/status/2125965707842322630'
   - 'https://x.com/brunosolenne/status/2127108234292912266'
-author: Bruno.
-author_handle: brunosolenne
+  - 'https://x.com/flxrnc/status/2127508040735957029'
+author: Florence
+author_handle: flxrnc
 entry_type: tool
 company: Florence
 classified_by: Importado del vault

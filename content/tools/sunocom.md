@@ -11,17 +11,19 @@ tags:
   - creatividad
   - ia
   - musica
+  - ia-generativa
 status: to_try
 date_added: '2026-11-03'
 created_at: '2026-11-03T17:53:53.077Z'
-updated_at: '2026-11-24T04:17:09.948Z'
+updated_at: '2026-12-02T04:20:46.760Z'
 source_tweet: 'https://x.com/konig0000/status/2111804913416331448'
 source_tweets:
   - 'https://x.com/konig0000/status/2111804913416331448'
   - 'https://x.com/Elochoaa__/status/2123859657747812733'
   - 'https://x.com/AlinaDavy20/status/2124858370134057167'
-author: Alina Davy
-author_handle: AlinaDavy20
+  - 'https://x.com/Fluyeporlaweb/status/2127838894070653074'
+author: PA13L0
+author_handle: Fluyeporlaweb
 entry_type: product_showcase
 company: Ochoa
 classified_by: Importado del vault

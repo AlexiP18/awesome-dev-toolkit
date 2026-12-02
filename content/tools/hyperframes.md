@@ -14,15 +14,16 @@ tags:
 status: to_try
 date_added: '2026-11-23'
 created_at: '2026-11-23T04:20:19.918Z'
-updated_at: '2026-12-01T04:23:08.719Z'
+updated_at: '2026-12-02T04:20:49.041Z'
 source_tweet: 'https://x.com/flxrnc/status/2124231511499026436'
 source_tweets:
   - 'https://x.com/flxrnc/status/2124231511499026436'
   - 'https://x.com/0xAlhimik/status/2125965707842322630'
   - 'https://x.com/Yarad_ai/status/2126411485404332200'
   - 'https://x.com/brunosolenne/status/2127108234292912266'
-author: Bruno.
-author_handle: brunosolenne
+  - 'https://x.com/flxrnc/status/2127508040735957029'
+author: Florence
+author_handle: flxrnc
 entry_type: tool
 company: Florence
 classified_by: Importado del vault
