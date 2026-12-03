@@ -8,10 +8,17 @@ tags:
   - componentes
   - animacion
   - react
+  - nextjs
+  - tailwind
+  - shadcn-ui
 status: to_try
 date_added: '2026-11-25'
 created_at: '2026-11-25T04:11:50.181Z'
+updated_at: '2026-12-03T04:10:55.319Z'
 source_tweet: 'https://x.com/csaba_kissi/status/2125141623050752324'
+source_tweets:
+  - 'https://x.com/csaba_kissi/status/2125141623050752324'
+  - 'https://x.com/csaba_kissi/status/2128031986149384582'
 author: Csaba Kissi
 author_handle: csaba_kissi
 entry_type: tool

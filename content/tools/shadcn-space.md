@@ -8,10 +8,16 @@ tags:
   - react
   - tailwind
   - componentes
+  - shadcn-ui
+  - radix-ui
 status: to_try
 date_added: '2026-11-14'
 created_at: '2026-11-14T04:14:30.644Z'
+updated_at: '2026-12-03T04:10:55.203Z'
 source_tweet: 'https://x.com/csaba_kissi/status/2121148030305153039'
+source_tweets:
+  - 'https://x.com/csaba_kissi/status/2121148030305153039'
+  - 'https://x.com/csaba_kissi/status/2128031986149384582'
 author: Csaba Kissi
 author_handle: csaba_kissi
 entry_type: tool

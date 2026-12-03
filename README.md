@@ -2,8 +2,8 @@
 
 > Colección curada en **3 apartados esenciales** (Herramientas, Consejos Técnicos y Trabajo Remoto/Freelance) y clasificada por **Conjuntos** (📦 Recursos, 💡 Inspiración, 🚀 Producto y 🧠 Consejos) descubiertos en **X/Twitter**, sincronizados automáticamente con notas individuales de **Obsidian** y un catálogo interactivo con IA.
 
-[![Herramientas](https://img.shields.io/badge/🛠️_Herramientas-1003-blue?style=for-the-badge)]()
-[![Consejos](https://img.shields.io/badge/💡_Consejos-29-8E75C2?style=for-the-badge)]()
+[![Herramientas](https://img.shields.io/badge/🛠️_Herramientas-1006-blue?style=for-the-badge)]()
+[![Consejos](https://img.shields.io/badge/💡_Consejos-30-8E75C2?style=for-the-badge)]()
 [![Trabajo Remoto](https://img.shields.io/badge/💼_Trabajo_Remoto-61-0284C7?style=for-the-badge)]()
 [![Obsidian Ready](https://img.shields.io/badge/Obsidian-Segundo_Cerebro-7C3AED?style=for-the-badge&logo=obsidian)]()
 
@@ -11,13 +11,13 @@
 
 ## 📑 Los 3 Apartados del Toolkit
 
-- [🛠️ Apartado 1: Herramientas de Desarrollo](#-apartado-1-herramientas--repositorios-de-software-1003) (1003)
-- [💡 Apartado 2: Consejos Técnicos & Buenas Prácticas](#-apartado-2-consejos-técnicos--buenas-prácticas-29) (29)
+- [🛠️ Apartado 1: Herramientas de Desarrollo](#-apartado-1-herramientas--repositorios-de-software-1006) (1006)
+- [💡 Apartado 2: Consejos Técnicos & Buenas Prácticas](#-apartado-2-consejos-técnicos--buenas-prácticas-30) (30)
 - [💼 Apartado 3: Trabajo Remoto & Freelance](#-apartado-3-trabajo-remoto--oportunidades-freelance-61) (61)
 
 ---
 
-## 🛠️ Apartado 1: Herramientas & Repositorios de Software (1003)
+## 🛠️ Apartado 1: Herramientas & Repositorios de Software (1006)
 
 > Bibliotecas, utilidades CLI, herramientas de desarrollo, devtools, productos técnicos y hardware guardados desde X.
 
@@ -83,7 +83,13 @@
 - **[Lazygit](https://github.com/jesseduffield/lazygit)** `📦 Recursos` (`👤 Jesse Duffield`) ⭐ **52,000** [𝕏 Tweet](https://x.com/jesseduffield/status/123456789) `🟢 En uso`  
   Una interfaz de usuario de terminal simple y rápida para comandos de git, escrita en Go con gocui. [📝 Ver ficha](content/tools/lazygit.md) `#git` `#terminal` `#go` `#productivity`
 
-### 🎨 Frontend & UI (316)
+### 🎨 Frontend & UI (318)
+
+- **[TentUI](https://tentui.com/)** `📦 Recursos` (`🏢 Csaba Kissi`) [𝕏 Tweet](https://x.com/csaba_kissi/status/2128031986149384582) `🟡 Por probar`  
+  Componentes y bloques de landing animados para shadcn/ui y Tailwind CSS, con código fuente disponible e instalación por la CLI de shadcn. [📝 Ver ficha](content/tools/tentui.md) `#react` `#shadcn-ui` `#tailwind` `#animacion`
+
+- **[Glint UI](https://glintui.vercel.app/)** `📦 Recursos` (`🏢 Csaba Kissi`) [𝕏 Tweet](https://x.com/csaba_kissi/status/2128031986149384582) `🟡 Por probar`  
+  Colección de componentes React animados para copiar, pegar y publicar; el tuit habla de 369 componentes gratis. [📝 Ver ficha](content/tools/glint-ui.md) `#react` `#componentes` `#animacion` `#copy-paste`
 
 - **[img-auto-parallax](https://github.com/antfu/img-auto-parallax)** `📦 Recursos` (`🏢 Miguel Ángel Durán`) [𝕏 Tweet](https://x.com/midudev/status/2127773903464407113) `🟡 Por probar`  
   Web Component que añade profundidad y efecto parallax a cualquier imagen, procesado en el dispositivo. [📝 Ver ficha](content/tools/img-auto-parallax.md) `#web-components` `#parallax` `#typescript`
@@ -197,7 +203,7 @@
   Galería con 1.276 capturas de diseño curadas para inspiración de interfaces. [📝 Ver ficha](content/tools/selected-screens.md) `#diseno` `#inspiracion-ui` `#screenshots`
 
 - **[Kryptonite UI](https://kryptonite-ui.vercel.app/)** `📦 Recursos` (`🏢 Csaba Kissi`) [𝕏 Tweet](https://x.com/csaba_kissi/status/2125141623050752324) `🟡 Por probar`  
-  Colección de 85 componentes animados gratuitos basados en shadcn. [📝 Ver ficha](content/tools/kryptonite-ui.md) `#shadcn` `#componentes` `#animacion` `#react`
+  Colección de 85 componentes animados gratuitos basados en shadcn. [📝 Ver ficha](content/tools/kryptonite-ui.md) `#shadcn` `#componentes` `#animacion` `#react` `#nextjs` `#tailwind` `#shadcn-ui`
 
 - **[Taste Index](https://github.com/admud/taste-index)** `💡 Inspiración` (`🏢 Csaba Kissi`) [𝕏 Tweet](https://x.com/csaba_kissi/status/2125141623050752324) `🟡 Por probar`  
   Lista curada para hacer landing pages bonitas: galerías de inspiración, prompts de diseño con IA, checklist de buen gusto y un playbook. [📝 Ver ficha](content/tools/taste-index.md) `#diseno-web` `#landing-pages` `#prompts` `#awesome-list`
@@ -236,7 +242,7 @@
   Buscador y catálogo de iconos en múltiples tamaños para interfaces y proyectos. [📝 Ver ficha](content/tools/iconfinder.md) `#iconos` `#diseno` `#svg`
 
 - **[Land-book](https://land-book.com/)** `💡 Inspiración` (`🏢 Dionis`) [𝕏 Tweet](https://x.com/Dionisselamii/status/2124246724319297825) `🟡 Por probar`  
-  Galería curada de landing pages como inspiración. [📝 Ver ficha](content/tools/land-book.md) `#landing-pages` `#inspiracion` `#diseno-web`
+  Galería curada de landing pages como inspiración. [📝 Ver ficha](content/tools/land-book.md) `#landing-pages` `#inspiracion` `#diseno-web` `#inspiracion-web` `#landing-page` `#galeria` `#web-design`
 
 - **[Uizze](https://uizze.com/)** `🚀 Producto` (`🏢 Dionis`) [𝕏 Tweet](https://x.com/Dionisselamii/status/2124246724319297825) `🟡 Por probar`  
   Referencias de UI reales, materiales y flujos completos para que un agente de código no tenga que adivinar. [📝 Ver ficha](content/tools/uizze.md) `#ui` `#referencias` `#flujos` `#agentes` `#agent-skills` `#diseno` `#agentes-ia` `#anti-ai-slop` `#claude-code`
@@ -335,7 +341,7 @@
   Colección de componentes y bloques gratuitos de Shadcn UI con servidor MCP. [📝 Ver ficha](content/tools/avara-ui.md) `#shadcn` `#componentes` `#mcp` `#react`
 
 - **[Shadcn Space](https://github.com/shadcnspace/shadcnspace)** `📦 Recursos` (`🏢 Csaba Kissi`) [𝕏 Tweet](https://x.com/csaba_kissi/status/2121148030305153039) `🟡 Por probar`  
-  Bloques, componentes, plantillas y layouts open source de shadcn/ui hechos con React, Tailwind, Radix UI y Base UI. [📝 Ver ficha](content/tools/shadcn-space.md) `#shadcn` `#react` `#tailwind` `#componentes`
+  Bloques, componentes, plantillas y layouts open source de shadcn/ui hechos con React, Tailwind, Radix UI y Base UI. [📝 Ver ficha](content/tools/shadcn-space.md) `#shadcn` `#react` `#tailwind` `#componentes` `#shadcn-ui` `#radix-ui`
 
 - **[DesignforB2B](https://www.designforb2b.com/)** `💡 Inspiración` (`👤 Csaba Kissi`) [𝕏 Tweet](https://x.com/csaba_kissi/status/2118958275320492265) `🟡 Por probar`  
   Galería curada con 102 diseños de sitios web B2B y empresas orientadas al diseño para inspirar rediseños. [📝 Ver ficha](content/tools/designforb2b.md) `#inspiracion` `#diseño-web` `#b2b` `#galeria` `#ui`
@@ -2464,7 +2470,10 @@
 - **[Qdrant](https://github.com/qdrant/qdrant)** `📦 Recursos` (`🏢 Qdrant`) [🌐 Web](https://qdrant.tech/) [𝕏 Tweet](https://x.com/mdancho84/status/2086054601556410832) `🟡 Por probar`  
   Base de datos vectorial de alto rendimiento escrita en Rust para búsqueda por similitud y recuperación semántica a escala. [📝 Ver ficha](content/tools/qdrant.md) `#vector-database` `#rust` `#search` `#embeddings`
 
-### ⚡ Productivity & Tools (112)
+### ⚡ Productivity & Tools (113)
+
+- **[BIMCraft](https://github.com/IPedrax/BIMCraft)** `📦 Recursos` (`🏢 CopyRebeldia`) [𝕏 Tweet](https://x.com/CopyRebeldia/status/2127956200654574026) `🟡 Por probar`  
+  Herramienta open source de modelado de información de edificios (BIM) en Rust puro, una versión clean-room del flujo de Revit pensada para que la manejen agentes. [📝 Ver ficha](content/tools/bimcraft.md) `#rust` `#bim` `#cad` `#agentes` `#open-source`
 
 - **[Captae](https://github.com/sol1560/Captae)** `📦 Recursos` (`🏢 小弟调调`) [𝕏 Tweet](https://x.com/jaywcjlove/status/2127784705621905888) `🟡 Por probar`  
   Descargador y gestor local de medios multiplataforma con extensión de navegador y servidor MCP para asistentes de IA. [📝 Ver ficha](content/tools/captae.md) `#rust` `#yt-dlp` `#media` `#mcp`
@@ -3060,11 +3069,14 @@
 
 ---
 
-## 💡 Apartado 2: Consejos Técnicos & Buenas Prácticas (29)
+## 💡 Apartado 2: Consejos Técnicos & Buenas Prácticas (30)
 
 > Trucos prácticos, comandos, snippets de código y lecciones de arquitectura e ingeniería de software.
 
-### 🎨 Frontend & UI (1)
+### 🎨 Frontend & UI (2)
+
+- **[Guía de prompts anti-slop para landings (Meng To)](https://x.com/MengTo/status/2128144151061639516)** `🧠 Consejos` (`🏢 Meng To`) [𝕏 Tweet](https://x.com/MengTo/status/2128144151061639516) `🟡 Por probar`  
+  Flujo image-to-code de Meng To para landings menos genéricas: referencias con Seedream 5.0 Pro, capas PNG transparentes con Seedream 5.5 y reglas de diseño para el agente. [📝 Ver ficha](content/tips/gua-de-prompts-anti-slop-para-landings-meng-to.md) `#landing-page` `#image-to-code` `#prompts` `#ui-design`
 
 - **[8 skills de diseño para agentes de IA (lista de @wuyi_ai)](https://x.com/wuyi_ai/status/2123315336762228981)** `🧠 Consejos` (`🏢 五一同学`) [𝕏 Tweet](https://x.com/wuyi_ai/status/2123315336762228981) `🟡 Por probar`  
   Lista de ocho skills de diseño para que los agentes de código generen interfaces con mejor criterio visual; el tuit no trae enlaces, solo nombres y estrellas. [📝 Ver ficha](content/tips/8-skills-de-diseo-para-agentes-de-ia-lista-de-wuyi-ai.md) `#agent-skills` `#diseno` `#ui` `#claude-code`

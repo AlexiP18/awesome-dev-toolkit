@@ -1,0 +1,241 @@
+[
+  {
+    "tweet_id": "2128144151061639516",
+    "text": "Image-to-code is kind of a cheat code for anti-slop landing pages.\n\nI used Seedream 5.0 Pro for design references and Seedream 5.5 for transparent PNG layers. These prompts and skills can help with the design:\n\nAnimated drawings https://t.co/dfFAd2BvYY\nInk on hover https://t.co/ZL0iPy32Eo",
+    "author_name": "Meng To",
+    "author_handle": "MengTo",
+    "created_at": "2026-12-02T15:07:59.000Z",
+    "urls": [
+      "https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/animate-ink-landscapes/SKILL.md",
+      "https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/reveal-ink-on-hover/SKILL.md",
+      "https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/design-neoclassical-pages/SKILL.md"
+    ],
+    "note_tweet": "Image-to-code is kind of a cheat code for anti-slop landing pages.\n\nI used Seedream 5.0 Pro for design references and Seedream 5.5 for transparent PNG layers. These prompts and skills can help with the design:\n\nAnimated drawings https://t.co/qeK07eU0IJ\nInk on hover https://t.co/rJpHQyB3Sk\nNeoclassical UI https://t.co/bbcgz1ABIz\n\n- Use a minimum font size of 11px.\n- Avoid Inter and Instrument Serif.\n- Add more space between sections.\n- Avoid a cramped UI.\n- Use oversized headings for the hero and footer.\n- Create three concepts for {hero} using Seedream 5.0 Pro.\n- Use Seedream 5.5 to create transparent PNG layers for the foreground, middle ground, and background in a {drawing} style.\n- Animate each section word by word and element by element.\n- Use Iconify’s {Solar Linear} icons.\n- For complex illustrations, use the {hairline} illustration skill.",
+    "items": [
+      {
+        "name": "Animate Ink Landscapes (skill de Meng To)",
+        "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/animate-ink-landscapes/SKILL.md",
+        "category": "Frontend & UI",
+        "conjunto": "consejos",
+        "tags": [
+          "agent-skills",
+          "landing-page",
+          "animacion",
+          "web-design"
+        ],
+        "summary": "Skill de agente (Codex, Claude, Cursor) del repo MengTo/Skills para crear landings con paisajes de tinta animados, dibujo a dibujo.",
+        "highlights": [
+          "SKILL.md dentro de agent-skills/web-design",
+          "Pensada para animar ilustraciones estilo dibujo en la landing",
+          "Compatible con agentes de código como Claude, Codex y Cursor"
+        ],
+        "entry_type": "tool",
+        "company": "Meng To"
+      },
+      {
+        "name": "Reveal Ink on Hover (skill de Meng To)",
+        "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/reveal-ink-on-hover/SKILL.md",
+        "category": "Frontend & UI",
+        "conjunto": "consejos",
+        "tags": [
+          "agent-skills",
+          "hover-effects",
+          "animacion",
+          "web-design"
+        ],
+        "summary": "Skill de agente del repo MengTo/Skills que describe un efecto de tinta que se revela al pasar el cursor en páginas web.",
+        "highlights": [
+          "Efecto 'ink on hover' para elementos de la UI",
+          "Procedimiento en SKILL.md para agentes de código",
+          "Parte de la colección web-design de MengTo/Skills"
+        ],
+        "entry_type": "tool",
+        "company": "Meng To"
+      },
+      {
+        "name": "Design Neoclassical Pages (skill de Meng To)",
+        "url": "https://github.com/MengTo/Skills/blob/main/agent-skills/web-design/design-neoclassical-pages/SKILL.md",
+        "category": "Frontend & UI",
+        "conjunto": "consejos",
+        "tags": [
+          "agent-skills",
+          "ui-design",
+          "neoclassical",
+          "web-design"
+        ],
+        "summary": "Skill de agente del repo MengTo/Skills para diseñar páginas con estética de UI neoclásica.",
+        "highlights": [
+          "Guía de estilo 'Neoclassical UI' para agentes",
+          "Archivo SKILL.md reutilizable en Claude, Codex o Cursor",
+          "Complementa las skills de animación de tinta"
+        ],
+        "entry_type": "tool",
+        "company": "Meng To"
+      },
+      {
+        "name": "Guía de prompts anti-slop para landings (Meng To)",
+        "url": "https://x.com/MengTo/status/2128144151061639516",
+        "category": "Frontend & UI",
+        "conjunto": "consejos",
+        "tags": [
+          "landing-page",
+          "image-to-code",
+          "prompts",
+          "ui-design"
+        ],
+        "summary": "Flujo image-to-code de Meng To para landings menos genéricas: referencias con Seedream 5.0 Pro, capas PNG transparentes con Seedream 5.5 y reglas de diseño para el agente.",
+        "highlights": [
+          "Fuente mínima de 11px, evitar Inter e Instrument Serif y la UI apretada",
+          "Más espacio entre secciones y titulares sobredimensionados en hero y footer",
+          "Tres conceptos de hero con Seedream 5.0 Pro y capas de primer plano, medio y fondo con Seedream 5.5",
+          "Animar palabra a palabra y usar iconos Solar Linear de Iconify"
+        ],
+        "entry_type": "tech_tip",
+        "company": "Meng To"
+      }
+    ]
+  },
+  {
+    "tweet_id": "2128031986149384582",
+    "text": "700+ React components and resources for coders\n\nhttps://t.co/VFAdLEemNb - 369 free animated React components\n\nhttps://t.co/nwOgY9koYu - 39 free animated Shadcn components\n\nhttps://t.co/uI62SbWwo9 - Open-source Shadcn blocks and components\n\nhttps://t.co/uyPtIWZm33 - 85 free https://t.co/fKZy6giSZM",
+    "author_name": "Csaba Kissi",
+    "author_handle": "csaba_kissi",
+    "created_at": "2026-12-02T07:42:17.000Z",
+    "urls": [
+      "https://glintui.vercel.app",
+      "https://tentui.com",
+      "https://github.com/shadcnspace/shadcnspace",
+      "https://kryptonite-ui.vercel.app",
+      "http://land-book.com"
+    ],
+    "note_tweet": "700+ React components and resources for coders\n\nhttps://t.co/hvgi5LVwyD - 369 free animated React components\n\nhttps://t.co/H2Wn9b77nH - 39 free animated Shadcn components\n\nhttps://t.co/QHYWlxjeze - Open-source Shadcn blocks and components\n\nhttps://t.co/biWEaPmcHy - 85 free animated React components\n\nhttps://t.co/Sf553qAZb3 - Curated website design inspiration",
+    "items": [
+      {
+        "name": "Glint UI",
+        "url": "https://glintui.vercel.app",
+        "category": "Frontend & UI",
+        "conjunto": "recursos",
+        "tags": [
+          "react",
+          "componentes",
+          "animacion",
+          "copy-paste"
+        ],
+        "summary": "Colección de componentes React animados para copiar, pegar y publicar; el tuit habla de 369 componentes gratis.",
+        "highlights": [
+          "369 componentes React animados gratuitos según el tuit",
+          "Modelo copy-paste: el código queda en tu proyecto"
+        ],
+        "entry_type": "tool"
+      },
+      {
+        "name": "TentUI",
+        "url": "https://tentui.com",
+        "category": "Frontend & UI",
+        "conjunto": "recursos",
+        "tags": [
+          "react",
+          "shadcn-ui",
+          "tailwind",
+          "animacion"
+        ],
+        "summary": "Componentes y bloques de landing animados para shadcn/ui y Tailwind CSS, con código fuente disponible e instalación por la CLI de shadcn.",
+        "highlights": [
+          "39 componentes shadcn animados gratis según el tuit",
+          "Se instalan con la CLI de shadcn y el código es tuyo",
+          "Incluye bloques para landing pages"
+        ],
+        "entry_type": "tool"
+      },
+      {
+        "name": "shadcnspace",
+        "url": "https://github.com/shadcnspace/shadcnspace",
+        "category": "Frontend & UI",
+        "conjunto": "recursos",
+        "tags": [
+          "react",
+          "shadcn-ui",
+          "tailwind",
+          "radix-ui"
+        ],
+        "summary": "Repositorio open source de bloques, componentes, plantillas y layouts para shadcn/ui hechos con React, Tailwind, Radix UI y Base UI.",
+        "highlights": [
+          "Bloques, plantillas y layouts además de componentes",
+          "Stack React + Tailwind + Radix UI + Base UI",
+          "Código abierto en GitHub"
+        ],
+        "entry_type": "tool"
+      },
+      {
+        "name": "Kryptonite UI",
+        "url": "https://kryptonite-ui.vercel.app",
+        "category": "Frontend & UI",
+        "conjunto": "recursos",
+        "tags": [
+          "react",
+          "nextjs",
+          "tailwind",
+          "shadcn-ui"
+        ],
+        "summary": "Librería gratuita y open source de componentes React animados para Next.js con Tailwind, shadcn/ui y Base UI.",
+        "highlights": [
+          "85 componentes animados gratis según el tuit",
+          "Botones, formularios, diálogos, tablas de datos y gráficos",
+          "Estados de carga, error y vacío ya resueltos"
+        ],
+        "entry_type": "tool"
+      },
+      {
+        "name": "Land-book",
+        "url": "http://land-book.com",
+        "category": "Frontend & UI",
+        "conjunto": "inspiracion",
+        "tags": [
+          "inspiracion-web",
+          "landing-page",
+          "galeria",
+          "web-design"
+        ],
+        "summary": "Galería curada de inspiración de diseño web para consultar referencias de landings y sitios.",
+        "highlights": [
+          "Inspiración de diseño de sitios web curada",
+          "Útil para buscar referencias antes de maquetar"
+        ],
+        "entry_type": "tool"
+      }
+    ]
+  },
+  {
+    "tweet_id": "2127956200654574026",
+    "text": "https://t.co/VCEypVoXyf",
+    "author_name": "CopyRebeldia",
+    "author_handle": "CopyRebeldia",
+    "created_at": "2026-12-02T02:41:08.000Z",
+    "urls": [
+      "https://github.com/IPedrax/BIMCraft"
+    ],
+    "note_tweet": null,
+    "items": [
+      {
+        "name": "BIMCraft",
+        "url": "https://github.com/IPedrax/BIMCraft",
+        "category": "Productivity & Tools",
+        "conjunto": "recursos",
+        "tags": [
+          "rust",
+          "bim",
+          "cad",
+          "agentes",
+          "open-source"
+        ],
+        "summary": "Herramienta open source de modelado de información de edificios (BIM) en Rust puro, una versión clean-room del flujo de Revit pensada para que la manejen agentes.",
+        "highlights": [
+          "Escrita íntegramente en Rust",
+          "Reimplementación clean-room del flujo de trabajo de Revit",
+          "Diseñada para ser controlada por agentes de IA"
+        ],
+        "entry_type": "tool"
+      }
+    ]
+  }
+]
