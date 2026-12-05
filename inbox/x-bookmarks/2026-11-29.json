@@ -1,0 +1,334 @@
+[
+  {
+    "tweet_id": "2127187646174888383",
+    "text": "https://t.co/vnyK8fmmfw",
+    "author_name": "Erick",
+    "author_handle": "ErickSky",
+    "created_at": "2026-11-29T23:47:10.000Z",
+    "urls": [
+      "https://github.com/clipy-recorder/clipy"
+    ],
+    "note_tweet": null,
+    "items": [
+      {
+        "name": "Clipy",
+        "url": "https://github.com/clipy-recorder/clipy",
+        "category": "Agentes & Protocolo MCP",
+        "conjunto": "recursos",
+        "tags": [
+          "claude-code",
+          "screen-recording",
+          "debugging",
+          "agentes-ia"
+        ],
+        "summary": "Herramienta open source para grabar la pantalla mientras explicas un bug en voz alta y pasárselo a un agente de código como Claude con transcripción, momentos clave y capturas.",
+        "highlights": [
+          "Graba pantalla y voz en lugar de enviar muchas capturas sueltas",
+          "Genera transcripción, momentos clave y capturas para el agente",
+          "Pensada para reportar bugs de UI a Claude u otros agentes"
+        ],
+        "entry_type": "tool"
+      }
+    ]
+  },
+  {
+    "tweet_id": "2127143368593678400",
+    "text": "repo aquí: https://t.co/An8Ala6Eb0",
+    "author_name": "marcus",
+    "author_handle": "marcusyul",
+    "created_at": "2026-11-29T20:51:14.000Z",
+    "urls": [
+      "https://github.com/n8n-io/nod"
+    ],
+    "note_tweet": null,
+    "items": [
+      {
+        "name": "nod",
+        "url": "https://github.com/n8n-io/nod",
+        "category": "Agentes & Protocolo MCP",
+        "conjunto": "recursos",
+        "tags": [
+          "agentes-ia",
+          "computer-use",
+          "n8n",
+          "open-source",
+          "local-first"
+        ],
+        "summary": "Asistente open source de los fundadores de n8n que usa su propio ordenador para tareas tediosas, corre en tu máquina con el modelo que elijas y pide permiso antes de actuar.",
+        "highlights": [
+          "Persigue facturas, prepara llamadas y cancela pruebas gratis",
+          "Navega en webs reales",
+          "Se ejecuta localmente con el modelo elegido por el usuario",
+          "Solicita aprobación antes de cada acción"
+        ],
+        "entry_type": "tool",
+        "company": "n8n"
+      }
+    ]
+  },
+  {
+    "tweet_id": "2127053796467499278",
+    "text": "Chicos!!!!\n\nSigan a esta cuenta, NO DIRÉ NADA MAS. https://t.co/IhzzQPkXC3",
+    "author_name": "Erick",
+    "author_handle": "ErickSky",
+    "created_at": "2026-11-29T14:55:18.000Z",
+    "urls": [
+      "https://twitter.com/i/status/2127050351904010484"
+    ],
+    "note_tweet": null,
+    "items": [
+      {
+        "name": "Curso completo de Claude para automatizar tareas (@arceyul)",
+        "url": "https://twitter.com/i/status/2127050351904010484",
+        "category": "Documentation & Resources",
+        "conjunto": "consejos",
+        "tags": [
+          "claude",
+          "automatizacion",
+          "curso",
+          "ia"
+        ],
+        "summary": "Curso en video, compartido en X por @arceyul, que enseña a usar Claude para automatizar tareas repetitivas del día a día.",
+        "highlights": [
+          "Formato de curso completo en video publicado en X",
+          "Enfocado en automatizar tareas que consumen horas diarias con Claude",
+          "Recomendado por @ErickSky para seguir la cuenta"
+        ],
+        "entry_type": "tech_tip"
+      }
+    ]
+  },
+  {
+    "tweet_id": "2127024541482582417",
+    "text": "FREE API + FREE GPU CLOUD, GESS.\n\nYang lagi rame di X, aku cek satu-satu di halaman resminya hari ini:\n\n1. Runcrate\n→ 5 model open: DeepSeek V4.1 Flash, GLM 5.3, GLM 5.3 Flash, gpt-oss 120B, Qwen3.8 Flash\n→ Login GitHub, tanpa kartu. Kuota reset tiap Senin 00.00 UTC\n→ https://t.co/4bYCn9Fvop",
+    "author_name": "0xYAS",
+    "author_handle": "calbuldelis69",
+    "created_at": "2026-11-29T12:59:03.000Z",
+    "urls": [
+      "https://twitter.com/calbuldelis69/status/2126963943986143457",
+      "https://www.runcrate.ai/inference/free",
+      "https://console.groq.com/settings/billing/plans",
+      "https://console.groq.com/docs/rate-limits",
+      "https://docs.sambanova.ai/docs/en/models/rate-limits",
+      "https://cloud.sambanova.ai/dashboard",
+      "https://build.nvidia.com",
+      "https://docs.api.nvidia.com/nim/docs/run-anywhere",
+      "http://You.com",
+      "https://you.com/docs/administration/billing",
+      "https://you.com/platform",
+      "https://you.com/pricing",
+      "https://www.firecrawl.dev/pricing",
+      "https://openference.com/free-ai-api",
+      "https://cohere.com/pricing",
+      "https://docs.cohere.com/docs/rate-limits"
+    ],
+    "note_tweet": "FREE API + FREE GPU CLOUD, GESS.\n\nYang lagi rame di X, aku cek satu-satu di halaman resminya hari ini:\n\n1. Runcrate\n→ 5 model open: DeepSeek V4.1 Flash, GLM 5.3, GLM 5.3 Flash, gpt-oss 120B, Qwen3.8 Flash\n→ Login GitHub, tanpa kartu. Kuota reset tiap Senin 00.00 UTC\n→ Endpoint-nya OpenAI-compatible, tinggal colok ke coding agent\n\n2. Groq\n→ Paket Free $0, API-nya kenceng\n→ gpt-oss-120b, gpt-oss-20b, Qwen 3.8 27B, plus Whisper\n→ Tes pihak ketiga: sekitar 1.000 request/hari dan 200K token/hari per model. Cek Limits di console kamu\n\n3. SambaNova SambaCloud\n→ Free tier selama kamu nggak pasang kartu\n→ Sekarang yang resmi: gpt-oss-120b dan Gemma 4 31B, OpenAI-compatible\n→ Ketat banget: 20 request/hari per model\n\n4. NVIDIA NIM\n→ Endpoint inference hosted di GPU NVIDIA (DGX Cloud)\n→ Gratis buat prototyping, daftar NVIDIA Developer Program\n→ Ini API, bukan VPS GPU yang bisa kamu SSH. Buat production perlu lisensi berbayar\n\n5. You(.)com\n→ Kredit API $10 pas daftar, plus $90 setelah akun diverifikasi. Total $100, tanpa kartu\n→ Web Search $5 per 1.000 request, jadi kira-kira 20.000 search\n→ Ada juga MCP 100 search/hari, tanpa akun dan tanpa key\n\n6. Firecrawl\n→ 1.000 kredit scrape/search tiap bulan, $0, tanpa kartu\n→ Kira-kira 1.000 halaman atau 500 search\n→ Kredit bulan ini nggak ngeguling ke bulan depan\n\n7. Openference\n→ 3 model gratis: GLM 5.3 Flash (sampe 4 Des), DeepSeek V4.1 Flash 1017 dan OFL 26B (sampe 31 Des)\n→ OpenAI-compatible, wajib streaming\n→ Catch: akun tanpa paket harus punya saldo kredit minimal $1, tapi panggilan gratisnya nggak nyedot saldo itu\n\n8. Cohere\n→ Pas daftar langsung dapat trial key, panggilannya gratis\n→ 1.000 panggilan API per bulan, chat sekitar 20 request/menit\n→ Cuma buat evaluasi, bukan production atau pemakaian komersial\n\nYang ada catatannya: Openference butuh saldo $1 atau paket berbayar dulu, dan GLM-nya cuma sampe  ind 4 Desember. SambaNova, jangan pasang kartu kalau mau tetap di free tier, modelnya preview dan bisa ilang. \n\nRuncrate, GitHub harus 30 hari ke atas, satu kuota per akun, dan jumlah token pastinya cuma kelihatan di dashboard; kalau ramai bisa kena overload. NVIDIA NIM bukan sewa GPU cloud. Groq, cek limit di console karena halaman resmi campur angka Free vs Developer. You com, $100 cepet abis kalau dipakai Research API yang mahal. Free tier bisa berubah kapan aja.\n\nLink-nya di komen.",
+    "items": [
+      {
+        "name": "Runcrate (inferencia gratuita)",
+        "url": "https://www.runcrate.ai/inference/free",
+        "category": "AI & Machine Learning",
+        "conjunto": "producto",
+        "tags": [
+          "llm",
+          "free-tier",
+          "openai-compatible",
+          "inferencia"
+        ],
+        "summary": "Servicio de inferencia con modelos abiertos gratis (DeepSeek V4.1 Flash, GLM 5.3, gpt-oss 120B, Qwen3.8 Flash) mediante endpoint compatible con OpenAI, ideal para conectar a agentes de código.",
+        "highlights": [
+          "Login con GitHub sin tarjeta; la cuenta debe tener 30+ días",
+          "Cuota semanal que se reinicia cada lunes 00:00 UTC",
+          "Endpoint compatible con OpenAI"
+        ],
+        "entry_type": "product_showcase"
+      },
+      {
+        "name": "Groq (plan Free)",
+        "url": "https://console.groq.com/settings/billing/plans",
+        "website_url": "https://console.groq.com/docs/rate-limits",
+        "category": "AI & Machine Learning",
+        "conjunto": "producto",
+        "tags": [
+          "llm",
+          "free-tier",
+          "inferencia",
+          "whisper"
+        ],
+        "summary": "API de inferencia muy rápida con plan gratuito que incluye gpt-oss-120b, gpt-oss-20b, Qwen 3.8 27B y Whisper.",
+        "highlights": [
+          "Plan Free a $0",
+          "Según pruebas de terceros ~1.000 requests/día y 200K tokens/día por modelo",
+          "Conviene revisar los límites reales en la consola"
+        ],
+        "entry_type": "product_showcase"
+      },
+      {
+        "name": "SambaNova SambaCloud",
+        "url": "https://cloud.sambanova.ai/dashboard",
+        "website_url": "https://docs.sambanova.ai/docs/en/models/rate-limits",
+        "category": "AI & Machine Learning",
+        "conjunto": "producto",
+        "tags": [
+          "llm",
+          "free-tier",
+          "openai-compatible",
+          "inferencia"
+        ],
+        "summary": "Nube de inferencia con free tier mientras no registres tarjeta, con gpt-oss-120b y Gemma 4 31B vía API compatible con OpenAI.",
+        "highlights": [
+          "Límite estricto de 20 requests/día por modelo",
+          "No añadir tarjeta para mantener el free tier",
+          "Modelos en preview que pueden desaparecer"
+        ],
+        "entry_type": "product_showcase"
+      },
+      {
+        "name": "NVIDIA NIM",
+        "url": "https://build.nvidia.com",
+        "website_url": "https://docs.api.nvidia.com/nim/docs/run-anywhere",
+        "category": "AI & Machine Learning",
+        "conjunto": "producto",
+        "tags": [
+          "nvidia",
+          "inferencia",
+          "llm",
+          "gpu"
+        ],
+        "summary": "Endpoints de inferencia alojados en GPUs NVIDIA (DGX Cloud), gratis para prototipar al unirse al NVIDIA Developer Program.",
+        "highlights": [
+          "Es una API de inferencia, no un VPS GPU con SSH",
+          "Gratis para prototipado",
+          "Producción requiere licencia de pago"
+        ],
+        "entry_type": "product_showcase",
+        "company": "NVIDIA"
+      },
+      {
+        "name": "You.com API",
+        "url": "https://you.com/platform",
+        "website_url": "https://you.com/pricing",
+        "category": "Backend & APIs",
+        "conjunto": "producto",
+        "tags": [
+          "web-search",
+          "api",
+          "mcp",
+          "free-credits"
+        ],
+        "summary": "API de búsqueda web para agentes con $100 en créditos sin tarjeta y un MCP gratuito de 100 búsquedas al día.",
+        "highlights": [
+          "$10 al registrarse y $90 más tras verificar la cuenta",
+          "Web Search a $5 por 1.000 requests (~20.000 búsquedas)",
+          "MCP con 100 búsquedas/día sin cuenta ni key",
+          "La Research API consume los créditos rápido"
+        ],
+        "entry_type": "product_showcase"
+      },
+      {
+        "name": "Firecrawl",
+        "url": "https://www.firecrawl.dev/pricing",
+        "category": "Backend & APIs",
+        "conjunto": "producto",
+        "tags": [
+          "web-scraping",
+          "api",
+          "free-tier",
+          "crawler"
+        ],
+        "summary": "API de scraping y búsqueda web con plan gratuito de 1.000 créditos mensuales sin tarjeta.",
+        "highlights": [
+          "~1.000 páginas o ~500 búsquedas al mes",
+          "Los créditos no se acumulan al mes siguiente"
+        ],
+        "entry_type": "product_showcase"
+      },
+      {
+        "name": "Openference",
+        "url": "https://openference.com/free-ai-api",
+        "category": "AI & Machine Learning",
+        "conjunto": "producto",
+        "tags": [
+          "llm",
+          "free-tier",
+          "openai-compatible",
+          "streaming"
+        ],
+        "summary": "Proveedor de API compatible con OpenAI con modelos gratuitos temporales (GLM 5.3 Flash, DeepSeek V4.1 Flash 1017 y OFL 26B).",
+        "highlights": [
+          "GLM 5.3 Flash gratis hasta el 4 de diciembre; los otros hasta el 31 de diciembre",
+          "Requiere streaming obligatorio",
+          "Cuentas sin plan necesitan saldo mínimo de $1, que las llamadas gratis no consumen"
+        ],
+        "entry_type": "product_showcase"
+      },
+      {
+        "name": "Cohere (trial key)",
+        "url": "https://cohere.com/pricing",
+        "website_url": "https://docs.cohere.com/docs/rate-limits",
+        "category": "AI & Machine Learning",
+        "conjunto": "producto",
+        "tags": [
+          "llm",
+          "api",
+          "free-tier",
+          "cohere"
+        ],
+        "summary": "API de modelos de lenguaje con trial key gratuita al registrarse, pensada solo para evaluación.",
+        "highlights": [
+          "1.000 llamadas API al mes",
+          "Chat con ~20 requests/minuto",
+          "No apta para producción ni uso comercial"
+        ],
+        "entry_type": "product_showcase",
+        "company": "Cohere"
+      }
+    ]
+  },
+  {
+    "tweet_id": "2126994600220839968",
+    "text": "me han robado un proyecto y os dejé decidir qué hacía con ellos\n\nganó subirlo gratis para todos, por mayoría absoluta\n\nhoy cumplo lo votado (alguien tenía que hacerlo :)\n\naquí lo tenéis, rehecho desde cero, para vosotros, jugadores https://t.co/tzFuqMxTli https://t.co/IM2O02CUYY",
+    "author_name": "💻",
+    "author_handle": "adrian_dev",
+    "created_at": "2026-11-29T11:00:04.000Z",
+    "urls": [
+      "https://twitter.com/adrian_dev/status/2121031440951386332"
+    ],
+    "note_tweet": null,
+    "items": []
+  },
+  {
+    "tweet_id": "2126795599127449919",
+    "text": "uno de los mejores resúmenes de system design que vi. en 5 páginas cubre los conceptos más importantes:\n\n1) escalado -&gt; primero agrandás el servidor. cuando no alcanza, sumás más servidores detrás de un load balancer y guardás las sesiones en un store compartido como Redis.\n\n2) https://t.co/okczkNxXNu",
+    "author_name": "santi",
+    "author_handle": "santtiagom_",
+    "created_at": "2026-11-28T21:49:19.000Z",
+    "urls": [
+      "https://twitter.com/vineerpasam/status/2126650898353197156"
+    ],
+    "note_tweet": "uno de los mejores resúmenes de system design que vi. en 5 páginas cubre los conceptos más importantes:\n\n1) escalado -> primero agrandás el servidor. cuando no alcanza, sumás más servidores detrás de un load balancer y guardás las sesiones en un store compartido como Redis.\n\n2) caching -> guardás en memoria lo que se lee mucho y cambia poco, como perfiles o productos.\n\n3) bases de datos -> SQL para la mayoría de los casos, índices para las queries más frecuentes y transacciones cuando se mueve plata o stock.\n\n4) escalar datos -> réplicas para repartir las lecturas y sharding cuando un solo servidor no aguanta las escrituras.\n\n5) picos de tráfico -> una cola recibe las tareas y los workers las procesan a su ritmo, así la API sigue respondiendo rápido.\n\nsi estás preparando entrevistas o querés entender cómo se diseñan sistemas a escala, estos conceptos son clave.",
+    "items": [
+      {
+        "name": "System design en 5 páginas",
+        "url": "https://twitter.com/vineerpasam/status/2126650898353197156",
+        "category": "Backend & APIs",
+        "conjunto": "consejos",
+        "tags": [
+          "system-design",
+          "escalabilidad",
+          "caching",
+          "bases-de-datos",
+          "colas"
+        ],
+        "summary": "Resumen de system design en 5 páginas (compartido por @vineerpasam y comentado por @santtiagom_) con los conceptos clave para entrevistas y para diseñar sistemas a escala.",
+        "highlights": [
+          "Escalado vertical y luego horizontal con load balancer y sesiones en Redis",
+          "Caching en memoria de datos muy leídos y poco cambiantes",
+          "SQL con índices y transacciones; réplicas para lecturas y sharding para escrituras",
+          "Colas y workers para absorber picos de tráfico"
+        ],
+        "entry_type": "tech_tip"
+      }
+    ]
+  }
+]

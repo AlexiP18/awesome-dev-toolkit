@@ -3,22 +3,28 @@ name: Dify
 url: 'https://github.com/langgenius/dify'
 website_url: 'https://dify.ai/'
 category: AI & Machine Learning
+conjunto: recursos
 tags:
   - llm
   - ai-agents
   - workflows
   - rag
   - open-source
+  - app-builder
+  - low-code
 status: to_try
 date_added: '2026-11-06'
 created_at: '2026-11-06T03:37:11.200Z'
+updated_at: '2026-12-01T04:23:05.575Z'
 source_tweet: 'https://x.com/hasantoxr/status/2096255783415779684'
-author: Hasan Toor
-author_handle: hasantoxr
+source_tweets:
+  - 'https://x.com/hasantoxr/status/2096255783415779684'
+  - 'https://x.com/leonParkercoder/status/2127254644657365124'
+author: leon Parker
+author_handle: leonParkercoder
 entry_type: tool
 company: LangGenius
-classified_by: DeepSeek Directo (deepseek-flash)
-conjunto: recursos
+classified_by: Importado del vault
 ---
 # Dify
 

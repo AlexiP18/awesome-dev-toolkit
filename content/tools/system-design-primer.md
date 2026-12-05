@@ -2,20 +2,27 @@
 name: system-design-primer
 url: 'https://github.com/donnemartin/system-design-primer'
 category: Documentation & Resources
+conjunto: consejos
 tags:
   - system-design
   - architecture
   - interview
   - scalability
+  - arquitectura
+  - entrevistas
 status: to_try
 date_added: '2026-11-06'
 created_at: '2026-11-06T03:18:42.805Z'
+updated_at: '2026-11-29T04:16:31.914Z'
 source_tweet: 'https://x.com/Shruti_0810/status/2098005229182779699'
-author: Shruti Codes
-author_handle: Shruti_0810
+source_tweets:
+  - 'https://x.com/Shruti_0810/status/2098005229182779699'
+  - 'https://x.com/sadkatwt/status/2126559895600480538'
+author: sadkat
+author_handle: sadkatwt
 entry_type: tool
-classified_by: DeepSeek Directo (deepseek-flash)
-conjunto: consejos
+company: sadkat
+classified_by: Importado del vault
 ---
 # system-design-primer
 

@@ -1,8 +1,8 @@
 ---
 name: Scrolltide
-url: 'https://www.scrolltide.co/'
-website_url: 'https://scrolltide.co/'
+url: 'https://scrolltide.co/'
 category: Frontend & UI
+conjunto: inspiracion
 tags:
   - design
   - prompts
@@ -10,16 +10,23 @@ tags:
   - 3d
   - templates
   - frontend
+  - scroll
+  - componentes-ui
+  - componentes
 status: to_try
 date_added: '2026-11-05'
 created_at: '2026-11-05T20:08:38.649Z'
+updated_at: '2026-12-02T04:20:47.068Z'
 source_tweet: 'https://x.com/himanshubuildss/status/2108738253239255073'
-author: Himanshu Hingorani
-author_handle: himanshubuildss
+source_tweets:
+  - 'https://x.com/himanshubuildss/status/2108738253239255073'
+  - 'https://x.com/nikosolenne/status/2121378167927480347'
+  - 'https://x.com/brunosolenne/status/2127822312284291495'
+author: Bruno.
+author_handle: brunosolenne
 entry_type: tool
 company: Scrolltide
-classified_by: DeepSeek Directo (deepseek-flash)
-conjunto: recursos
+classified_by: Importado del vault
 ---
 # Scrolltide
 

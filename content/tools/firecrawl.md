@@ -2,7 +2,8 @@
 name: Firecrawl
 url: 'https://github.com/firecrawl/firecrawl'
 website_url: 'https://firecrawl.dev/'
-category: Data Engineering & ETL
+category: Backend & APIs
+conjunto: recursos
 tags:
   - web-scraping
   - crawler
@@ -10,17 +11,25 @@ tags:
   - llm
   - data-extraction
   - rag
+  - api
+  - free-tier
+  - agentes-ia
 stars: 199183
 status: to_try
 date_added: '2026-11-06'
 created_at: '2026-11-06T17:51:34.455Z'
+updated_at: '2026-12-01T04:23:09.804Z'
 source_tweet: 'https://x.com/katsudev/status/2077021776412897641'
-author: KATSU
-author_handle: katsudev
+source_tweets:
+  - 'https://x.com/katsudev/status/2077021776412897641'
+  - 'https://x.com/Lucy_love_AI/status/2125396894784561159'
+  - 'https://x.com/calbuldelis69/status/2127024541482582417'
+  - 'https://x.com/csaba_kissi/status/2127302915966767520'
+author: Csaba Kissi
+author_handle: csaba_kissi
 entry_type: tool
 company: Firecrawl
-classified_by: DeepSeek Directo (deepseek-flash)
-conjunto: recursos
+classified_by: Importado del vault
 ---
 # Firecrawl
 

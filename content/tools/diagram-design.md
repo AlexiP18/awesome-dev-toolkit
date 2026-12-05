@@ -1,23 +1,34 @@
 ---
 name: diagram-design
 url: 'https://github.com/cathrynlavery/diagram-design'
-category: Frontend & UI
+category: Agentes & Protocolo MCP
+conjunto: recursos
 tags:
   - diagrams
   - svg
   - claude-code
   - agent-skills
   - data-visualization
+  - diagramas
+  - ia
+  - branding
+  - html
 stars: 65060
 status: to_try
 date_added: '2026-11-05'
 created_at: '2026-11-05T03:54:59.864Z'
+updated_at: '2026-12-02T04:20:47.832Z'
 source_tweet: 'https://x.com/nikosolenne/status/2109316695617573241'
-author: niko.
-author_handle: nikosolenne
+source_tweets:
+  - 'https://x.com/nikosolenne/status/2109316695617573241'
+  - 'https://x.com/SantiTorAI/status/2121748035101426171'
+  - 'https://x.com/BenjaminUIX/status/2127296828081357196'
+  - 'https://x.com/lucass0x/status/2127880900272652364'
+author: Lucas
+author_handle: lucass0x
 entry_type: tool
-classified_by: DeepSeek Directo (deepseek-flash)
-conjunto: recursos
+company: Santi Torres
+classified_by: Importado del vault
 ---
 # diagram-design
 

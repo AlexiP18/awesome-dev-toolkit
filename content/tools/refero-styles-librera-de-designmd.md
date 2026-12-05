@@ -3,6 +3,7 @@ name: Refero Styles — Librería de DESIGN.md
 url: 'https://styles.refero.design/'
 website_url: 'https://refero.design/'
 category: Frontend & UI
+conjunto: inspiracion
 tags:
   - design
   - design-system
@@ -12,16 +13,28 @@ tags:
   - css
   - tipografia
   - ai-readable
+  - estilos
+  - ui
+  - diseno-producto
+  - referencias
+  - ux
+  - design-systems
+  - colores
 status: to_try
 date_added: '2026-11-06'
 created_at: '2026-11-06T17:32:16.126Z'
+updated_at: '2026-12-02T04:20:47.278Z'
 source_tweet: 'https://x.com/ftcarpe/status/2077683479869833526'
-author: carpe
-author_handle: ftcarpe
+source_tweets:
+  - 'https://x.com/ftcarpe/status/2077683479869833526'
+  - 'https://x.com/himanshubuildss/status/2108738253239255073'
+  - 'https://x.com/iamtanzil_/status/2110941301344481761'
+  - 'https://x.com/brunosolenne/status/2127822312284291495'
+author: Bruno.
+author_handle: brunosolenne
 entry_type: tool
 company: Refero
-classified_by: DeepSeek Directo (deepseek-flash)
-conjunto: inspiracion
+classified_by: Importado del vault
 ---
 # Refero Styles — Librería de DESIGN.md
 
@@ -47,3 +60,7 @@ conjunto: inspiracion
 - Enlace de referencia: [https://styles.refero.design/](https://styles.refero.design/)
 - Sitio Web oficial: [https://refero.design/](https://refero.design/)
 - Tweet origen: [Ver en X](https://x.com/ftcarpe/status/2077683479869833526)
+
+## Tweets de origen adicionales
+- Tweet origen adicional: [Ver en X](https://x.com/himanshubuildss/status/2108738253239255073)
+- Tweet origen adicional: [Ver en X](https://x.com/iamtanzil_/status/2110941301344481761)
