@@ -1,22 +1,27 @@
 ---
 name: Vaultwarden
 url: 'https://github.com/dani-garcia/vaultwarden'
-category: Backend & APIs
+category: DevOps & Cloud
+conjunto: recursos
 tags:
   - passwords
   - rust
   - self-hosted
   - seguridad
+  - bitwarden
 status: to_try
 date_added: '2026-11-06'
 created_at: '2026-11-06T03:16:04.723Z'
+updated_at: '2026-12-05T04:22:05.106Z'
 source_tweet: 'https://x.com/sentient_agency/status/2098719224252514744'
-author: Sentient
-author_handle: sentient_agency
+source_tweets:
+  - 'https://x.com/sentient_agency/status/2098719224252514744'
+  - 'https://x.com/JafarNajafov/status/2128796529909797204'
+author: Jafar Najafov
+author_handle: JafarNajafov
 entry_type: tool
 company: dani-garcia
-classified_by: DeepSeek Directo (deepseek-flash)
-conjunto: recursos
+classified_by: Importado del vault
 ---
 # Vaultwarden
 

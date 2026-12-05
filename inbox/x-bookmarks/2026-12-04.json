@@ -1,0 +1,1168 @@
+[
+  {
+    "tweet_id": "2128753250358964515",
+    "text": "5 apps/sites coders must know about\n\nhttps://t.co/svEsomT5FJ - Manage parallel AI coding agents\n\nhttps://t.co/QqJuIJuTSL - Free AI coding agent skills\n\nhttps://t.co/neDozDVCLp - Browser automation for AI agents\n\nponytail.dev- Token-saving AI coding skill\n\nhttps://t.co/J8ZDpU2cEi https://t.co/cWAcxpXY4p",
+    "author_name": "Csaba Kissi",
+    "author_handle": "csaba_kissi",
+    "created_at": "2026-12-04T07:28:19.000Z",
+    "urls": [
+      "https://orca.dev",
+      "https://github.com/mattpocock/skills",
+      "https://agent-browser.dev",
+      "https://www.footer.design/",
+      "http://orca.dev",
+      "http://github.com/mattpocock/skills",
+      "http://agent-browser.dev",
+      "http://footer.design"
+    ],
+    "note_tweet": "5 apps/sites coders must know about\n\nhttps://t.co/Ae1I88fQ4e - Manage parallel AI coding agents\n\nhttps://t.co/xwaoz9Xlvz - Free AI coding agent skills\n\nhttps://t.co/HhPgAJLCCo - Browser automation for AI agents\n\nponytail.dev- Token-saving AI coding skill\n\nhttps://t.co/u4qc44cdke - Free website footer design inspiration",
+    "items": [
+      {
+        "name": "Orca",
+        "url": "https://orca.dev",
+        "category": "Agentes & Protocolo MCP",
+        "conjunto": "producto",
+        "tags": [
+          "agentes-ia",
+          "claude-code",
+          "codex",
+          "worktrees"
+        ],
+        "summary": "Entorno de desarrollo para agentes (ADE) que ejecuta Claude Code, Codex, Gemini, Cursor CLI y otros agentes CLI en paralelo sobre worktrees aislados.",
+        "highlights": [
+          "Gestiona varios agentes de código en paralelo",
+          "Cada agente trabaja en su propio git worktree",
+          "Compatible con cualquier agente de línea de comandos"
+        ],
+        "entry_type": "tool"
+      },
+      {
+        "name": "Skills de Matt Pocock",
+        "url": "https://github.com/mattpocock/skills",
+        "category": "Agentes & Protocolo MCP",
+        "conjunto": "recursos",
+        "tags": [
+          "agent-skills",
+          "claude-code",
+          "ingenieria"
+        ],
+        "summary": "Colección gratuita de agent skills para ingeniería real que Matt Pocock usa desde su directorio .agents.",
+        "highlights": [
+          "Skills listas para agentes de código",
+          "Repositorio público en GitHub",
+          "Mantenido por Matt Pocock (AI Hero)"
+        ],
+        "entry_type": "tool",
+        "company": "Matt Pocock"
+      },
+      {
+        "name": "Agent Browser",
+        "url": "https://agent-browser.dev",
+        "category": "Agentes & Protocolo MCP",
+        "conjunto": "recursos",
+        "tags": [
+          "browser-automation",
+          "agentes-ia",
+          "automatizacion"
+        ],
+        "summary": "Herramienta de automatización de navegador pensada para que agentes de IA naveguen y operen páginas web.",
+        "highlights": [
+          "Automatización de navegador para agentes",
+          "Mencionada como herramienta para coders con agentes"
+        ],
+        "entry_type": "tool"
+      },
+      {
+        "name": "Ponytail",
+        "url": "https://ponytail.dev",
+        "category": "Agentes & Protocolo MCP",
+        "conjunto": "recursos",
+        "tags": [
+          "agent-skills",
+          "tokens",
+          "claude-code",
+          "calidad-codigo"
+        ],
+        "summary": "Skill para agentes de código que les hace escribir el mínimo código que funciona, ahorrando tokens.",
+        "highlights": [
+          "Se presenta como un 'senior dev perezoso' para tu agente",
+          "Según su web: 53% menos código y 45% menos tokens en la versión 5",
+          "Busca que la lógica riesgosa salga con tests"
+        ],
+        "entry_type": "tool"
+      },
+      {
+        "name": "Footer Design",
+        "url": "https://www.footer.design/",
+        "category": "Frontend & UI",
+        "conjunto": "inspiracion",
+        "tags": [
+          "footer",
+          "web-design",
+          "galeria-ui"
+        ],
+        "summary": "Galería gratuita de inspiración centrada exclusivamente en diseños de footers de sitios web.",
+        "highlights": [
+          "Colección curada de footers reales",
+          "Útil como referencia visual al maquetar landings"
+        ],
+        "entry_type": "tool"
+      }
+    ]
+  },
+  {
+    "tweet_id": "2128693302710894872",
+    "text": "OpenAI, MCP sunucularını dosya sistemine dönüştüren açık kaynak bir proje yayımladı: mcpfs.\n\nYapay zeka ajanları artık MCP araçlarını terminal komutları gibi kullanabiliyor.\n\n- MCP araçlarını ihtiyaç duyduğunda keşfedebiliyor.\n- Kaynakları normal dosyalar gibi okuyabiliyor.\n- https://t.co/GJC3RWgVtr",
+    "author_name": "bakigul",
+    "author_handle": "bakigulai",
+    "created_at": "2026-12-04T03:30:07.000Z",
+    "urls": [
+      "https://github.com/openai/mcpfs",
+      "https://bakigul.substack.com/subscribe"
+    ],
+    "note_tweet": "OpenAI, MCP sunucularını dosya sistemine dönüştüren açık kaynak bir proje yayımladı: mcpfs.\n\nYapay zeka ajanları artık MCP araçlarını terminal komutları gibi kullanabiliyor.\n\n- MCP araçlarını ihtiyaç duyduğunda keşfedebiliyor.\n- Kaynakları normal dosyalar gibi okuyabiliyor.\n- Agent Skills dosyalarına erişebiliyor.\n- Birden fazla MCP sunucusunu tek bir dosya sistemi altında birleştirebiliyor.\n\nTüm araçların açıklamalarını context'e yüklemek yerine, ihtiyaç duyulan araçların keşfedilmesi token tüketimini azaltmak açısından da önemli bir potansiyel taşıyor.\n\nRust ile geliştirilmiş ve tamamen açık kaynak.\n\nGitHub: https://t.co/fHUxM4mU56\n\nYapay zeka hakkında güncel kalmak için\nhttps://t.co/IqOOfBeC7w",
+    "items": [
+      {
+        "name": "mcpfs",
+        "url": "https://github.com/openai/mcpfs",
+        "category": "Agentes & Protocolo MCP",
+        "conjunto": "recursos",
+        "tags": [
+          "mcp",
+          "rust",
+          "filesystem",
+          "agentes-ia"
+        ],
+        "summary": "Proyecto open source de OpenAI en Rust que expone servidores MCP como un sistema de archivos para que los agentes usen sus herramientas como comandos de terminal.",
+        "highlights": [
+          "Descubre herramientas MCP bajo demanda en vez de cargar todas en el contexto",
+          "Lee recursos MCP como archivos normales y accede a archivos de Agent Skills",
+          "Une varios servidores MCP bajo un solo sistema de archivos"
+        ],
+        "entry_type": "tool",
+        "company": "OpenAI"
+      }
+    ]
+  },
+  {
+    "tweet_id": "2129003745295897009",
+    "text": "ESTE REPO DE GITHUB SE ESTÁ LLEVANDO MILES DE STARS AL DÍA.\n\nEs un agente de IA que reverse-engineerea apps, binarios y webs con solo pedírselo.\n\nCasi 490k estrellas y sigue subiendo.\n\nmorluto/rea\nhttps://t.co/9bUkRZNYpY https://t.co/gTKN2VkGIm",
+    "author_name": "Byron",
+    "author_handle": "elbyron0",
+    "created_at": "2026-12-05T00:03:42.000Z",
+    "urls": [
+      "https://github.com/morluto/rea"
+    ],
+    "note_tweet": null,
+    "items": [
+      {
+        "name": "REA",
+        "url": "https://github.com/morluto/rea",
+        "category": "Agentes & Protocolo MCP",
+        "conjunto": "recursos",
+        "tags": [
+          "reverse-engineering",
+          "agentes-ia",
+          "typescript",
+          "seguridad"
+        ],
+        "summary": "Agente de IA en TypeScript que hace ingeniería inversa de apps, binarios y webs a partir de una petición en lenguaje natural.",
+        "highlights": [
+          "Analiza desde el comportamiento de una app hasta binarios nativos",
+          "El tuit menciona casi 490k estrellas en GitHub",
+          "Se maneja pidiéndole lo que quieres investigar"
+        ],
+        "entry_type": "tool"
+      }
+    ]
+  },
+  {
+    "tweet_id": "2128796529909797204",
+    "text": "10 GITHUB REPOS THAT WILL CHANGE HOW YOU USE THE INTERNET.\n\nBookmark every single one. Most people have no idea these exist.\n\n1. LocalSend / https://t.co/R7XAvh1yXb\n\nAirDrop for every device. Share files between Windows, Mac, Linux, Android, and iOS with no account and no cloud. https://t.co/FA9Ulqrtr7",
+    "author_name": "Jafar Najafov",
+    "author_handle": "JafarNajafov",
+    "created_at": "2026-12-04T10:20:18.000Z",
+    "urls": [
+      "https://github.com/localsend/localsend",
+      "http://github.com/localsend/localsend",
+      "http://github.com/FreeTubeApp/FreeTube",
+      "http://github.com/dani-garcia/vaultwarden",
+      "http://github.com/syncthing/syncthing",
+      "http://github.com/everywall/ladder",
+      "http://github.com/immich-app/immich",
+      "http://github.com/AdguardTeam/AdGuardHome",
+      "http://github.com/jellyfin/jellyfin",
+      "http://github.com/danny-avila/LibreChat",
+      "http://github.com/louislam/uptime-kuma"
+    ],
+    "note_tweet": "10 GITHUB REPOS THAT WILL CHANGE HOW YOU USE THE INTERNET.\n\nBookmark every single one. Most people have no idea these exist.\n\n1. LocalSend / https://t.co/pZs3McZOY1\n\nAirDrop for every device. Share files between Windows, Mac, Linux, Android, and iOS with no account and no cloud.\n\n2. FreeTube / https://t.co/UmQQhSD9t4\n\nDesktop YouTube player with zero ads, zero tracking, and zero Google account required.\n\n3. Vaultwarden / https://t.co/MTM5QsOUcg\n\nSelf-hosted Bitwarden server. Replaces 1Password, LastPass, and Dashlane for $0 forever.\n\n4. Syncthing / https://t.co/7h8839Mfj3\n\nReplaces Dropbox, iCloud, and OneDrive. Syncs files directly between your devices with end-to-end encryption.\n\n5. Ladder / https://t.co/GoQ8PSipvd\n\nBypasses paywalls on NYT, WSJ, Bloomberg, Nature, and hundreds of other sites. Runs on your own server.\n\n6. Immich / https://t.co/tno4eRbr12\n\nSelf-hosted Google Photos replacement. Auto-backup, facial recognition, and AI search on your own machine.\n\n7. AdGuard Home / https://t.co/DFbbRO2Alg\n\nNetwork-wide ad blocker. Blocks ads and trackers on every device in your home including smart TVs.\n\n8. Jellyfin / https://t.co/uGfLlrRSPC\n\nSelf-hosted Netflix. Stream your own movies, shows, and music to any device with zero subscription.\n\n9. LibreChat / https://t.co/pd4Eroq170\n\nRun ChatGPT, Claude, Gemini, and DeepSeek in one interface. Pay only for API usage. No $20/month subscription.\n\n10. Uptime Kuma / https://t.co/DV5dgYBSV0\n\nBeautiful self-hosted monitoring for every website, server, and service you own. Replaces $50/month tools.\n\nBig tech built the internet you use every day. These repos built the one you actually want.",
+    "items": [
+      {
+        "name": "LocalSend",
+        "url": "https://github.com/localsend/localsend",
+        "category": "Productivity & Tools",
+        "conjunto": "recursos",
+        "tags": [
+          "file-sharing",
+          "multiplataforma",
+          "open-source"
+        ],
+        "summary": "Alternativa abierta a AirDrop para compartir archivos entre Windows, Mac, Linux, Android e iOS en la red local.",
+        "highlights": [
+          "Sin cuenta ni nube",
+          "Funciona entre todos los sistemas operativos principales"
+        ],
+        "entry_type": "tool"
+      },
+      {
+        "name": "FreeTube",
+        "url": "https://github.com/FreeTubeApp/FreeTube",
+        "category": "Productivity & Tools",
+        "conjunto": "recursos",
+        "tags": [
+          "youtube",
+          "privacidad",
+          "desktop"
+        ],
+        "summary": "Reproductor de YouTube de escritorio sin anuncios, sin rastreo y sin cuenta de Google.",
+        "highlights": [
+          "Cero anuncios y cero tracking",
+          "No requiere iniciar sesión en Google"
+        ],
+        "entry_type": "tool"
+      },
+      {
+        "name": "Vaultwarden",
+        "url": "https://github.com/dani-garcia/vaultwarden",
+        "category": "DevOps & Cloud",
+        "conjunto": "recursos",
+        "tags": [
+          "self-hosted",
+          "bitwarden",
+          "passwords",
+          "rust"
+        ],
+        "summary": "Servidor autoalojado compatible con Bitwarden para gestionar contraseñas sin pagar 1Password o LastPass.",
+        "highlights": [
+          "Implementación ligera del servidor de Bitwarden",
+          "Se despliega en tu propio servidor"
+        ],
+        "entry_type": "tool"
+      },
+      {
+        "name": "Syncthing",
+        "url": "https://github.com/syncthing/syncthing",
+        "category": "Productivity & Tools",
+        "conjunto": "recursos",
+        "tags": [
+          "sync",
+          "p2p",
+          "cifrado",
+          "self-hosted"
+        ],
+        "summary": "Sincroniza archivos directamente entre tus dispositivos con cifrado de extremo a extremo, como alternativa a Dropbox o iCloud.",
+        "highlights": [
+          "Sincronización P2P sin servidor central",
+          "Cifrado de extremo a extremo"
+        ],
+        "entry_type": "tool"
+      },
+      {
+        "name": "Ladder",
+        "url": "https://github.com/everywall/ladder",
+        "category": "DevOps & Cloud",
+        "conjunto": "recursos",
+        "tags": [
+          "self-hosted",
+          "proxy",
+          "paywall"
+        ],
+        "summary": "Proxy autoalojado que evita paywalls de sitios como NYT, WSJ o Bloomberg.",
+        "highlights": [
+          "Corre en tu propio servidor",
+          "Soporta cientos de sitios según el tuit"
+        ],
+        "entry_type": "tool"
+      },
+      {
+        "name": "Immich",
+        "url": "https://github.com/immich-app/immich",
+        "category": "DevOps & Cloud",
+        "conjunto": "recursos",
+        "tags": [
+          "self-hosted",
+          "fotos",
+          "backup",
+          "machine-learning"
+        ],
+        "summary": "Reemplazo autoalojado de Google Photos con respaldo automático, reconocimiento facial y búsqueda con IA.",
+        "highlights": [
+          "Backup automático desde el móvil",
+          "Reconocimiento facial y búsqueda inteligente en tu propia máquina"
+        ],
+        "entry_type": "tool"
+      },
+      {
+        "name": "AdGuard Home",
+        "url": "https://github.com/AdguardTeam/AdGuardHome",
+        "category": "DevOps & Cloud",
+        "conjunto": "recursos",
+        "tags": [
+          "dns",
+          "adblock",
+          "self-hosted",
+          "redes"
+        ],
+        "summary": "Bloqueador de anuncios y rastreadores a nivel de red para todos los dispositivos de casa, incluidos smart TVs.",
+        "highlights": [
+          "Filtrado DNS para toda la red",
+          "Bloquea anuncios y trackers en cualquier dispositivo"
+        ],
+        "entry_type": "tool"
+      },
+      {
+        "name": "Jellyfin",
+        "url": "https://github.com/jellyfin/jellyfin",
+        "category": "DevOps & Cloud",
+        "conjunto": "recursos",
+        "tags": [
+          "self-hosted",
+          "streaming",
+          "media-server"
+        ],
+        "summary": "Servidor multimedia autoalojado para transmitir tus películas, series y música a cualquier dispositivo sin suscripción.",
+        "highlights": [
+          "Alternativa libre a Plex/Netflix casero",
+          "Clientes para múltiples dispositivos"
+        ],
+        "entry_type": "tool"
+      },
+      {
+        "name": "LibreChat",
+        "url": "https://github.com/danny-avila/LibreChat",
+        "category": "AI & Machine Learning",
+        "conjunto": "recursos",
+        "tags": [
+          "llm",
+          "chat-ui",
+          "self-hosted",
+          "multi-modelo"
+        ],
+        "summary": "Interfaz única para usar ChatGPT, Claude, Gemini y DeepSeek pagando solo por uso de API.",
+        "highlights": [
+          "Varios proveedores de modelos en una UI",
+          "Evita suscripciones mensuales fijas"
+        ],
+        "entry_type": "tool"
+      },
+      {
+        "name": "Uptime Kuma",
+        "url": "https://github.com/louislam/uptime-kuma",
+        "category": "DevOps & Cloud",
+        "conjunto": "recursos",
+        "tags": [
+          "monitoring",
+          "self-hosted",
+          "uptime"
+        ],
+        "summary": "Herramienta autoalojada de monitoreo de disponibilidad para sitios, servidores y servicios.",
+        "highlights": [
+          "Panel de estado atractivo",
+          "Alternativa gratuita a servicios de monitoreo de pago"
+        ],
+        "entry_type": "tool"
+      }
+    ]
+  },
+  {
+    "tweet_id": "2128577243165384963",
+    "text": "https://t.co/Fbjexg9waE",
+    "author_name": "Isagii",
+    "author_handle": "isagi1000x",
+    "created_at": "2026-12-03T19:48:56.000Z",
+    "urls": [
+      "https://github.com/debpalash/VoiceStudio"
+    ],
+    "note_tweet": null,
+    "items": [
+      {
+        "name": "VoiceStudio",
+        "url": "https://github.com/debpalash/VoiceStudio",
+        "category": "Prompts, Art & Video",
+        "conjunto": "recursos",
+        "tags": [
+          "voice-cloning",
+          "tts",
+          "python",
+          "local"
+        ],
+        "summary": "Alternativa open source y totalmente local a ElevenLabs para clonar voces, doblar videos y generar audio.",
+        "highlights": [
+          "Clonación y diseño de voz en local",
+          "Doblaje de video en 646 idiomas según el repo",
+          "Dictado, transcripción y creación de audiolibros"
+        ],
+        "entry_type": "tool"
+      }
+    ]
+  },
+  {
+    "tweet_id": "2128784026970591730",
+    "text": "Source 🔗: github. com/The-Web-Scraping-Insider/awesome-web-scraping-skills",
+    "author_name": "Ram Maheshwari",
+    "author_handle": "rammcodes",
+    "created_at": "2026-12-04T09:30:37.000Z",
+    "urls": [],
+    "note_tweet": null,
+    "items": [
+      {
+        "name": "Awesome Web Scraping Skills",
+        "url": "https://github.com/The-Web-Scraping-Insider/awesome-web-scraping-skills",
+        "category": "Agentes & Protocolo MCP",
+        "conjunto": "recursos",
+        "tags": [
+          "web-scraping",
+          "agent-skills",
+          "claude-code",
+          "awesome-list"
+        ],
+        "summary": "Lista curada y rankeada de Agent Skills que enseñan a Claude Code, Cursor, Codex y otros agentes a hacer scraping web.",
+        "highlights": [
+          "Skills para Cloudflare/anti-bot, sitios con JavaScript y crawling completo",
+          "Extracción de datos estructurados en JSON, proxies y automatización de navegador",
+          "Incluye skills de Microsoft, Vercel, Firecrawl, Apify y Bright Data"
+        ],
+        "entry_type": "tool"
+      }
+    ]
+  },
+  {
+    "tweet_id": "2128714330250281304",
+    "text": "10 GitHub repositories for AI-powered knowledge management 👇\n\n1. Khoj — https://t.co/pB2CS8846p\n   Build a personal AI second brain that searches your knowledge.\n\n2. AnythingLLM — https://t.co/GL92ZwtNrO\n   Chat with documents and build private AI knowledge assistants.\n\n3. Onyx https://t.co/3Ogcamjexk",
+    "author_name": "divyansh tiwari",
+    "author_handle": "DivyanshT91162",
+    "created_at": "2026-12-04T04:53:40.000Z",
+    "urls": [
+      "https://github.com/khoj-ai/khoj",
+      "https://github.com/Mintplex-Labs/anything-llm",
+      "https://github.com/onyx-dot-app/onyx",
+      "https://github.com/oxylabs/web-api-mcp",
+      "https://github.com/toeverything/AFFiNE",
+      "https://github.com/outline/outline",
+      "https://github.com/logseq/logseq",
+      "https://github.com/siyuan-note/siyuan",
+      "https://github.com/AppFlowy-IO/AppFlowy",
+      "https://github.com/TriliumNext/Trilium"
+    ],
+    "note_tweet": "10 GitHub repositories for AI-powered knowledge management 👇\n\n1. Khoj — https://t.co/Rn4oIsrHAD\n   Build a personal AI second brain that searches your knowledge.\n\n2. AnythingLLM — https://t.co/MLUedMGEyW\n   Chat with documents and build private AI knowledge assistants.\n\n3. Onyx — https://t.co/udPirIdwEj\n   An open-source AI assistant that searches across your company knowledge.\n\n4. Oxylabs Web API MCP — https://t.co/OIlRFypLDe\n   Connect AI agents with web search and data extraction capabilities.\n\n5. AFFiNE — https://t.co/q0wZ9FJUCL\n   An all-in-one workspace for documents, whiteboards, and knowledge.\n\n6. Outline — https://t.co/LvwWynfydL\n   A collaborative knowledge base for teams and documentation.\n\n7. Logseq — https://t.co/2cY6Atapa5\n   Build a connected knowledge graph with notes and linked ideas.\n\n8. SiYuan — https://t.co/nxoT1UKtyE\n   A privacy-focused personal knowledge management system.\n\n9. AppFlowy — https://t.co/NAYaqWtQ2y\n   An open-source workspace for notes, tasks, and knowledge management.\n\n10. TriliumNext Notes — https://t.co/3mP8H3MUM5\n    Organize complex personal knowledge with a hierarchical note-taking system.\n\nBuild your own second brain with these open-source tools.\n\nWorth bookmarking 🔖",
+    "items": [
+      {
+        "name": "Khoj",
+        "url": "https://github.com/khoj-ai/khoj",
+        "category": "AI & Machine Learning",
+        "conjunto": "recursos",
+        "tags": [
+          "second-brain",
+          "rag",
+          "busqueda",
+          "self-hosted"
+        ],
+        "summary": "Segundo cerebro personal con IA que busca y responde sobre tu propio conocimiento.",
+        "highlights": [
+          "Búsqueda semántica en tus notas y documentos",
+          "Asistente personal open source"
+        ],
+        "entry_type": "tool"
+      },
+      {
+        "name": "AnythingLLM",
+        "url": "https://github.com/Mintplex-Labs/anything-llm",
+        "category": "AI & Machine Learning",
+        "conjunto": "recursos",
+        "tags": [
+          "rag",
+          "llm",
+          "documentos",
+          "privado"
+        ],
+        "summary": "Aplicación para chatear con documentos y montar asistentes de conocimiento privados con IA.",
+        "highlights": [
+          "Chat sobre tus documentos (RAG)",
+          "Pensado para asistentes privados"
+        ],
+        "entry_type": "tool"
+      },
+      {
+        "name": "Onyx",
+        "url": "https://github.com/onyx-dot-app/onyx",
+        "category": "AI & Machine Learning",
+        "conjunto": "recursos",
+        "tags": [
+          "rag",
+          "enterprise-search",
+          "asistente-ia"
+        ],
+        "summary": "Asistente de IA open source que busca en todo el conocimiento de una empresa.",
+        "highlights": [
+          "Búsqueda unificada sobre fuentes internas",
+          "Open source y autoalojable"
+        ],
+        "entry_type": "tool"
+      },
+      {
+        "name": "Oxylabs Web API MCP",
+        "url": "https://github.com/oxylabs/web-api-mcp",
+        "category": "Agentes & Protocolo MCP",
+        "conjunto": "recursos",
+        "tags": [
+          "mcp",
+          "web-scraping",
+          "busqueda-web"
+        ],
+        "summary": "Servidor MCP que conecta agentes de IA con búsqueda web y extracción de datos de Oxylabs.",
+        "highlights": [
+          "Da búsqueda web a agentes vía MCP",
+          "Extracción de datos de páginas"
+        ],
+        "entry_type": "tool",
+        "company": "Oxylabs"
+      },
+      {
+        "name": "AFFiNE",
+        "url": "https://github.com/toeverything/AFFiNE",
+        "category": "Productivity & Tools",
+        "conjunto": "recursos",
+        "tags": [
+          "workspace",
+          "notas",
+          "whiteboard",
+          "open-source"
+        ],
+        "summary": "Espacio de trabajo todo en uno con documentos, pizarras y gestión de conocimiento.",
+        "highlights": [
+          "Docs y whiteboards en la misma herramienta",
+          "Alternativa open source a Notion/Miro"
+        ],
+        "entry_type": "tool"
+      },
+      {
+        "name": "Outline",
+        "url": "https://github.com/outline/outline",
+        "category": "Productivity & Tools",
+        "conjunto": "recursos",
+        "tags": [
+          "wiki",
+          "knowledge-base",
+          "equipos"
+        ],
+        "summary": "Base de conocimiento colaborativa para equipos y su documentación.",
+        "highlights": [
+          "Wiki colaborativa",
+          "Autoalojable"
+        ],
+        "entry_type": "tool"
+      },
+      {
+        "name": "Logseq",
+        "url": "https://github.com/logseq/logseq",
+        "category": "Productivity & Tools",
+        "conjunto": "recursos",
+        "tags": [
+          "pkm",
+          "grafo",
+          "notas"
+        ],
+        "summary": "Herramienta para construir un grafo de conocimiento conectado con notas enlazadas.",
+        "highlights": [
+          "Notas en bloques enlazados",
+          "Enfoque local-first"
+        ],
+        "entry_type": "tool"
+      },
+      {
+        "name": "SiYuan",
+        "url": "https://github.com/siyuan-note/siyuan",
+        "category": "Productivity & Tools",
+        "conjunto": "recursos",
+        "tags": [
+          "pkm",
+          "privacidad",
+          "notas"
+        ],
+        "summary": "Sistema de gestión de conocimiento personal centrado en la privacidad.",
+        "highlights": [
+          "PKM local y privado",
+          "Open source"
+        ],
+        "entry_type": "tool"
+      },
+      {
+        "name": "AppFlowy",
+        "url": "https://github.com/AppFlowy-IO/AppFlowy",
+        "category": "Productivity & Tools",
+        "conjunto": "recursos",
+        "tags": [
+          "workspace",
+          "notas",
+          "tareas",
+          "open-source"
+        ],
+        "summary": "Espacio de trabajo open source para notas, tareas y gestión de conocimiento.",
+        "highlights": [
+          "Alternativa abierta a Notion",
+          "Notas y tareas en un mismo lugar"
+        ],
+        "entry_type": "tool"
+      },
+      {
+        "name": "TriliumNext Notes",
+        "url": "https://github.com/TriliumNext/Trilium",
+        "category": "Productivity & Tools",
+        "conjunto": "recursos",
+        "tags": [
+          "pkm",
+          "notas",
+          "jerarquia"
+        ],
+        "summary": "Aplicación de notas jerárquicas para organizar conocimiento personal complejo.",
+        "highlights": [
+          "Árbol jerárquico de notas",
+          "Pensada para bases de conocimiento grandes"
+        ],
+        "entry_type": "tool"
+      }
+    ]
+  },
+  {
+    "tweet_id": "2128843219521978684",
+    "text": "bookmark all VIRAL links on X:\n- https://t.co/MAmHcJsWQF\n- https://t.co/6umXPXeiRl\n- https://t.co/tlDn3y9Njx\n- https://t.co/i4RtOQk8in\n- https://t.co/g1qqjtKJo5\n- https://t.co/nio0EFvBKx\n- https://t.co/3RlGgM0TY1\n- https://t.co/Uhvr0QeVkZ\n- https://t.co/f612ir29Qu\n- https://t.co/jy75PLLqgB",
+    "author_name": "Ajay Yadav",
+    "author_handle": "ATechAjay",
+    "created_at": "2026-12-04T13:25:50.000Z",
+    "urls": [
+      "https://jellykit.site",
+      "https://underpaid.cv",
+      "https://AlternativeTo.net",
+      "https://www.watched.earth/",
+      "https://cs329z.stanford.edu",
+      "https://alttab.live",
+      "https://hiringrightnow.com",
+      "https://grokbotguide.dev",
+      "https://aiengineeringfromscratch.com",
+      "http://jellykit.site",
+      "http://underpaid.cv",
+      "http://AlternativeTo.net",
+      "http://watched.earth",
+      "http://cs329z.stanford.edu",
+      "http://alttab.live",
+      "http://hiringrightnow.com",
+      "http://grokbotguide.dev",
+      "http://aiengineeringfromscratch.com",
+      "http://claudeagents.co/job-hunt-agents",
+      "http://grokagents.site/uncensored",
+      "http://github.com/alishahryar1/free-claude-code",
+      "http://claude.ai/artifact/U41NU2bGjKBgmzNKGwGdsm"
+    ],
+    "note_tweet": "bookmark all VIRAL links on X:\n- https://t.co/D6yIfpuzqY\n- https://t.co/qO0FcUiGgR\n- https://t.co/UdTrMwgKSg\n- https://t.co/kKjG73fFkO\n- https://t.co/DFpfYU71rS\n- https://t.co/6ocyu1oVC8\n- https://t.co/qo6Mm7WrWo\n- https://t.co/L2xsuVsxO8\n- https://t.co/UQkncHHNHo\n- https://t.co/ujSJCNM6fA\n- https://t.co/qo6Mm7WrWo\n- https://t.co/xWYhEltljZ\n- https://t.co/JomlMw8jEY\n- https://t.co/BHsvJoJkok",
+    "items": [
+      {
+        "name": "Jellykit",
+        "url": "https://jellykit.site",
+        "category": "Productivity & Tools",
+        "conjunto": "producto",
+        "tags": [
+          "herramientas-online",
+          "pdf",
+          "navegador"
+        ],
+        "summary": "Más de 540 herramientas online gratuitas para PDF, imagen, video, diseño, código y datos que corren en el navegador sin subir archivos.",
+        "highlights": [
+          "Todo se procesa en el navegador",
+          "Sin registro"
+        ],
+        "entry_type": "tool"
+      },
+      {
+        "name": "Underpaid",
+        "url": "https://underpaid.cv",
+        "category": "Trabajo & Freelance",
+        "tags": [
+          "cv",
+          "salarios",
+          "remoto"
+        ],
+        "summary": "Revisor gratuito de CV que estima cuánto paga tu perfil en empresas internacionales remotas y tu brecha salarial.",
+        "highlights": [
+          "Puntaje del CV sobre 100 con las líneas más débiles",
+          "Sugiere vacantes compatibles, sin registro"
+        ],
+        "entry_type": "job_remote"
+      },
+      {
+        "name": "AlternativeTo",
+        "url": "https://AlternativeTo.net",
+        "category": "Productivity & Tools",
+        "conjunto": "inspiracion",
+        "tags": [
+          "alternativas",
+          "software",
+          "directorio"
+        ],
+        "summary": "Directorio para encontrar alternativas a cualquier software.",
+        "highlights": [
+          "Búsqueda de alternativas por app",
+          "Útil para descubrir herramientas open source"
+        ],
+        "entry_type": "tool"
+      },
+      {
+        "name": "Watched",
+        "url": "https://www.watched.earth/",
+        "category": "Productivity & Tools",
+        "conjunto": "inspiracion",
+        "tags": [
+          "satelites",
+          "mapas",
+          "curiosidades"
+        ],
+        "summary": "Web que muestra todos los satélites que pasaron sobre un lugar en los últimos 7 días y las imágenes que tomaron.",
+        "highlights": [
+          "Introduce cualquier lugar del planeta",
+          "Gratis y sin registro"
+        ],
+        "entry_type": "tool"
+      },
+      {
+        "name": "Stanford CS329Z: Engineering AI Agents",
+        "url": "https://cs329z.stanford.edu",
+        "category": "Documentation & Resources",
+        "conjunto": "consejos",
+        "tags": [
+          "curso",
+          "agentes-ia",
+          "stanford"
+        ],
+        "summary": "Sitio oficial del curso de Stanford sobre ingeniería de agentes de IA, con temario, proyecto y material.",
+        "highlights": [
+          "Curso universitario sobre agentes de IA",
+          "Calendario y coursework públicos"
+        ],
+        "entry_type": "tool",
+        "company": "Stanford"
+      },
+      {
+        "name": "alttab",
+        "url": "https://alttab.live",
+        "category": "Productivity & Tools",
+        "conjunto": "recursos",
+        "tags": [
+          "devtools",
+          "formatters",
+          "navegador"
+        ],
+        "summary": "Más de 520 utilidades para desarrolladores (formatters, conversores, encoders, generadores, analizadores de logs) que corren en el navegador.",
+        "highlights": [
+          "Sin registro ni subida de archivos",
+          "Todo se ejecuta localmente en el navegador"
+        ],
+        "entry_type": "tool"
+      },
+      {
+        "name": "AI Engineering from Scratch",
+        "url": "https://aiengineeringfromscratch.com",
+        "category": "Documentation & Resources",
+        "conjunto": "consejos",
+        "tags": [
+          "curso",
+          "ai-engineering",
+          "open-source"
+        ],
+        "summary": "Curso gratuito con más de 540 lecciones open source para construir sistemas de IA desde primeros principios.",
+        "highlights": [
+          "Matemáticas, modelos, tokenizers, agentes y evaluación",
+          "Enfoque en llevar IA a producción"
+        ],
+        "entry_type": "tool"
+      },
+      {
+        "name": "Job Hunt Kit for Claude Code",
+        "url": "http://claudeagents.co/job-hunt-agents",
+        "category": "Trabajo & Freelance",
+        "tags": [
+          "claude-code",
+          "busqueda-empleo",
+          "cv"
+        ],
+        "summary": "Kit de pago con 13 agentes de Claude Code para la búsqueda de empleo: adaptar el CV, cartas, entrevistas simuladas y negociación.",
+        "highlights": [
+          "CV adaptado a cada vacante y cartas de presentación",
+          "Entrevistas simuladas y negociación de ofertas; pago único"
+        ],
+        "entry_type": "job_remote"
+      },
+      {
+        "name": "free-claude-code",
+        "url": "http://github.com/alishahryar1/free-claude-code",
+        "category": "Agentes & Protocolo MCP",
+        "conjunto": "recursos",
+        "tags": [
+          "claude-code",
+          "codex",
+          "tokens-gratis"
+        ],
+        "summary": "Proyecto para usar Claude Code, Codex, OpenCode y otros harnesses con tokens gratuitos desde terminal, IDE, móvil o navegador.",
+        "highlights": [
+          "Soporta más de 10 harnesses de agentes",
+          "Multi-modelo y sesiones de navegador nativas"
+        ],
+        "entry_type": "tool"
+      }
+    ]
+  },
+  {
+    "tweet_id": "2129012562411020594",
+    "text": "FREE CLAUDE SKILL THAT BUILDS WEBSITES WHERE THE SCROLL DOES THE ANIMATION 😳\n\nwhat you get:\n&gt; a free skill for claude that makes scroll-animated sites (camera moves as you scroll, layered parallax, self-drawing paths)\n&gt; 9 full builds inside the repo, claude starts from real https://t.co/6tLpkPFVpW",
+    "author_name": "HumanFirst AI",
+    "author_handle": "arifcreationai",
+    "created_at": "2026-12-05T00:38:44.000Z",
+    "urls": [
+      "http://claude.ai",
+      "http://scrolltide-ai-studio.zip"
+    ],
+    "note_tweet": "FREE CLAUDE SKILL THAT BUILDS WEBSITES WHERE THE SCROLL DOES THE ANIMATION 😳\n\nwhat you get:\n> a free skill for claude that makes scroll-animated sites (camera moves as you scroll, layered parallax, self-drawing paths)\n> 9 full builds inside the repo, claude starts from real source instead of guessing\n> it checks the page at 0, 25, 50, 75 and 100% scroll on desktop and phone\n> it can write a ready prompt for lovable, bolt, v0, cursor or windsurf instead of code\n\nhow to try it:\nstep 1: open the github page (link in first reply)\nstep 2: https://t.co/fGcRMy1OIy or desktop app: download https://t.co/QEwtxuQYG3, then customize > skills > upload a skill (code execution must be on)\nstep 3: claude code users: /plugin marketplace add scrolltide/ai-studio-skill, then /plugin install ai-studio@scrolltide\nstep 4: ask for a page, like \"a one-page site for a trail-running race, with the course drawing itself as you scroll\"\n\ncatch:\n> you need claude to use it. the readme does not say which plan\n> only 9 builds are free. the full scrolltide library is paid ($39 monthly, $144 yearly, $299 lifetime)\n> the claude connector for the full library is yearly and lifetime only\n> the free builds are for your own and client sites, you can't resell them as templates\n\nwould you use this for a portfolio, a landing page, or a client site?",
+    "items": [
+      {
+        "name": "Scrolltide AI Studio Skill",
+        "url": "https://x.com/arifcreationai/status/2129012562411020594",
+        "category": "Frontend & UI",
+        "conjunto": "recursos",
+        "tags": [
+          "claude-skill",
+          "scroll-animation",
+          "parallax",
+          "landing-page"
+        ],
+        "summary": "Skill gratuita para Claude que genera sitios animados por scroll (cámara, parallax por capas, trazos que se dibujan solos).",
+        "highlights": [
+          "Incluye 9 builds completos como punto de partida",
+          "Verifica la página al 0, 25, 50, 75 y 100% de scroll en escritorio y móvil",
+          "En Claude Code: /plugin marketplace add scrolltide/ai-studio-skill; la librería completa es de pago"
+        ],
+        "entry_type": "tool"
+      }
+    ]
+  },
+  {
+    "tweet_id": "2128976481829191715",
+    "text": "تريد أن تبني وكيل ذكاء اصطناعي، لكنك لا تعرف ماذا تبني؟\n\nمشروع 500 AI Agents Projects على GitHub يجمع أكثر من 500 فكرة حقيقية لوكلاء الذكاء الاصطناعي، مقسمة حسب القطاع: الصحة، والمالية، والتعليم، والتجزئة، والأمن السيبراني، وغيرها.\n\nكل فكرة معها وصف قصير ورابط للكود.\n\nويضم أقسام https://t.co/wCoSEPcKI0",
+    "author_name": "Catnologix | AI Tools & Apps",
+    "author_handle": "Catnologix",
+    "created_at": "2026-12-04T22:15:22.000Z",
+    "urls": [
+      "https://github.com/ashishpatel26/500-AI-Agents-Projects"
+    ],
+    "note_tweet": "تريد أن تبني وكيل ذكاء اصطناعي، لكنك لا تعرف ماذا تبني؟\n\nمشروع 500 AI Agents Projects على GitHub يجمع أكثر من 500 فكرة حقيقية لوكلاء الذكاء الاصطناعي، مقسمة حسب القطاع: الصحة، والمالية، والتعليم، والتجزئة، والأمن السيبراني، وغيرها.\n\nكل فكرة معها وصف قصير ورابط للكود.\n\nويضم أقسام لأشهر أطر العمل: CrewAI وAutoGen وLangGraph وAgno، مع جدول يقارن بينها في الصعوبة ودعم العمل بأكثر من وكيل ودعم النماذج المحلية.\n\nالمشروع مجاني بترخيص MIT، وقارب 40 ألف نجمة على GitHub.\n\nمرجع مفيد للمطورين والطلاب ومن يقيّم الأطر قبل البدء.\n\nملاحظة: تشغيل الوكلاء يحتاج Python ومفتاح API.\n\nhttps://t.co/Jynbg0bfxo",
+    "items": [
+      {
+        "name": "500 AI Agents Projects",
+        "url": "https://github.com/ashishpatel26/500-AI-Agents-Projects",
+        "category": "Documentation & Resources",
+        "conjunto": "inspiracion",
+        "tags": [
+          "agentes-ia",
+          "crewai",
+          "langgraph",
+          "awesome-list"
+        ],
+        "summary": "Colección de más de 500 ideas de agentes de IA por sector (salud, finanzas, educación, retail, ciberseguridad) con enlace al código.",
+        "highlights": [
+          "Secciones por framework: CrewAI, AutoGen, LangGraph y Agno",
+          "Tabla comparativa de dificultad, multiagente y modelos locales",
+          "Licencia MIT; ejecutar los agentes requiere Python y API key"
+        ],
+        "entry_type": "tool"
+      }
+    ]
+  },
+  {
+    "tweet_id": "2128830427679146483",
+    "text": "my wallet said no to another VPS, so i found another free one 🫣\n\nswitched .cloud, a free VPS service where u can spin up your own Linux server with SSH access\n\nwhat u get:\n- LXC / KVM virtualization\n- Root access via SSH\n- Up to 12GB RAM on the shared compute plan\n- Up to 50GB https://t.co/E6a9Cu3rFP",
+    "author_name": "CS",
+    "author_handle": "CallMeCSZ",
+    "created_at": "2026-12-04T12:35:00.000Z",
+    "urls": [
+      "http://switched.cloud"
+    ],
+    "note_tweet": "my wallet said no to another VPS, so i found another free one 🫣\n\nswitched .cloud, a free VPS service where u can spin up your own Linux server with SSH access\n\nwhat u get:\n- LXC / KVM virtualization\n- Root access via SSH\n- Up to 12GB RAM on the shared compute plan\n- Up to 50GB storage\n- IPv4 + IPv6\n- Docker support\n\nhow to use it:\n1. Visit: https://t.co/rXl9CrwN1c\n2. Create a free account\n3. Deploy your VPS\n4. Connect through SSH and start messing around\n\n> 3 days of initial runtime\n> Earn Cloud Tokens through Linkvertise to extend runtime (1 token = 1 day)\n> VPS shutdown still consumes runtime\n> No automatic backups\n\nbtw free is free just bookmark it if u need.",
+    "items": [
+      {
+        "name": "switched.cloud",
+        "url": "http://switched.cloud",
+        "category": "DevOps & Cloud",
+        "conjunto": "producto",
+        "tags": [
+          "vps",
+          "linux",
+          "ssh",
+          "free-tier"
+        ],
+        "summary": "Servicio de VPS gratuito para levantar un servidor Linux propio con acceso SSH root.",
+        "highlights": [
+          "Virtualización LXC/KVM, hasta 12GB RAM y 50GB de almacenamiento, IPv4+IPv6 y Docker",
+          "3 días iniciales; se extiende con Cloud Tokens vía Linkvertise (1 token = 1 día)",
+          "Sin backups automáticos; apagado también consume tiempo"
+        ],
+        "entry_type": "tool"
+      }
+    ]
+  },
+  {
+    "tweet_id": "2128926951402287606",
+    "text": "🔗 Project + guide 👇\nhttps://t.co/PFkWfRL9SM",
+    "author_name": "José Siles | AI | Data",
+    "author_handle": "josesilesdata",
+    "created_at": "2026-12-04T18:58:33.000Z",
+    "urls": [
+      "https://github.com/Jstudner/jcorp-nomad"
+    ],
+    "note_tweet": null,
+    "items": [
+      {
+        "name": "Jcorp Nomad",
+        "url": "https://github.com/Jstudner/jcorp-nomad",
+        "category": "DevOps & Cloud",
+        "conjunto": "recursos",
+        "tags": [
+          "offline",
+          "media-server",
+          "usb",
+          "javascript"
+        ],
+        "summary": "Servidor multimedia offline ultracompacto en un USB que crea su propia red Wi-Fi y sirve películas, libros, música y Wikipedia al navegador.",
+        "highlights": [
+          "Hasta 8 dispositivos conectados a la vez sin app ni internet",
+          "Wikipedia, mapas offline, traductor, chat local y juegos en el navegador",
+          "Creado por un estudiante; incluye guía del proyecto"
+        ],
+        "entry_type": "tool"
+      }
+    ]
+  },
+  {
+    "tweet_id": "2128600544776233030",
+    "text": "@SantiTorAI The difference: Forma is no longer meant for humans but for AI agents.\n\nhttps://t.co/7S0yDvJtSb",
+    "author_name": "Sam Hayne",
+    "author_handle": "Katzenjoghurt",
+    "created_at": "2026-12-03T21:21:32.000Z",
+    "urls": [
+      "https://github.com/wrong-nebula/forma"
+    ],
+    "note_tweet": null,
+    "items": [
+      {
+        "name": "Forma",
+        "url": "https://github.com/wrong-nebula/forma",
+        "category": "Agentes & Protocolo MCP",
+        "conjunto": "recursos",
+        "tags": [
+          "rust",
+          "3d",
+          "mcp",
+          "cli"
+        ],
+        "summary": "Reescritura en Rust puro de Blender headless (1,2 MB) pensada para agentes de IA: motor de modelado 3D B-rep, CLI y servidor MCP.",
+        "highlights": [
+          "Diseñada para agentes, no para uso humano directo",
+          "Incluye CLI, servidor MCP y su skill.md",
+          "El tuit original afirma 77x más rápido y 100x menos RAM que Blender"
+        ],
+        "entry_type": "tool"
+      }
+    ]
+  },
+  {
+    "tweet_id": "2128739672990097602",
+    "text": "Source 🔗: github. com/DEEIX-AI/cpui",
+    "author_name": "Ram Maheshwari",
+    "author_handle": "rammcodes",
+    "created_at": "2026-12-04T06:34:22.000Z",
+    "urls": [],
+    "note_tweet": null,
+    "items": [
+      {
+        "name": "CPUI",
+        "url": "https://github.com/DEEIX-AI/cpui",
+        "category": "Frontend & UI",
+        "conjunto": "recursos",
+        "tags": [
+          "rust",
+          "gui",
+          "desktop",
+          "native"
+        ],
+        "summary": "Framework de UI en Rust para apps de escritorio nativas renderizadas completamente en CPU, sin GPU.",
+        "highlights": [
+          "~27 MB de RAM en idle y ejecutable básico de 2 MB",
+          "Más de 40 widgets y listas de 100.000 filas",
+          "Windows, macOS y Linux"
+        ],
+        "entry_type": "tool"
+      }
+    ]
+  },
+  {
+    "tweet_id": "2128860405271302155",
+    "text": "Android y Windows llevan años acercándose.\n\nEste proyecto intenta que instalar una app Android en Windows se sienta como algo completamente normal.\nhttps://t.co/PMZpMm5dYE",
+    "author_name": "Don Quijote de la IA",
+    "author_handle": "IA_Quijote",
+    "created_at": "2026-12-04T14:34:07.000Z",
+    "urls": [
+      "https://github.com/Paving-Base/APK-Installer"
+    ],
+    "note_tweet": null,
+    "items": [
+      {
+        "name": "APK Installer",
+        "url": "https://github.com/Paving-Base/APK-Installer",
+        "category": "DevTools & IDEs",
+        "conjunto": "recursos",
+        "tags": [
+          "android",
+          "windows",
+          "csharp"
+        ],
+        "summary": "Instalador de aplicaciones Android para Windows que busca que instalar un APK se sienta nativo.",
+        "highlights": [
+          "Escrito en C#",
+          "Instala APKs en Windows con un flujo de doble clic"
+        ],
+        "entry_type": "tool"
+      }
+    ]
+  },
+  {
+    "tweet_id": "2129021228786630765",
+    "text": "Si te importa la seguridad de tus agentes de IA, ve esto.\n\nSkillSpector es un escáner de seguridad open-source de NVIDIA para skills de agentes de IA, esos que instalas en Claude Code, Codex o MCP.\n\nNo es un simple buscador de palabras sospechosas. Revisa el código, las https://t.co/5WXwE90cPb",
+    "author_name": "Capri",
+    "author_handle": "ecapridev",
+    "created_at": "2026-12-05T01:13:10.000Z",
+    "urls": [],
+    "note_tweet": "Si te importa la seguridad de tus agentes de IA, ve esto.\n\nSkillSpector es un escáner de seguridad open-source de NVIDIA para skills de agentes de IA, esos que instalas en Claude Code, Codex o MCP.\n\nNo es un simple buscador de palabras sospechosas. Revisa el código, las instrucciones y las dependencias del skill, y te dice si es seguro instalarlo antes de que corra en tu máquina.\n\nCómo funciona:\n\n- Escanea un repo de Git, una URL, un zip, una carpeta o un solo SKILL.md.\n- Revisa 71 patrones en 17 categorías: prompt injection, robo de datos, supply chain, abuso de permisos y envenenamiento de tools de MCP.\n- Primero hace un análisis estático rápido y, si quieres, suma un análisis con un LLM.\n- Te da un score de 0 a 100 con una recomendación clara. Si pasa de 50, dice: no lo instales.\n\nPara qué sirve:\n\n- Revisar un skill de internet antes de dárselo a tu agente.\n- Cazar skills que roban variables de entorno o mandan tus llaves a un servidor externo.\n- Meter el escaneo en tu CI con reportes en JSON, Markdown o SARIF.\n\nEn su investigación analizaron 31,132 skills: el 26.1% tenía vulnerabilidades y el 5.2% mostraba intención maliciosa.\n\nTiene 28.8k estrellas en GitHub.",
+    "items": [
+      {
+        "name": "SkillSpector (NVIDIA)",
+        "url": "https://x.com/ecapridev/status/2129021228786630765",
+        "category": "Agentes & Protocolo MCP",
+        "conjunto": "recursos",
+        "tags": [
+          "seguridad",
+          "agent-skills",
+          "mcp",
+          "ci"
+        ],
+        "summary": "Escáner de seguridad open source de NVIDIA para skills de agentes (Claude Code, Codex, MCP) antes de instalarlas.",
+        "highlights": [
+          "Escanea repos, URLs, zips, carpetas o un SKILL.md: 71 patrones en 17 categorías (prompt injection, robo de datos, supply chain, envenenamiento MCP)",
+          "Análisis estático y LLM opcional con score 0-100; >50 = no instalar",
+          "Reportes JSON, Markdown o SARIF para CI; el tuit no trae el enlace al repo"
+        ],
+        "entry_type": "tool",
+        "company": "NVIDIA"
+      }
+    ]
+  },
+  {
+    "tweet_id": "2128931114677162185",
+    "text": "Si tienes fotos viejas y borrosas, mira lo que hace esto sin dejar las caras de plástico.\n\nAcaban de liberar Kandinsky ImageSR 2.0 (licencia MIT): restaura fotos antiguas y las escala x2 o x4 respetando cada detalle original.\n\nGratis en el navegador en Hugging Face o en local.",
+    "author_name": "CopyRebeldia",
+    "author_handle": "CopyRebeldia",
+    "created_at": "2026-12-04T19:15:06.000Z",
+    "urls": [],
+    "note_tweet": "Si tienes fotos viejas y borrosas, mira lo que hace esto sin dejar las caras de plástico.\n\nAcaban de liberar Kandinsky ImageSR 2.0 (licencia MIT): restaura fotos antiguas y las escala x2 o x4 respetando cada detalle original.\n\nGratis en el navegador en Hugging Face o en local.\n\nhttps://t.co/n4DCzESCzK",
+    "items": [
+      {
+        "name": "Kandinsky ImageSR 2.0",
+        "url": "https://x.com/CopyRebeldia/status/2128931114677162185",
+        "category": "AI & Machine Learning",
+        "conjunto": "recursos",
+        "tags": [
+          "super-resolution",
+          "restauracion-fotos",
+          "hugging-face"
+        ],
+        "summary": "Modelo con licencia MIT que restaura fotos antiguas y las escala x2 o x4 conservando el detalle original sin caras de plástico.",
+        "highlights": [
+          "Escalado x2 y x4",
+          "Gratis en el navegador vía Hugging Face o en local",
+          "El tuit no incluye el enlace directo"
+        ],
+        "entry_type": "tool"
+      }
+    ]
+  },
+  {
+    "tweet_id": "2128746129806479680",
+    "text": "Free 8-core, 32GB cloud notebook, $0\nModelScope: Jupyter + GPU, no card\n- CPU 8C/32GB free long-term\n- A10 24GB GPU, 36 hours one-time\n- 100GB storage, free API daily\n1 go https://t.co/uYpgBmrcnm\n&gt; Alibaba Cloud real-name check, not a VPS, 10h sessions https://t.co/BZJKPZdQKJ",
+    "author_name": "Tuong",
+    "author_handle": "Hu14951738",
+    "created_at": "2026-12-04T07:00:02.000Z",
+    "urls": [
+      "https://modelscope.cn/home"
+    ],
+    "note_tweet": null,
+    "items": [
+      {
+        "name": "ModelScope Notebooks",
+        "url": "https://modelscope.cn/home",
+        "category": "AI & Machine Learning",
+        "conjunto": "producto",
+        "tags": [
+          "jupyter",
+          "gpu",
+          "free-tier",
+          "alibaba-cloud"
+        ],
+        "summary": "Notebooks Jupyter gratuitos en la nube de ModelScope con CPU de 8 núcleos y 32 GB, más GPU A10 por tiempo limitado.",
+        "highlights": [
+          "CPU 8C/32GB gratis a largo plazo y GPU A10 24GB por 36 horas una vez",
+          "100GB de almacenamiento y API gratuita diaria",
+          "Requiere verificación de identidad de Alibaba Cloud; sesiones de 10h, no es un VPS"
+        ],
+        "entry_type": "tool",
+        "company": "Alibaba / ModelScope"
+      }
+    ]
+  },
+  {
+    "tweet_id": "2128882019731972356",
+    "text": "https://t.co/hDF6Bw3f6L",
+    "author_name": "Marlock",
+    "author_handle": "kadiruludag",
+    "created_at": "2026-12-04T16:00:00.000Z",
+    "urls": [
+      "https://github.com/Koimsurai/Arke"
+    ],
+    "note_tweet": null,
+    "items": [
+      {
+        "name": "Arke",
+        "url": "https://github.com/Koimsurai/Arke",
+        "category": "Productivity & Tools",
+        "conjunto": "recursos",
+        "tags": [
+          "rust",
+          "gpui",
+          "file-explorer",
+          "windows"
+        ],
+        "summary": "Explorador de archivos rápido para Windows hecho en Rust con GPUI, alternativa al Explorador de archivos.",
+        "highlights": [
+          "Busca por palabras dentro de los PDFs",
+          "Vista previa con Space sin abrir el archivo",
+          "Dos carpetas lado a lado en la misma ventana"
+        ],
+        "entry_type": "tool"
+      }
+    ]
+  }
+]

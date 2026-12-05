@@ -1,18 +1,24 @@
 ---
 name: free-claude-code
-url: 'https://github.com/Alishahryar1/free-claude-code'
+url: 'https://github.com/alishahryar1/free-claude-code'
 category: Agentes & Protocolo MCP
 conjunto: recursos
 tags:
   - claude-code
   - agentes
   - coding
+  - codex
+  - tokens-gratis
 status: to_try
 date_added: '2026-11-20'
 created_at: '2026-11-20T04:21:03.994Z'
+updated_at: '2026-12-05T04:22:06.738Z'
 source_tweet: 'https://x.com/so_ainsight/status/2123252436093829531'
-author: そう@『n8nの教科書』マイナビ出版 10/22発売
-author_handle: so_ainsight
+source_tweets:
+  - 'https://x.com/so_ainsight/status/2123252436093829531'
+  - 'https://x.com/ATechAjay/status/2128843219521978684'
+author: Ajay Yadav
+author_handle: ATechAjay
 entry_type: tool
 company: そう@『n8nの教科書』マイナビ出版 10/22発売
 classified_by: Importado del vault

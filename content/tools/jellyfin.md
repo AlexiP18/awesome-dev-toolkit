@@ -11,13 +11,14 @@ tags:
 status: to_try
 date_added: '2026-11-14'
 created_at: '2026-11-14T04:14:30.826Z'
-updated_at: '2026-11-18T04:20:54.012Z'
+updated_at: '2026-12-05T04:22:05.431Z'
 source_tweet: 'https://x.com/Fluyeporlaweb/status/2120952769259733282'
 source_tweets:
   - 'https://x.com/Fluyeporlaweb/status/2120952769259733282'
   - 'https://x.com/HeLi8866/status/2121510272880054718'
-author: 何笠同学
-author_handle: HeLi8866
+  - 'https://x.com/JafarNajafov/status/2128796529909797204'
+author: Jafar Najafov
+author_handle: JafarNajafov
 entry_type: tool
 company: PA13L0
 classified_by: Importado del vault

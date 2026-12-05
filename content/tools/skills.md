@@ -17,11 +17,12 @@ tags:
   - testing
   - debugging
   - claude
+  - ingenieria
 stars: 309352
 status: to_try
 date_added: '2026-11-02'
 created_at: '2026-11-02T03:24:23.140Z'
-updated_at: '2026-11-28T04:21:14.613Z'
+updated_at: '2026-12-05T04:22:04.658Z'
 source_tweet: 'https://x.com/csaba_kissi/status/2115357959341703241'
 source_tweets:
   - 'https://x.com/csaba_kissi/status/2115357959341703241'
@@ -29,8 +30,9 @@ source_tweets:
   - 'https://x.com/SantiTorAI/status/2121748035101426171'
   - 'https://x.com/0xChaseTM/status/2124999022666543477'
   - 'https://x.com/noahelhadedy/status/2126235523513483528'
-author: "\U0001D40D\U0001D428\U0001D41A\U0001D421"
-author_handle: noahelhadedy
+  - 'https://x.com/csaba_kissi/status/2128753250358964515'
+author: Csaba Kissi
+author_handle: csaba_kissi
 entry_type: tool
 company: Santi Torres
 classified_by: Importado del vault

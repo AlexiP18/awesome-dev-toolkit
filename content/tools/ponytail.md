@@ -1,7 +1,9 @@
 ---
 name: ponytail
 url: 'https://github.com/DietrichGebert/ponytail'
-category: AI & Machine Learning
+website_url: 'https://ponytail.dev/'
+category: Agentes & Protocolo MCP
+conjunto: recursos
 tags:
   - ai
   - coding-agents
@@ -14,21 +16,24 @@ tags:
   - coding
   - automation
   - javascript
+  - agent-skills
+  - claude-code
+  - calidad-codigo
 stars: 182214
 status: to_try
 date_added: '2026-11-02'
 created_at: '2026-11-02T03:24:23.139Z'
+updated_at: '2026-12-05T04:22:04.729Z'
 source_tweet: 'https://x.com/csaba_kissi/status/2115357959341703241'
-author: Csaba Kissi
-author_handle: csaba_kissi
-entry_type: tool
-classified_by: Google Gemini (Flash)
-conjunto: consejos
-website_url: 'https://ponytail.dev/'
 source_tweets:
   - 'https://x.com/csaba_kissi/status/2115357959341703241'
   - 'https://x.com/csaba_kissi/status/2110993750596222986'
-updated_at: '2026-11-13T05:00:36.270Z'
+  - 'https://x.com/csaba_kissi/status/2128753250358964515'
+author: Csaba Kissi
+author_handle: csaba_kissi
+entry_type: tool
+company: Csaba Kissi
+classified_by: Importado del vault
 ---
 # ponytail
 

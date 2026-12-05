@@ -18,13 +18,14 @@ stars: 101127
 status: to_try
 date_added: '2026-11-05'
 created_at: '2026-11-05T03:54:59.859Z'
-updated_at: '2026-11-18T04:20:52.456Z'
+updated_at: '2026-12-05T04:22:05.602Z'
 source_tweet: 'https://x.com/nikosolenne/status/2109316695617573241'
 source_tweets:
   - 'https://x.com/nikosolenne/status/2109316695617573241'
   - 'https://x.com/SantiTorAI/status/2121748035101426171'
-author: Santi Torres
-author_handle: SantiTorAI
+  - 'https://x.com/isagi1000x/status/2128577243165384963'
+author: Isagii
+author_handle: isagi1000x
 entry_type: tool
 company: Santi Torres
 classified_by: Importado del vault

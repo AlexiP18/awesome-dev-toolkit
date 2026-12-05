@@ -8,12 +8,18 @@ tags:
   - local-first
   - kanban
   - open-source
+  - workspace
+  - whiteboard
 status: to_try
 date_added: '2026-11-20'
 created_at: '2026-11-20T04:21:05.783Z'
+updated_at: '2026-12-05T04:22:05.939Z'
 source_tweet: 'https://x.com/josesilesdata/status/2122978295260094534'
-author: José Siles | AI | Data
-author_handle: josesilesdata
+source_tweets:
+  - 'https://x.com/josesilesdata/status/2122978295260094534'
+  - 'https://x.com/DivyanshT91162/status/2128714330250281304'
+author: divyansh tiwari
+author_handle: DivyanshT91162
 entry_type: tool
 company: José Siles | AI | Data
 classified_by: Importado del vault

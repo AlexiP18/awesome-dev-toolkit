@@ -1,22 +1,28 @@
 ---
 name: LocalSend
-url: 'https://localsend.org/'
+url: 'https://github.com/localsend/localsend'
 category: Productivity & Tools
+conjunto: recursos
 tags:
   - file-sharing
   - open-source
   - cross-platform
   - p2p
   - local-network
+  - multiplataforma
 status: to_try
 date_added: '2026-11-06'
 created_at: '2026-11-06T16:05:29.339Z'
+updated_at: '2026-12-05T04:22:04.969Z'
 source_tweet: 'https://x.com/csaba_kissi/status/2080187283043393738'
-author: Csaba Kissi
-author_handle: csaba_kissi
+source_tweets:
+  - 'https://x.com/csaba_kissi/status/2080187283043393738'
+  - 'https://x.com/JafarNajafov/status/2128796529909797204'
+author: Jafar Najafov
+author_handle: JafarNajafov
 entry_type: tool
-classified_by: DeepSeek Directo (deepseek-flash)
-conjunto: producto
+company: Jafar Najafov
+classified_by: Importado del vault
 ---
 # LocalSend
 
