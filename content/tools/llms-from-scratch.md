@@ -1,23 +1,29 @@
 ---
 name: LLMs From Scratch
 url: 'https://github.com/rasbt/LLMs-from-scratch'
-category: AI & Machine Learning
+category: Documentation & Resources
+conjunto: consejos
 tags:
   - llm
   - pytorch
   - deep-learning
   - transformers
+  - gpt
+  - tutorial
 stars: 107880
 status: to_try
 date_added: '2026-11-06'
 created_at: '2026-11-06T03:21:49.345Z'
+updated_at: '2026-12-06T04:24:52.108Z'
 source_tweet: 'https://x.com/dkare1009/status/2098056476170268760'
-author: Dhairya Karekar
-author_handle: dkare1009
+source_tweets:
+  - 'https://x.com/dkare1009/status/2098056476170268760'
+  - 'https://x.com/WasimShips/status/2129211879440662876'
+author: Wasim
+author_handle: WasimShips
 entry_type: tool
 company: Sebastian Raschka (rasbt)
-classified_by: DeepSeek Directo (deepseek-flash)
-conjunto: recursos
+classified_by: Importado del vault
 ---
 # LLMs From Scratch
 

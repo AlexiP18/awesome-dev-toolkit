@@ -9,16 +9,20 @@ tags:
   - conversion
   - inspiracion
   - galeria-ui
+  - diseno-web
+  - formularios
 status: to_try
 date_added: '2026-11-05'
 created_at: '2026-11-05T20:14:31.405Z'
-updated_at: '2026-12-02T04:20:47.224Z'
+updated_at: '2026-12-06T04:24:57.056Z'
 source_tweet: 'https://x.com/noahelhadedy/status/2108461831928811941'
 source_tweets:
   - 'https://x.com/noahelhadedy/status/2108461831928811941'
   - 'https://x.com/brunosolenne/status/2127822312284291495'
-author: Bruno.
-author_handle: brunosolenne
+  - 'https://x.com/himanshubuildss/status/2129367344476803173'
+  - 'https://x.com/ronixtec/status/2129263522634760619'
+author: ronix
+author_handle: ronixtec
 entry_type: tool
 company: Bruno.
 classified_by: Importado del vault

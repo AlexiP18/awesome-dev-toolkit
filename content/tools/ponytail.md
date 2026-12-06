@@ -23,14 +23,15 @@ stars: 182214
 status: to_try
 date_added: '2026-11-02'
 created_at: '2026-11-02T03:24:23.139Z'
-updated_at: '2026-12-05T04:22:04.729Z'
+updated_at: '2026-12-06T04:24:54.708Z'
 source_tweet: 'https://x.com/csaba_kissi/status/2115357959341703241'
 source_tweets:
   - 'https://x.com/csaba_kissi/status/2115357959341703241'
   - 'https://x.com/csaba_kissi/status/2110993750596222986'
   - 'https://x.com/csaba_kissi/status/2128753250358964515'
-author: Csaba Kissi
-author_handle: csaba_kissi
+  - 'https://x.com/RoundtableSpace/status/2129308578519601428'
+author: 0xMarioNawfal
+author_handle: RoundtableSpace
 entry_type: tool
 company: Csaba Kissi
 classified_by: Importado del vault

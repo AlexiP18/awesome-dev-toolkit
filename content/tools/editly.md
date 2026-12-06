@@ -8,12 +8,18 @@ tags:
   - nodejs
   - edicion
   - cli
+  - edicion-video
+  - ffmpeg
 status: to_try
 date_added: '2026-11-22'
 created_at: '2026-11-22T04:14:34.044Z'
+updated_at: '2026-12-06T04:24:54.409Z'
 source_tweet: 'https://x.com/JustRepo/status/2124125088098226314'
-author: REPO
-author_handle: JustRepo
+source_tweets:
+  - 'https://x.com/JustRepo/status/2124125088098226314'
+  - 'https://x.com/AKhomssi/status/2129097940476256397'
+author: EL KHOMSSI ABDERRAHIM⏳
+author_handle: AKhomssi
 entry_type: tool
 company: REPO
 classified_by: Importado del vault

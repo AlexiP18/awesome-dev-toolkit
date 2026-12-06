@@ -1,23 +1,31 @@
 ---
 name: FLUX.2
 url: 'https://github.com/black-forest-labs/flux2'
-category: AI & Machine Learning
+category: 'Prompts, Art & Video'
+conjunto: recursos
 tags:
   - image-generation
   - diffusion
   - inference
   - apache
+  - generacion-imagenes
+  - flux
+  - modelos-abiertos
+  - python
 stars: 2837
 status: to_try
 date_added: '2026-11-05'
 created_at: '2026-11-05T03:38:58.351Z'
+updated_at: '2026-12-06T04:24:49.387Z'
 source_tweet: 'https://x.com/heyrimsha/status/2110687947423088920'
-author: Rimsha Bhardwaj
-author_handle: heyrimsha
+source_tweets:
+  - 'https://x.com/heyrimsha/status/2110687947423088920'
+  - 'https://x.com/dyfwsammy/status/2129148466722943196'
+author: "S \U0001FAE7"
+author_handle: dyfwsammy
 entry_type: tool
 company: Black Forest Labs
-classified_by: DeepSeek Directo (deepseek-flash)
-conjunto: recursos
+classified_by: Importado del vault
 ---
 # FLUX.2
 

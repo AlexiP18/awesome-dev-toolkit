@@ -14,19 +14,23 @@ tags:
   - api
   - free-tier
   - agentes-ia
+  - mcp
+  - cli
 stars: 199183
 status: to_try
 date_added: '2026-11-06'
 created_at: '2026-11-06T17:51:34.455Z'
-updated_at: '2026-12-01T04:23:09.804Z'
+updated_at: '2026-12-06T04:24:57.361Z'
 source_tweet: 'https://x.com/katsudev/status/2077021776412897641'
 source_tweets:
   - 'https://x.com/katsudev/status/2077021776412897641'
   - 'https://x.com/Lucy_love_AI/status/2125396894784561159'
   - 'https://x.com/calbuldelis69/status/2127024541482582417'
   - 'https://x.com/csaba_kissi/status/2127302915966767520'
-author: Csaba Kissi
-author_handle: csaba_kissi
+  - 'https://x.com/RoundtableSpace/status/2129308578519601428'
+  - 'https://x.com/midudev/status/2129215105229332793'
+author: Miguel Ángel Durán
+author_handle: midudev
 entry_type: tool
 company: Firecrawl
 classified_by: Importado del vault

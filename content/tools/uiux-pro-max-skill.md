@@ -26,7 +26,7 @@ stars: 144657
 status: to_try
 date_added: '2026-11-03'
 created_at: '2026-11-03T16:27:28.260Z'
-updated_at: '2026-12-02T04:20:47.657Z'
+updated_at: '2026-12-06T04:24:50.988Z'
 source_tweet: 'https://x.com/csaba_kissi/status/2117522406730572218'
 source_tweets:
   - 'https://x.com/csaba_kissi/status/2117522406730572218'
@@ -37,8 +37,9 @@ source_tweets:
   - 'https://x.com/BenjaminUIX/status/2127296828081357196'
   - 'https://x.com/samuelbushii/status/2127043319444177382'
   - 'https://x.com/lucass0x/status/2127880900272652364'
-author: Lucas
-author_handle: lucass0x
+  - 'https://x.com/nikosolenne/status/2128982192051147024'
+author: niko.
+author_handle: nikosolenne
 entry_type: tool
 company: Saurav
 classified_by: Importado del vault

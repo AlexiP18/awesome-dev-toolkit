@@ -11,7 +11,11 @@ tags:
 status: to_try
 date_added: '2026-12-01'
 created_at: '2026-12-01T04:23:04.604Z'
+updated_at: '2026-12-06T04:24:57.590Z'
 source_tweet: 'https://x.com/thisguyknowsai/status/2127352753014063528'
+source_tweets:
+  - 'https://x.com/thisguyknowsai/status/2127352753014063528'
+  - 'https://x.com/thisguyknowsai/status/2129154527492469245'
 author: Brady Long
 author_handle: thisguyknowsai
 entry_type: tool

@@ -7,12 +7,20 @@ tags:
   - componentes
   - ui
   - biblioteca
+  - ui-kits
+  - figma
+  - shaders
+  - mcp
 status: to_try
 date_added: '2026-11-28'
 created_at: '2026-11-28T04:21:14.427Z'
+updated_at: '2026-12-06T04:24:57.165Z'
 source_tweet: 'https://x.com/basit_designs/status/2126350942396411955'
-author: Basit A. Khan
-author_handle: basit_designs
+source_tweets:
+  - 'https://x.com/basit_designs/status/2126350942396411955'
+  - 'https://x.com/ronixtec/status/2129263522634760619'
+author: ronix
+author_handle: ronixtec
 entry_type: tool
 company: Basit A. Khan
 classified_by: Importado del vault

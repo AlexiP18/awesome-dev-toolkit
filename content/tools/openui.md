@@ -2,23 +2,31 @@
 name: openui
 url: 'https://github.com/thesysdev/openui'
 category: Frontend & UI
+conjunto: recursos
 tags:
   - ag-ui
   - agent
   - agents
   - ai
   - generative-ui
+  - ui-generativa
+  - react
+  - streaming
+  - llm
 stars: 14701
 status: to_try
 date_added: '2026-11-03'
 created_at: '2026-11-03T03:05:11.741Z'
+updated_at: '2026-12-06T04:24:57.962Z'
 source_tweet: 'https://x.com/precisox/status/2112184995582529902'
-author: Precis0x
-author_handle: precisox
+source_tweets:
+  - 'https://x.com/precisox/status/2112184995582529902'
+  - 'https://x.com/GitTrend0x/status/2129010383650251157'
+author: GitTrend
+author_handle: GitTrend0x
 entry_type: tool
-classified_by: Fallback (Sin IA)
-updated_at: '2026-11-03T03:06:43.232Z'
-conjunto: recursos
+company: GitTrend
+classified_by: Importado del vault
 ---
 # openui
 

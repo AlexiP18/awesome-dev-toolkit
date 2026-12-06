@@ -7,12 +7,18 @@ tags:
   - youtube
   - privacidad
   - desktop
+  - escritorio
+  - open-source
 status: to_try
 date_added: '2026-12-05'
 created_at: '2026-12-05T04:22:05.029Z'
+updated_at: '2026-12-06T04:24:49.798Z'
 source_tweet: 'https://x.com/JafarNajafov/status/2128796529909797204'
-author: Jafar Najafov
-author_handle: JafarNajafov
+source_tweets:
+  - 'https://x.com/JafarNajafov/status/2128796529909797204'
+  - 'https://x.com/AKhomssi/status/2129140722226143545'
+author: EL KHOMSSI ABDERRAHIM⏳
+author_handle: AKhomssi
 entry_type: tool
 company: Jafar Najafov
 classified_by: Importado del vault

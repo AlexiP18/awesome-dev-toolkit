@@ -9,16 +9,18 @@ tags:
   - self-hosted
   - seguridad
   - bitwarden
+  - contrasenas
 status: to_try
 date_added: '2026-11-06'
 created_at: '2026-11-06T03:16:04.723Z'
-updated_at: '2026-12-05T04:22:05.106Z'
+updated_at: '2026-12-06T04:24:49.856Z'
 source_tweet: 'https://x.com/sentient_agency/status/2098719224252514744'
 source_tweets:
   - 'https://x.com/sentient_agency/status/2098719224252514744'
   - 'https://x.com/JafarNajafov/status/2128796529909797204'
-author: Jafar Najafov
-author_handle: JafarNajafov
+  - 'https://x.com/AKhomssi/status/2129140722226143545'
+author: EL KHOMSSI ABDERRAHIM⏳
+author_handle: AKhomssi
 entry_type: tool
 company: dani-garcia
 classified_by: Importado del vault

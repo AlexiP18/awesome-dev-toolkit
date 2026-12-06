@@ -7,12 +7,18 @@ tags:
   - automatizacion
   - workflows
   - low-code
+  - ia
+  - integraciones
 status: to_try
 date_added: '2026-12-01'
 created_at: '2026-12-01T04:23:05.522Z'
+updated_at: '2026-12-06T04:24:58.733Z'
 source_tweet: 'https://x.com/leonParkercoder/status/2127254644657365124'
-author: leon Parker
-author_handle: leonParkercoder
+source_tweets:
+  - 'https://x.com/leonParkercoder/status/2127254644657365124'
+  - 'https://x.com/DivyanshT91162/status/2129056756986950052'
+author: divyansh tiwari
+author_handle: DivyanshT91162
 entry_type: tool
 company: leon Parker
 classified_by: Importado del vault

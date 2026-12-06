@@ -1,19 +1,24 @@
 ---
 name: Forma
 url: 'https://github.com/wrong-nebula/forma'
-category: Agentes & Protocolo MCP
+category: 'Prompts, Art & Video'
 conjunto: recursos
 tags:
   - rust
   - 3d
   - mcp
   - cli
+  - blender
 status: to_try
 date_added: '2026-12-05'
 created_at: '2026-12-05T04:22:07.039Z'
+updated_at: '2026-12-06T04:24:57.831Z'
 source_tweet: 'https://x.com/Katzenjoghurt/status/2128600544776233030'
-author: Sam Hayne
-author_handle: Katzenjoghurt
+source_tweets:
+  - 'https://x.com/Katzenjoghurt/status/2128600544776233030'
+  - 'https://x.com/CamilleRoux/status/2129199480830386489'
+author: Camille Roux
+author_handle: CamilleRoux
 entry_type: tool
 company: Sam Hayne
 classified_by: Importado del vault

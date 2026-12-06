@@ -10,16 +10,20 @@ tags:
   - cli
   - modelos-locales
   - inferencia
+  - llm-local
+  - go
+  - modelos-abiertos
 status: to_try
 date_added: '2026-11-06'
 created_at: '2026-11-06T04:24:23.985Z'
-updated_at: '2026-12-01T04:23:05.462Z'
+updated_at: '2026-12-06T04:24:51.767Z'
 source_tweet: 'https://x.com/mdancho84/status/2086054601556410832'
 source_tweets:
   - 'https://x.com/mdancho84/status/2086054601556410832'
   - 'https://x.com/leonParkercoder/status/2127254644657365124'
-author: leon Parker
-author_handle: leonParkercoder
+  - 'https://x.com/WasimShips/status/2129211879440662876'
+author: Wasim
+author_handle: WasimShips
 entry_type: tool
 company: Ollama
 classified_by: Importado del vault

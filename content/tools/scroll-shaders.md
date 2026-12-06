@@ -2,7 +2,7 @@
 name: Scroll Shaders
 url: 'https://scrollshaders.com/'
 category: Frontend & UI
-conjunto: inspiracion
+conjunto: recursos
 tags:
   - frontend
   - ui
@@ -19,14 +19,15 @@ tags:
 status: to_try
 date_added: '2026-11-03'
 created_at: '2026-11-03T02:44:51.960Z'
-updated_at: '2026-12-02T04:20:47.124Z'
+updated_at: '2026-12-06T04:24:56.945Z'
 source_tweet: 'https://x.com/amananimates/status/2113599514103906657'
 source_tweets:
   - 'https://x.com/amananimates/status/2113599514103906657'
   - 'https://x.com/nikosolenne/status/2121378167927480347'
   - 'https://x.com/brunosolenne/status/2127822312284291495'
-author: Bruno.
-author_handle: brunosolenne
+  - 'https://x.com/ronixtec/status/2129263522634760619'
+author: ronix
+author_handle: ronixtec
 entry_type: tool
 company: niko.
 classified_by: Importado del vault

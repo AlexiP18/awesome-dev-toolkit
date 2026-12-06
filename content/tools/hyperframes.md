@@ -11,10 +11,12 @@ tags:
   - agent-skills
   - codex
   - claude-code
+  - javascript
+  - agentes-ia
 status: to_try
 date_added: '2026-11-23'
 created_at: '2026-11-23T04:20:19.918Z'
-updated_at: '2026-12-02T04:20:49.041Z'
+updated_at: '2026-12-06T04:24:54.945Z'
 source_tweet: 'https://x.com/flxrnc/status/2124231511499026436'
 source_tweets:
   - 'https://x.com/flxrnc/status/2124231511499026436'
@@ -22,8 +24,10 @@ source_tweets:
   - 'https://x.com/Yarad_ai/status/2126411485404332200'
   - 'https://x.com/brunosolenne/status/2127108234292912266'
   - 'https://x.com/flxrnc/status/2127508040735957029'
-author: Florence
-author_handle: flxrnc
+  - 'https://x.com/AKhomssi/status/2129350107493814352'
+  - 'https://x.com/RoundtableSpace/status/2129308578519601428'
+author: 0xMarioNawfal
+author_handle: RoundtableSpace
 entry_type: tool
 company: Florence
 classified_by: Importado del vault

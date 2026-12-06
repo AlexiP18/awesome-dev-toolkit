@@ -20,18 +20,20 @@ tags:
   - ux
   - design-systems
   - colores
+  - design-md
 status: to_try
 date_added: '2026-11-06'
 created_at: '2026-11-06T17:32:16.126Z'
-updated_at: '2026-12-02T04:20:47.278Z'
+updated_at: '2026-12-06T04:24:57.111Z'
 source_tweet: 'https://x.com/ftcarpe/status/2077683479869833526'
 source_tweets:
   - 'https://x.com/ftcarpe/status/2077683479869833526'
   - 'https://x.com/himanshubuildss/status/2108738253239255073'
   - 'https://x.com/iamtanzil_/status/2110941301344481761'
   - 'https://x.com/brunosolenne/status/2127822312284291495'
-author: Bruno.
-author_handle: brunosolenne
+  - 'https://x.com/ronixtec/status/2129263522634760619'
+author: ronix
+author_handle: ronixtec
 entry_type: tool
 company: Refero
 classified_by: Importado del vault

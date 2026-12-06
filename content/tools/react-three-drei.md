@@ -1,7 +1,9 @@
 ---
 name: React Three Drei
 url: 'https://github.com/pmndrs/drei'
-category: Frontend & UI
+website_url: 'https://drei.docs.pmnd.rs/'
+category: 'Prompts, Art & Video'
+conjunto: recursos
 tags:
   - react-three-fiber
   - 3d
@@ -14,17 +16,17 @@ stars: 10117
 status: to_try
 date_added: '2026-11-03'
 created_at: '2026-11-03T17:59:00.230Z'
+updated_at: '2026-12-06T04:24:53.501Z'
 source_tweet: 'https://x.com/Marlenuii/status/2111419391271186795'
-author: Marlen
-author_handle: Marlenuii
-entry_type: tool
-classified_by: Google Gemini (2.5 Flash - Respaldo por sobrecarga 503)
-conjunto: recursos
-website_url: 'https://drei.docs.pmnd.rs/'
 source_tweets:
   - 'https://x.com/Marlenuii/status/2111419391271186795'
   - 'https://x.com/Lucy_love_AI/status/2110203192831303920'
-updated_at: '2026-11-13T05:00:36.269Z'
+  - 'https://x.com/AKhomssi/status/2129097940476256397'
+author: EL KHOMSSI ABDERRAHIM⏳
+author_handle: AKhomssi
+entry_type: tool
+company: EL KHOMSSI ABDERRAHIM⏳
+classified_by: Importado del vault
 ---
 # React Three Drei
 

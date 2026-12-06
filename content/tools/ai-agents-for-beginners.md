@@ -2,23 +2,30 @@
 name: AI Agents for Beginners
 url: 'https://github.com/microsoft/ai-agents-for-beginners'
 category: Documentation & Resources
+conjunto: consejos
 tags:
   - educacion
   - agents
   - tutorial
   - microsoft
   - open-source
+  - curso
+  - agentes-ia
+  - principiantes
 status: to_try
 date_added: '2026-11-06'
 created_at: '2026-11-06T04:24:24.013Z'
+updated_at: '2026-12-06T04:24:52.354Z'
 source_tweet: 'https://x.com/mdancho84/status/2086054601556410832'
-author: Matt Dancho (Business Science)
-author_handle: mdancho84
+source_tweets:
+  - 'https://x.com/mdancho84/status/2086054601556410832'
+  - 'https://x.com/WasimShips/status/2129211879440662876'
+author: Wasim
+author_handle: WasimShips
 entry_type: tool
 company: Microsoft
 has_academic_promo: true
-classified_by: DeepSeek Directo (deepseek-flash)
-conjunto: consejos
+classified_by: Importado del vault
 ---
 # AI Agents for Beginners
 

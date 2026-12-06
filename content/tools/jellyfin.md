@@ -8,17 +8,19 @@ tags:
   - media-server
   - streaming
   - open-source
+  - dotnet
 status: to_try
 date_added: '2026-11-14'
 created_at: '2026-11-14T04:14:30.826Z'
-updated_at: '2026-12-05T04:22:05.431Z'
+updated_at: '2026-12-06T04:24:50.051Z'
 source_tweet: 'https://x.com/Fluyeporlaweb/status/2120952769259733282'
 source_tweets:
   - 'https://x.com/Fluyeporlaweb/status/2120952769259733282'
   - 'https://x.com/HeLi8866/status/2121510272880054718'
   - 'https://x.com/JafarNajafov/status/2128796529909797204'
-author: Jafar Najafov
-author_handle: JafarNajafov
+  - 'https://x.com/AKhomssi/status/2129140722226143545'
+author: EL KHOMSSI ABDERRAHIM⏳
+author_handle: AKhomssi
 entry_type: tool
 company: PA13L0
 classified_by: Importado del vault

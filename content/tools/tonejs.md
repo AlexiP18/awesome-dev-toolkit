@@ -13,17 +13,19 @@ tags:
   - interactive-audio
   - midi
   - audio
+  - sintetizadores
 stars: 14873
 status: to_try
 date_added: '2026-11-02'
 created_at: '2026-11-02T17:19:17.281Z'
-updated_at: '2026-11-26T04:17:16.904Z'
+updated_at: '2026-12-06T04:24:53.137Z'
 source_tweet: 'https://x.com/e1genqq/status/2114445900131013003'
 source_tweets:
   - 'https://x.com/e1genqq/status/2114445900131013003'
   - 'https://x.com/0xnicc0/status/2125567907522379841'
-author: nicco
-author_handle: 0xnicc0
+  - 'https://x.com/AKhomssi/status/2129350107493814352'
+author: EL KHOMSSI ABDERRAHIM⏳
+author_handle: AKhomssi
 entry_type: tool
 company: Tonejs
 classified_by: Importado del vault

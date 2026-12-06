@@ -2,7 +2,7 @@
 name: Scrolltide
 url: 'https://scrolltide.co/'
 category: Frontend & UI
-conjunto: inspiracion
+conjunto: producto
 tags:
   - design
   - prompts
@@ -13,17 +13,21 @@ tags:
   - scroll
   - componentes-ui
   - componentes
+  - diseno-web
+  - animacion-scroll
 status: to_try
 date_added: '2026-11-05'
 created_at: '2026-11-05T20:08:38.649Z'
-updated_at: '2026-12-02T04:20:47.068Z'
+updated_at: '2026-12-06T04:24:56.885Z'
 source_tweet: 'https://x.com/himanshubuildss/status/2108738253239255073'
 source_tweets:
   - 'https://x.com/himanshubuildss/status/2108738253239255073'
   - 'https://x.com/nikosolenne/status/2121378167927480347'
   - 'https://x.com/brunosolenne/status/2127822312284291495'
-author: Bruno.
-author_handle: brunosolenne
+  - 'https://x.com/himanshubuildss/status/2129367344476803173'
+  - 'https://x.com/ronixtec/status/2129263522634760619'
+author: ronix
+author_handle: ronixtec
 entry_type: tool
 company: Scrolltide
 classified_by: Importado del vault

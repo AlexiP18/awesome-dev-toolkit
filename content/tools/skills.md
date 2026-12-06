@@ -22,7 +22,7 @@ stars: 309352
 status: to_try
 date_added: '2026-11-02'
 created_at: '2026-11-02T03:24:23.140Z'
-updated_at: '2026-12-05T04:22:04.658Z'
+updated_at: '2026-12-06T04:24:53.315Z'
 source_tweet: 'https://x.com/csaba_kissi/status/2115357959341703241'
 source_tweets:
   - 'https://x.com/csaba_kissi/status/2115357959341703241'
@@ -31,8 +31,9 @@ source_tweets:
   - 'https://x.com/0xChaseTM/status/2124999022666543477'
   - 'https://x.com/noahelhadedy/status/2126235523513483528'
   - 'https://x.com/csaba_kissi/status/2128753250358964515'
-author: Csaba Kissi
-author_handle: csaba_kissi
+  - 'https://x.com/trending_repos/status/2129186007493054611'
+author: Trending GitHub Repositories
+author_handle: trending_repos
 entry_type: tool
 company: Santi Torres
 classified_by: Importado del vault

@@ -2,7 +2,7 @@
 name: Dify
 url: 'https://github.com/langgenius/dify'
 website_url: 'https://dify.ai/'
-category: AI & Machine Learning
+category: Agentes & Protocolo MCP
 conjunto: recursos
 tags:
   - llm
@@ -12,16 +12,20 @@ tags:
   - open-source
   - app-builder
   - low-code
+  - agentes-ia
+  - llm-apps
+  - canvas-visual
 status: to_try
 date_added: '2026-11-06'
 created_at: '2026-11-06T03:37:11.200Z'
-updated_at: '2026-12-01T04:23:05.575Z'
+updated_at: '2026-12-06T04:24:58.791Z'
 source_tweet: 'https://x.com/hasantoxr/status/2096255783415779684'
 source_tweets:
   - 'https://x.com/hasantoxr/status/2096255783415779684'
   - 'https://x.com/leonParkercoder/status/2127254644657365124'
-author: leon Parker
-author_handle: leonParkercoder
+  - 'https://x.com/DivyanshT91162/status/2129056756986950052'
+author: divyansh tiwari
+author_handle: DivyanshT91162
 entry_type: tool
 company: LangGenius
 classified_by: Importado del vault

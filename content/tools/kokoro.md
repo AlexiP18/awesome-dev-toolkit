@@ -2,20 +2,29 @@
 name: Kokoro
 url: 'https://github.com/hexgrad/kokoro'
 category: 'Prompts, Art & Video'
+conjunto: recursos
 tags:
   - tts
   - audio
   - voiceover
   - open-weight
+  - text-to-speech
+  - voz
+  - modelos-abiertos
+  - python
 status: to_try
 date_added: '2026-11-05'
 created_at: '2026-11-05T03:38:58.351Z'
+updated_at: '2026-12-06T04:24:49.447Z'
 source_tweet: 'https://x.com/heyrimsha/status/2110687947423088920'
-author: Rimsha Bhardwaj
-author_handle: heyrimsha
+source_tweets:
+  - 'https://x.com/heyrimsha/status/2110687947423088920'
+  - 'https://x.com/dyfwsammy/status/2129148466722943196'
+author: "S \U0001FAE7"
+author_handle: dyfwsammy
 entry_type: tool
-classified_by: DeepSeek Directo (deepseek-flash)
-conjunto: recursos
+company: "S \U0001FAE7"
+classified_by: Importado del vault
 ---
 # Kokoro
 

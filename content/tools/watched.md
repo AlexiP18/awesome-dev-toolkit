@@ -2,17 +2,22 @@
 name: Watched
 url: 'https://watched.earth/'
 category: Productivity & Tools
-conjunto: inspiracion
+conjunto: producto
 tags:
   - satelites
   - mapas
   - curiosidades
+  - imagenes
 status: to_try
 date_added: '2026-12-05'
 created_at: '2026-12-05T04:22:06.462Z'
+updated_at: '2026-12-06T04:24:56.307Z'
 source_tweet: 'https://x.com/ATechAjay/status/2128843219521978684'
-author: Ajay Yadav
-author_handle: ATechAjay
+source_tweets:
+  - 'https://x.com/ATechAjay/status/2128843219521978684'
+  - 'https://x.com/voidshivendra/status/2129092298990371195'
+author: Shivendra
+author_handle: voidshivendra
 entry_type: tool
 company: Ajay Yadav
 classified_by: Importado del vault

@@ -14,13 +14,14 @@ stars: 5619
 status: to_try
 date_added: '2026-11-05'
 created_at: '2026-11-05T03:38:58.349Z'
-updated_at: '2026-11-24T04:17:09.014Z'
+updated_at: '2026-12-06T04:24:49.251Z'
 source_tweet: 'https://x.com/heyrimsha/status/2110687947423088920'
 source_tweets:
   - 'https://x.com/heyrimsha/status/2110687947423088920'
   - 'https://x.com/ChantoziQ/status/2124513984984555683'
-author: 牛叔叔
-author_handle: ChantoziQ
+  - 'https://x.com/dyfwsammy/status/2129148466722943196'
+author: "S \U0001FAE7"
+author_handle: dyfwsammy
 entry_type: tool
 company: ScrapeCreators
 classified_by: Importado del vault

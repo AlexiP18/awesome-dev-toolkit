@@ -20,17 +20,22 @@ tags:
   - video
   - ia
   - shorts
+  - clipping
+  - video-corto
+  - mcp
+  - local-first
 stars: 9955
 status: to_try
 date_added: '2026-11-03'
 created_at: '2026-11-03T21:13:44.731Z'
-updated_at: '2026-11-25T04:11:49.902Z'
+updated_at: '2026-12-06T04:24:54.838Z'
 source_tweet: 'https://x.com/heyrimsha/status/2111407556929425790'
 source_tweets:
   - 'https://x.com/heyrimsha/status/2111407556929425790'
   - 'https://x.com/heymireia/status/2125167545850155353'
-author: mireia.
-author_handle: heymireia
+  - 'https://x.com/RoundtableSpace/status/2129308578519601428'
+author: 0xMarioNawfal
+author_handle: RoundtableSpace
 entry_type: tool
 company: zhouxiaoka
 classified_by: Importado del vault

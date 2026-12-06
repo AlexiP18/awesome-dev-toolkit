@@ -7,12 +7,18 @@ tags:
   - mcp
   - chrome
   - performance
+  - debugging
+  - rendimiento
 status: to_try
 date_added: '2026-11-25'
 created_at: '2026-11-25T04:11:51.645Z'
+updated_at: '2026-12-06T04:24:53.188Z'
 source_tweet: 'https://x.com/0xChaseTM/status/2124999022666543477'
-author: Chase
-author_handle: 0xChaseTM
+source_tweets:
+  - 'https://x.com/0xChaseTM/status/2124999022666543477'
+  - 'https://x.com/AKhomssi/status/2129350107493814352'
+author: EL KHOMSSI ABDERRAHIM⏳
+author_handle: AKhomssi
 entry_type: tool
 company: Chase
 classified_by: Importado del vault

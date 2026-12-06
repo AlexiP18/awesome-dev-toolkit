@@ -2,23 +2,29 @@
 name: llm-course
 url: 'https://github.com/mlabonne/llm-course'
 category: Documentation & Resources
+conjunto: consejos
 tags:
   - llm
   - course
   - roadmap
   - jupyter
   - education
+  - notebooks
+  - curso
 stars: 84923
 status: to_try
 date_added: '2026-11-05'
 created_at: '2026-11-05T20:08:00.502Z'
+updated_at: '2026-12-06T04:24:52.297Z'
 source_tweet: 'https://x.com/precisox/status/2108699884891037743'
-author: Precis0x
-author_handle: precisox
+source_tweets:
+  - 'https://x.com/precisox/status/2108699884891037743'
+  - 'https://x.com/WasimShips/status/2129211879440662876'
+author: Wasim
+author_handle: WasimShips
 entry_type: tool
 company: mlabonne
-classified_by: DeepSeek Directo (deepseek-flash)
-conjunto: recursos
+classified_by: Importado del vault
 ---
 # llm-course
 

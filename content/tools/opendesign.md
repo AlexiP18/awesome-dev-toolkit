@@ -14,16 +14,20 @@ tags:
   - frontend
   - diseno
   - ia
+  - agentes-ia
+  - local-first
+  - prototipos
 status: to_try
 date_added: '2026-11-03'
 created_at: '2026-11-03T16:37:11.177Z'
-updated_at: '2026-11-23T04:20:20.116Z'
+updated_at: '2026-12-06T04:24:51.170Z'
 source_tweet: 'https://x.com/csaba_kissi/status/2112443894319489423'
 source_tweets:
   - 'https://x.com/csaba_kissi/status/2112443894319489423'
   - 'https://x.com/flxrnc/status/2124231511499026436'
-author: Florence
-author_handle: flxrnc
+  - 'https://x.com/nikosolenne/status/2128982192051147024'
+author: niko.
+author_handle: nikosolenne
 entry_type: tool
 company: Florence
 classified_by: Importado del vault
