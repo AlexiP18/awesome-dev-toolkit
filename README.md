@@ -2,7 +2,7 @@
 
 > Colección curada en **3 apartados esenciales** (Herramientas, Consejos Técnicos y Trabajo Remoto/Freelance) y clasificada por **Conjuntos** (📦 Recursos, 💡 Inspiración, 🚀 Producto y 🧠 Consejos) descubiertos en **X/Twitter**, sincronizados automáticamente con notas individuales de **Obsidian** y un catálogo interactivo con IA.
 
-[![Herramientas](https://img.shields.io/badge/🛠️_Herramientas-1111-blue?style=for-the-badge)]()
+[![Herramientas](https://img.shields.io/badge/🛠️_Herramientas-1117-blue?style=for-the-badge)]()
 [![Consejos](https://img.shields.io/badge/💡_Consejos-30-8E75C2?style=for-the-badge)]()
 [![Trabajo Remoto](https://img.shields.io/badge/💼_Trabajo_Remoto-64-0284C7?style=for-the-badge)]()
 [![Obsidian Ready](https://img.shields.io/badge/Obsidian-Segundo_Cerebro-7C3AED?style=for-the-badge&logo=obsidian)]()
@@ -11,13 +11,13 @@
 
 ## 📑 Los 3 Apartados del Toolkit
 
-- [🛠️ Apartado 1: Herramientas de Desarrollo](#-apartado-1-herramientas--repositorios-de-software-1111) (1111)
+- [🛠️ Apartado 1: Herramientas de Desarrollo](#-apartado-1-herramientas--repositorios-de-software-1117) (1117)
 - [💡 Apartado 2: Consejos Técnicos & Buenas Prácticas](#-apartado-2-consejos-técnicos--buenas-prácticas-30) (30)
 - [💼 Apartado 3: Trabajo Remoto & Freelance](#-apartado-3-trabajo-remoto--oportunidades-freelance-64) (64)
 
 ---
 
-## 🛠️ Apartado 1: Herramientas & Repositorios de Software (1111)
+## 🛠️ Apartado 1: Herramientas & Repositorios de Software (1117)
 
 > Bibliotecas, utilidades CLI, herramientas de desarrollo, devtools, productos técnicos y hardware guardados desde X.
 
@@ -86,7 +86,10 @@
 - **[Lazygit](https://github.com/jesseduffield/lazygit)** `📦 Recursos` (`👤 Jesse Duffield`) ⭐ **52,000** [𝕏 Tweet](https://x.com/jesseduffield/status/123456789) `🟢 En uso`  
   Una interfaz de usuario de terminal simple y rápida para comandos de git, escrita en Go con gocui. [📝 Ver ficha](content/tools/lazygit.md) `#git` `#terminal` `#go` `#productivity`
 
-### 🎨 Frontend & UI (337)
+### 🎨 Frontend & UI (338)
+
+- **[ObsidianUI](https://obsidianui.dev/)** `📦 Recursos` (`🏢 Athrix ☄️`) [𝕏 Tweet](https://x.com/athrix_codes/status/2129528247784481018) `🟡 Por probar`  
+  Librería open source de componentes de UI construida con React y Tailwind CSS. [📝 Ver ficha](content/tools/obsidianui.md) `#react` `#tailwindcss` `#componentes` `#ui-library`
 
 - **[Exuvia (ThreeUI)](https://threeui.com/exuvia)** `💡 Inspiración` (`🏢 Meng To`) [𝕏 Tweet](https://x.com/MengTo/status/2129137723466539450) `🟡 Por probar`  
   Hero 3D interactivo de Meng To donde un robot sigue el ratón y escanea la interfaz, con gotas que se acumulan en botones Liquid Glass. [📝 Ver ficha](content/tools/exuvia-threeui.md) `#3d` `#hero-section` `#liquid-glass` `#threejs`
@@ -1099,7 +1102,10 @@
 - **[taste-skill](https://github.com/Leonxlnx/taste-skill)** `📦 Recursos` (`🏢 Sujay.`) ⭐ **102,562** [🌐 Web](https://tasteskill.dev/) [𝕏 Tweet](https://x.com/Fluyeporlaweb/status/1987654321098765432) `🟡 Por probar`  
   Herramienta que dota a los agentes de código de habilidades de dirección de arte, permitiéndoles diseñar interfaces web con un estilo más humano y referencias reales, evitando el aspecto genérico generado por la IA. [📝 Ver ficha](content/tools/taste-skill.md) `#agent-skills` `#ai-agents` `#anti-slop` `#claude-code` `#codex` `#cursor` `#design-system` `#frontend` `#landing-page` `#ui-design` `#web-design` `#design` `#code-generation` `#diseno` `#motion` `#estilo` `#agent-skill` `#ui` `#diseno-web` `#anti-ai-slop` `#direccion-de-arte`
 
-### ⚙️ Backend & APIs (45)
+### ⚙️ Backend & APIs (46)
+
+- **[go-anything](https://github.com/boracomet/go-anything)** `📦 Recursos` (`🏢 Ram Maheshwari`) [𝕏 Tweet](https://x.com/rammcodes/status/2129520612070834604) `🟡 Por probar`  
+  Herramienta para reescribir una app en Go pieza por pieza, verificando cada paso contra la implementación original. [📝 Ver ficha](content/tools/go-anything.md) `#go` `#migracion` `#refactor` `#reescritura`
 
 - **[Kestra](https://github.com/kestra-io/kestra)** `📦 Recursos` (`🏢 divyansh tiwari`) [𝕏 Tweet](https://x.com/DivyanshT91162/status/2129056756986950052) `🟡 Por probar`  
   Define flujos de datos y automatización en YAML. [📝 Ver ficha](content/tools/kestra.md) `#orquestacion` `#yaml` `#etl` `#datos`
@@ -1236,7 +1242,10 @@
 - **[Supabase](https://github.com/supabase/supabase)** `📦 Recursos` (`🏢 supabase`) (`💰 Gratis`) ⭐ **114,442** [𝕏 Tweet](https://x.com/Hartdrawss/status/2114235601708876102) `🟡 Por probar`  
   Una plataforma de desarrollo de código abierto basada en PostgreSQL que ofrece una alternativa a Firebase, proporcionando una base de datos dedicada y herramientas para construir aplicaciones web, móviles y de IA con autenticación y APIs en tiempo real. [📝 Ver ficha](content/tools/supabase.md) `#backend` `#database` `#firebase-alternative` `#open-source` `#postgresql` `#auth` `#realtime` `#ai` `#typescript`
 
-### 🐳 DevOps & Cloud (45)
+### 🐳 DevOps & Cloud (46)
+
+- **[ServerOS Cloud (plan gratuito)](https://serveros.com/blog/serveros-cloud-free-plan)** `🚀 Producto` (`🏢 ServerOS`) [𝕏 Tweet](https://x.com/TheServerOS/status/2129314567994114257) `🟡 Por probar`  
+  Plataforma de gestión de servidores que lanza un plan gratuito sin tarjeta ni límite de tiempo para un servidor, con las funciones del plan Pro. [📝 Ver ficha](content/tools/serveros-cloud-plan-gratuito.md) `#hosting` `#servidores` `#deploy` `#monitoreo`
 
 - **[ArtexPot](https://github.com/NebuSec/ArtexPot)** `📦 Recursos` (`🏢 Ram Maheshwari`) [𝕏 Tweet](https://x.com/rammcodes/status/2129202172818755722) `🟡 Por probar`  
   Honeypots que contraatacan a los agentes de hacking que intentan atacarlos. [📝 Ver ficha](content/tools/artexpot.md) `#honeypot` `#seguridad` `#agentes-ia`
@@ -1834,7 +1843,13 @@
 - **[Cursor Plugins](https://github.com/cursor/plugins)** `🧠 Consejos` (`🏢 Cursor`) (`💰 Gratis`) ⭐ **15,035** [𝕏 Tweet](https://x.com/csaba_kissi/status/2116071103206724053) `🟡 Por probar`  
   Colección de plugins de codificación asistida por IA para la plataforma Cursor, diseñados para mejorar la productividad del desarrollador con funcionalidades inteligentes. [📝 Ver ficha](content/tools/cursor-plugins.md) `#ai` `#coding` `#plugins` `#ia` `#desarrollo` `#typescript` `#gratis`
 
-### 🤖 Agentes & Protocolo MCP (117)
+### 🤖 Agentes & Protocolo MCP (119)
+
+- **[ibelick/skills](https://github.com/ibelick/skills)** `📦 Recursos` (`🏢 Erick`) [𝕏 Tweet](https://x.com/ErickSky/status/2129553491383214290) `🟡 Por probar`  
+  Colección de skills para agentes de ibelick, con el lema "Making things with agents". [📝 Ver ficha](content/tools/ibelickskills.md) `#agent-skills` `#agentes-ia` `#claude-code`
+
+- **[ICM Architect](https://github.com/RinDig/icm-architect)** `📦 Recursos` (`🏢 Trending GitHub Repositories`) [𝕏 Tweet](https://x.com/trending_repos/status/2129548415017370035) `🟡 Por probar`  
+  Skill de agente que diseña cualquier proceso, idea o problema como un workspace ICM (estructura de carpetas como arquitectura del agente), o reestructura una carpeta existente en uno. [📝 Ver ficha](content/tools/icm-architect.md) `#agent-skills` `#claude-code` `#arquitectura` `#workspace`
 
 - **[OpenWorker](https://github.com/andrewyng/openworker)** `📦 Recursos` (`🏢 GitTrend`) [𝕏 Tweet](https://x.com/GitTrend0x/status/2129010383650251157) `🟡 Por probar`  
   Compañero de IA de escritorio con Harness SDK del equipo de Andrew Ng que investiga, redacta documentos y revisa código en tu ordenador. [📝 Ver ficha](content/tools/openworker.md) `#agentes-ia` `#escritorio` `#sdk` `#ollama`
@@ -2187,7 +2202,10 @@
 - **[t3code](https://github.com/pingdotgg/t3code)** `📦 Recursos` (`🏢 pingdotgg`) (`💰 Gratis`) ⭐ **38,343** [🌐 Web](https://t3.codes/) [𝕏 Tweet](https://x.com/csaba_kissi/status/2116071103206724053) `🟡 Por probar`  
   Un dashboard de código abierto para gestionar y visualizar agentes de IA, construido con tecnologías modernas para facilitar el desarrollo de aplicaciones basadas en inteligencia artificial. [📝 Ver ficha](content/tools/t3code.md) `#ai` `#agents` `#coding` `#open-source` `#control-plane` `#agentes` `#dashboard` `#ia` `#typescript` `#gratis` `#coding-agents`
 
-### 🎬 Prompts, Art & Video (170)
+### 🎬 Prompts, Art & Video (171)
+
+- **[Perchance AI Image Generator](https://perchance.org/ai-text-to-image-generator)** `🚀 Producto` (`🏢 qilua`) [𝕏 Tweet](https://x.com/qilua02/status/2129414274779054246) `🟡 Por probar`  
+  Generador web de imágenes por texto con IA, gratuito, ilimitado y sin registro. [📝 Ver ficha](content/tools/perchance-ai-image-generator.md) `#generacion-de-imagenes` `#text-to-image` `#ia-generativa` `#gratis`
 
 - **[WanGP](https://github.com/deepbeepmeep/WanGP)** `📦 Recursos` (`🏢 Oliver`) [𝕏 Tweet](https://x.com/oliviscusAI/status/2129043670188060857) `🟡 Por probar`  
   Generador de video con IA rápido pensado para GPUs modestas. [📝 Ver ficha](content/tools/wangp.md) `#generacion-video` `#gpu` `#wan` `#ltx`
