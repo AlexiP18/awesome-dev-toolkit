@@ -2,38 +2,41 @@
 
 > Colección curada en **3 apartados esenciales** (Herramientas, Consejos Técnicos y Trabajo Remoto/Freelance) y clasificada por **Conjuntos** (📦 Recursos, 💡 Inspiración, 🚀 Producto y 🧠 Consejos) descubiertos en **X/Twitter**, sincronizados automáticamente con notas individuales de **Obsidian** y un catálogo interactivo con IA.
 
-[![Herramientas](https://img.shields.io/badge/🛠️_Herramientas-1117-blue?style=for-the-badge)]()
+[![Herramientas](https://img.shields.io/badge/🛠️_Herramientas-1154-blue?style=for-the-badge)]()
 [![Consejos](https://img.shields.io/badge/💡_Consejos-30-8E75C2?style=for-the-badge)]()
-[![Trabajo Remoto](https://img.shields.io/badge/💼_Trabajo_Remoto-64-0284C7?style=for-the-badge)]()
+[![Trabajo Remoto](https://img.shields.io/badge/💼_Trabajo_Remoto-80-0284C7?style=for-the-badge)]()
 [![Obsidian Ready](https://img.shields.io/badge/Obsidian-Segundo_Cerebro-7C3AED?style=for-the-badge&logo=obsidian)]()
 
 ---
 
 ## 📑 Los 3 Apartados del Toolkit
 
-- [🛠️ Apartado 1: Herramientas de Desarrollo](#-apartado-1-herramientas--repositorios-de-software-1117) (1117)
+- [🛠️ Apartado 1: Herramientas de Desarrollo](#-apartado-1-herramientas--repositorios-de-software-1154) (1154)
 - [💡 Apartado 2: Consejos Técnicos & Buenas Prácticas](#-apartado-2-consejos-técnicos--buenas-prácticas-30) (30)
-- [💼 Apartado 3: Trabajo Remoto & Freelance](#-apartado-3-trabajo-remoto--oportunidades-freelance-64) (64)
+- [💼 Apartado 3: Trabajo Remoto & Freelance](#-apartado-3-trabajo-remoto--oportunidades-freelance-80) (80)
 
 ---
 
-## 🛠️ Apartado 1: Herramientas & Repositorios de Software (1117)
+## 🛠️ Apartado 1: Herramientas & Repositorios de Software (1154)
 
 > Bibliotecas, utilidades CLI, herramientas de desarrollo, devtools, productos técnicos y hardware guardados desde X.
 
-### 🛠️ CLI & Terminal (21)
+### 🛠️ CLI & Terminal (22)
+
+- **[Google Workspace CLI (gws)](https://github.com/googleworkspace/cli)** `📦 Recursos` (`🏢 阿阳`) [🌐 Web](https://developers.google.com/workspace/guides/workspace-cli) [𝕏 Tweet](https://x.com/2363yzzy/status/2129879591292379156) `🟡 Por probar`  
+  CLI en Rust para las APIs de Google Workspace, útil para que un agente gestione Drive, Gmail, Docs y Sheets. [📝 Ver ficha](content/tools/google-workspace-cli-gws.md) `#cli` `#google-workspace` `#rust` `#drive`
 
 - **[SEO Audit Skill](https://github.com/seo-skills/seo-audit-skill)** `📦 Recursos` (`🏢 Emre Elbeyoglu`) [𝕏 Tweet](https://x.com/elbeyoglu/status/2129273004144423294) `🟡 Por probar`  
   Herramienta open source de auditoría SEO que analiza un sitio en local: Core Web Vitals, SEO técnico, datos estructurados, accesibilidad y seguridad. [📝 Ver ficha](content/tools/seo-audit-skill.md) `#seo` `#auditoria-web` `#core-web-vitals` `#cli`
 
-- **[zlib CLI](https://github.com/heartleo/zlib)** `📦 Recursos` (`🏢 Ram Maheshwari`) [𝕏 Tweet](https://x.com/rammcodes/status/2127669178224226700) `🟡 Por probar`  
-  CLI en Go para Z-Library: buscar, descargar y enviar libros a Kindle y WeRead, integrable con agentes de IA. [📝 Ver ficha](content/tools/zlib-cli.md) `#go` `#cli` `#ebooks` `#agentes`
+- **[zlib CLI](https://github.com/heartleo/zlib)** `📦 Recursos` (`🏢 Ram Maheshwari`) [🌐 Web](https://zlib.heartleo.dev/) [𝕏 Tweet](https://x.com/rammcodes/status/2127669178224226700) `🟡 Por probar`  
+  CLI en Go para Z-Library: buscar, descargar y enviar libros a Kindle y WeRead, integrable con agentes de IA. [📝 Ver ficha](content/tools/zlib-cli.md) `#go` `#cli` `#ebooks` `#agentes` `#agentes-ia`
 
 - **[tdl-next](https://github.com/beautifulrem/tdl-next)** `📦 Recursos` (`🏢 Ram Maheshwari`) [𝕏 Tweet](https://x.com/rammcodes/status/2127720056914051532) `🟡 Por probar`  
   Descargador, subidor y exportador de Telegram rápido y reanudable, escrito en Rust, con CLI y TUI a pantalla completa. [📝 Ver ficha](content/tools/tdl-next.md) `#rust` `#telegram` `#tui` `#cli`
 
 - **[Google Colab CLI](https://github.com/googlecolab/google-colab-cli)** `📦 Recursos` (`🏢 あきらパパ【生成AI活用エンジニア&３児のパパ】`) [𝕏 Tweet](https://x.com/akira_papa_IT/status/2125318736030957904) `🟡 Por probar`  
-  CLI open source para interactuar con runtimes de Google Colab, usable desde agentes como Antigravity, Codex o Claude Code. [📝 Ver ficha](content/tools/google-colab-cli.md) `#cli` `#google-colab` `#agentes-ia`
+  CLI open source para interactuar con runtimes de Google Colab, usable desde agentes como Antigravity, Codex o Claude Code. [📝 Ver ficha](content/tools/google-colab-cli.md) `#cli` `#google-colab` `#agentes-ia` `#colab` `#gpu` `#python` `#google`
 
 - **[curl-impersonate](https://github.com/lwthiker/curl-impersonate)** `📦 Recursos` (`🏢 露西的百宝箱`) [𝕏 Tweet](https://x.com/Lucy_love_AI/status/2125396894784561159) `🟡 Por probar`  
   Versión de curl que imita por completo la huella de navegadores reales como Chrome. [📝 Ver ficha](content/tools/curl-impersonate.md) `#curl` `#cli` `#web-scraping`
@@ -86,7 +89,10 @@
 - **[Lazygit](https://github.com/jesseduffield/lazygit)** `📦 Recursos` (`👤 Jesse Duffield`) ⭐ **52,000** [𝕏 Tweet](https://x.com/jesseduffield/status/123456789) `🟢 En uso`  
   Una interfaz de usuario de terminal simple y rápida para comandos de git, escrita en Go con gocui. [📝 Ver ficha](content/tools/lazygit.md) `#git` `#terminal` `#go` `#productivity`
 
-### 🎨 Frontend & UI (338)
+### 🎨 Frontend & UI (339)
+
+- **[Papercraft](https://github.com/xikhar/papercraft)** `📦 Recursos` (`🏢 Erick`) [𝕏 Tweet](https://x.com/ErickSky/status/2129928658936610978) `🟡 Por probar`  
+  Skill de agente para construir juegos, escenas interactivas, páginas web y animaciones con estilo papercraft pop-up. [📝 Ver ficha](content/tools/papercraft.md) `#agent-skills` `#threejs` `#animacion` `#javascript`
 
 - **[ObsidianUI](https://obsidianui.dev/)** `📦 Recursos` (`🏢 Athrix ☄️`) [𝕏 Tweet](https://x.com/athrix_codes/status/2129528247784481018) `🟡 Por probar`  
   Librería open source de componentes de UI construida con React y Tailwind CSS. [📝 Ver ficha](content/tools/obsidianui.md) `#react` `#tailwindcss` `#componentes` `#ui-library`
@@ -1102,7 +1108,10 @@
 - **[taste-skill](https://github.com/Leonxlnx/taste-skill)** `📦 Recursos` (`🏢 Sujay.`) ⭐ **102,562** [🌐 Web](https://tasteskill.dev/) [𝕏 Tweet](https://x.com/Fluyeporlaweb/status/1987654321098765432) `🟡 Por probar`  
   Herramienta que dota a los agentes de código de habilidades de dirección de arte, permitiéndoles diseñar interfaces web con un estilo más humano y referencias reales, evitando el aspecto genérico generado por la IA. [📝 Ver ficha](content/tools/taste-skill.md) `#agent-skills` `#ai-agents` `#anti-slop` `#claude-code` `#codex` `#cursor` `#design-system` `#frontend` `#landing-page` `#ui-design` `#web-design` `#design` `#code-generation` `#diseno` `#motion` `#estilo` `#agent-skill` `#ui` `#diseno-web` `#anti-ai-slop` `#direccion-de-arte`
 
-### ⚙️ Backend & APIs (46)
+### ⚙️ Backend & APIs (47)
+
+- **[WACRM](https://github.com/ArnasDon/wacrm)** `📦 Recursos` (`🏢 Charly Wargnier`) [🌐 Web](https://wacrm.tech/) [𝕏 Tweet](https://x.com/DataChaz/status/2129884918746636675) `🟡 Por probar`  
+  Plantilla de CRM autoalojable para WhatsApp en TypeScript, con bandeja compartida, contactos, pipelines de ventas, difusiones y automatizaciones sin código. [📝 Ver ficha](content/tools/wacrm.md) `#whatsapp` `#crm` `#typescript` `#self-hosted`
 
 - **[go-anything](https://github.com/boracomet/go-anything)** `📦 Recursos` (`🏢 Ram Maheshwari`) [𝕏 Tweet](https://x.com/rammcodes/status/2129520612070834604) `🟡 Por probar`  
   Herramienta para reescribir una app en Go pieza por pieza, verificando cada paso contra la implementación original. [📝 Ver ficha](content/tools/go-anything.md) `#go` `#migracion` `#refactor` `#reescritura`
@@ -1242,7 +1251,22 @@
 - **[Supabase](https://github.com/supabase/supabase)** `📦 Recursos` (`🏢 supabase`) (`💰 Gratis`) ⭐ **114,442** [𝕏 Tweet](https://x.com/Hartdrawss/status/2114235601708876102) `🟡 Por probar`  
   Una plataforma de desarrollo de código abierto basada en PostgreSQL que ofrece una alternativa a Firebase, proporcionando una base de datos dedicada y herramientas para construir aplicaciones web, móviles y de IA con autenticación y APIs en tiempo real. [📝 Ver ficha](content/tools/supabase.md) `#backend` `#database` `#firebase-alternative` `#open-source` `#postgresql` `#auth` `#realtime` `#ai` `#typescript`
 
-### 🐳 DevOps & Cloud (46)
+### 🐳 DevOps & Cloud (51)
+
+- **[Hoody](https://hoody.com/)** `🚀 Producto` (`🏢 Tuong`) [𝕏 Tweet](https://x.com/Hu14951738/status/2129999390983221625) `🟡 Por probar`  
+  Servicio que ofrece gratis 3 máquinas Linux con 2 CPU y 3 GB de RAM cada una, sin tarjeta. [📝 Ver ficha](content/tools/hoody.md) `#linux` `#servidores` `#free-tier` `#contenedores`
+
+- **[Google Developer Program](https://developers.google.com/program)** `🚀 Producto` (`🏢 阿阳`) [𝕏 Tweet](https://x.com/2363yzzy/status/2129879591292379156) `🟡 Por probar`  
+  Programa de Google que, según el tuit, da créditos mensuales (10 USD en Pro, hasta 100 USD en Ultra) para APIs de Gemini y Google Cloud. [📝 Ver ficha](content/tools/google-developer-program.md) `#google-cloud` `#creditos` `#gemini`
+
+- **[GTHost](https://gthost.com/)** `🚀 Producto` (`🏢 Daniel Fornez`) [𝕏 Tweet](https://x.com/DanielFornez/status/2130008788698579226) `🟡 Por probar`  
+  Proveedor de servidores dedicados; la recomendación es comprar uno completo y virtualizar con Proxmox. [📝 Ver ficha](content/tools/gthost.md) `#servidores-dedicados` `#proxmox` `#hosting`
+
+- **[netcup](https://netcup.com/en)** `🚀 Producto` (`🏢 Edu Cárdenas V.`) [𝕏 Tweet](https://x.com/ecvecom/status/2129924322420514976) `🟡 Por probar`  
+  Proveedor de hosting con VPS de recursos dedicados a buen precio, recomendado en un hilo sobre servidores. [📝 Ver ficha](content/tools/netcup.md) `#vps` `#hosting` `#servidores`
+
+- **[Server Radar](https://serverradar24.de/en)** `🚀 Producto` (`🏢 Iván Lanchazo`) [𝕏 Tweet](https://x.com/ivanlanchazo/status/2129933193650581676) `🟡 Por probar`  
+  Buscador de ofertas de servidores dedicados recomendado en un hilo sobre hosting barato. [📝 Ver ficha](content/tools/server-radar.md) `#servidores` `#hosting` `#dedicados` `#ofertas`
 
 - **[ServerOS Cloud (plan gratuito)](https://serveros.com/blog/serveros-cloud-free-plan)** `🚀 Producto` (`🏢 ServerOS`) [𝕏 Tweet](https://x.com/TheServerOS/status/2129314567994114257) `🟡 Por probar`  
   Plataforma de gestión de servidores que lanza un plan gratuito sin tarjeta ni límite de tiempo para un servidor, con las funciones del plan Pro. [📝 Ver ficha](content/tools/serveros-cloud-plan-gratuito.md) `#hosting` `#servidores` `#deploy` `#monitoreo`
@@ -1337,8 +1361,8 @@
 - **[Jellyfin](https://github.com/jellyfin/jellyfin)** `📦 Recursos` (`🏢 PA13L0`) [𝕏 Tweet](https://x.com/Fluyeporlaweb/status/2120952769259733282) `🟡 Por probar`  
   Servidor multimedia autoalojado para tener tu propio "Netflix" con tus películas y series. [📝 Ver ficha](content/tools/jellyfin.md) `#self-hosted` `#media-server` `#streaming` `#open-source` `#dotnet`
 
-- **[Pi-hole](https://github.com/pi-hole/pi-hole)** `📦 Recursos` (`🏢 PA13L0`) [𝕏 Tweet](https://x.com/Fluyeporlaweb/status/2120952769259733282) `🟡 Por probar`  
-  Servidor DNS autoalojado que bloquea anuncios en todos los dispositivos de la red de casa. [📝 Ver ficha](content/tools/pi-hole.md) `#self-hosted` `#dns` `#bloqueo-anuncios` `#red` `#bloqueo-de-anuncios`
+- **[Pi-hole](https://github.com/pi-hole/pi-hole)** `📦 Recursos` (`🏢 PA13L0`) [🌐 Web](https://pi-hole.net/) [𝕏 Tweet](https://x.com/Fluyeporlaweb/status/2120952769259733282) `🟡 Por probar`  
+  Servidor DNS autoalojado que bloquea anuncios en todos los dispositivos de la red de casa. [📝 Ver ficha](content/tools/pi-hole.md) `#self-hosted` `#dns` `#bloqueo-anuncios` `#red` `#bloqueo-de-anuncios` `#adblock` `#raspberry-pi` `#shell`
 
 - **[FreeDomain](https://github.com/DigitalPlatDev/FreeDomain)** `📦 Recursos` (`🏢 DigitalPlatDev`) ⭐ **207,342** [𝕏 Tweet](https://x.com/DivyanshT91162/status/2079497566660821060) `🟡 Por probar`  
   Proyecto que permite registrar dominios gratuitos y apuntarlos a Cloudflare o cualquier proveedor DNS para desplegar sitios sin pagar por el nombre de dominio. [📝 Ver ficha](content/tools/freedomain.md) `#dns` `#dominios` `#cloudflare` `#infraestructura` `#agpl`
@@ -1382,10 +1406,19 @@
 - **[Sevalla.com Hosting](https://sevalla.com/)** `🚀 Producto` (`🏢 Csaba Kissi`) [𝕏 Tweet](https://x.com/csaba_kissi/status/2112068533924626841) `🟡 Por probar`  
   Un servicio de hosting full-stack que soporta múltiples lenguajes de programación como PHP, JavaScript, Go y Python, ideal para desplegar aplicaciones completas. [📝 Ver ficha](content/tools/sevallacom-hosting.md) `#deploy` `#cloud` `#infraestructura` `#hosting` `#full-stack` `#php` `#javascript` `#go` `#python` `#backend` `#paas`
 
-### 🤖 AI & Machine Learning (153)
+### 🤖 AI & Machine Learning (156)
+
+- **[MiniCPM5 Demo (HF Space)](https://huggingface.co/spaces/openbmb/MiniCPM5-15B-A2.5B-Demo)** `📦 Recursos` (`🏢 Enzo`) [𝕏 Tweet](https://x.com/Enzoooai/status/2129955914891608166) `🟡 Por probar`  
+  Demo de chat estilo ChatGPT gratuita con el modelo MiniCPM5 de OpenBMB. [📝 Ver ficha](content/tools/minicpm5-demo-hf-space.md) `#huggingface` `#llm` `#chat`
+
+- **[Granite Docling v2 (HF Space)](https://huggingface.co/spaces/ibm-granite/granite-docling-v2-playground)** `📦 Recursos` (`🏢 Enzo`) [𝕏 Tweet](https://x.com/Enzoooai/status/2129955914891608166) `🟡 Por probar`  
+  Playground de IBM Granite Docling para convertir cualquier documento en texto limpio. [📝 Ver ficha](content/tools/granite-docling-v2-hf-space.md) `#huggingface` `#ocr` `#documentos` `#ibm`
+
+- **[ERNIE 5.5 Flash Preview (HF Space)](https://huggingface.co/spaces/baidu/ernie-5.5-flash-preview)** `📦 Recursos` (`🏢 Enzo`) [𝕏 Tweet](https://x.com/Enzoooai/status/2129955914891608166) `🟡 Por probar`  
+  Space de Baidu que convierte un prompt en un juego jugable en el navegador. [📝 Ver ficha](content/tools/ernie-55-flash-preview-hf-space.md) `#huggingface` `#llm` `#juegos` `#baidu`
 
 - **[Strata](https://github.com/Niko1221/Strata)** `📦 Recursos` (`🏢 MIKE`) [𝕏 Tweet](https://x.com/mikenevermiss/status/2129279747007894005) `🟡 Por probar`  
-  Motor de inferencia con instalación en un clic para ejecutar modelos grandes en hardware de consumo con Windows, Linux o Mac. [📝 Ver ficha](content/tools/strata.md) `#inferencia` `#llm-local` `#instalacion` `#claude-code`
+  Motor de inferencia con instalación en un clic para ejecutar modelos grandes en hardware de consumo con Windows, Linux o Mac. [📝 Ver ficha](content/tools/strata.md) `#inferencia` `#llm-local` `#instalacion` `#claude-code` `#llm` `#cpp` `#local-first`
 
 - **[SentrySearch](https://github.com/ssrajadh/sentrysearch)** `📦 Recursos` (`🏢 gelo`) [𝕏 Tweet](https://x.com/gelorria/status/2129209447100878956) `🟡 Por probar`  
   Búsqueda semántica sobre videos usando Gemini Embedding 2 o Qwen3-VL. [📝 Ver ficha](content/tools/sentrysearch.md) `#busqueda-semantica` `#video` `#embeddings` `#gemini`
@@ -1843,7 +1876,40 @@
 - **[Cursor Plugins](https://github.com/cursor/plugins)** `🧠 Consejos` (`🏢 Cursor`) (`💰 Gratis`) ⭐ **15,035** [𝕏 Tweet](https://x.com/csaba_kissi/status/2116071103206724053) `🟡 Por probar`  
   Colección de plugins de codificación asistida por IA para la plataforma Cursor, diseñados para mejorar la productividad del desarrollador con funcionalidades inteligentes. [📝 Ver ficha](content/tools/cursor-plugins.md) `#ai` `#coding` `#plugins` `#ia` `#desarrollo` `#typescript` `#gratis`
 
-### 🤖 Agentes & Protocolo MCP (119)
+### 🤖 Agentes & Protocolo MCP (129)
+
+- **[Rust Blender MCP](https://github.com/EL4CTEO/rust-blender-mcp)** `📦 Recursos` (`🏢 Ram Maheshwari`) [𝕏 Tweet](https://x.com/rammcodes/status/2129691040001188264) `🟡 Por probar`  
+  Servidor MCP para Blender escrito en Rust, con llamadas a herramientas unas 20 veces más rápidas. [📝 Ver ficha](content/tools/rust-blender-mcp.md) `#mcp` `#blender` `#rust` `#3d`
+
+- **[Agent Beacon](https://github.com/Asymptote-Labs/agent-beacon)** `📦 Recursos` (`🏢 Ram Maheshwari`) [🌐 Web](https://beacon.sh/) [𝕏 Tweet](https://x.com/rammcodes/status/2129993389961806148) `🟡 Por probar`  
+  Capa de memoria auto-mejorable y compatible entre distintos harness de agentes de IA, escrita en Go. [📝 Ver ficha](content/tools/agent-beacon.md) `#agentes-ia` `#memoria` `#go`
+
+- **[officialskills.sh](https://officialskills.sh/)** `💡 Inspiración` (`🏢 Ram Maheshwari`) [𝕏 Tweet](https://x.com/rammcodes/status/2129944255812829353) `🟡 Por probar`  
+  Directorio de agent skills publicadas por equipos oficiales como Cloudflare, Anthropic, Stripe, Microsoft y OpenAI. [📝 Ver ficha](content/tools/officialskillssh.md) `#agent-skills` `#directorio` `#claude-code`
+
+- **[App Store Compliance](https://github.com/mjmirza/app-store-compliance)** `🧠 Consejos` (`🏢 Guillermo Casaus`) [🌐 Web](https://mjmirza.github.io/app-store-compliance) [𝕏 Tweet](https://x.com/_guillecasaus/status/2129909532956807622) `🟡 Por probar`  
+  Playbook abierto y guard de pre-envío para evitar rechazos en App Store y Google Play, con una skill para agentes de código. [📝 Ver ficha](content/tools/app-store-compliance.md) `#app-store` `#google-play` `#mobile` `#agent-skills`
+
+- **[Google Workspace MCP](https://github.com/aaronsb/google-workspace-mcp)** `📦 Recursos` (`🏢 阿阳`) [𝕏 Tweet](https://x.com/2363yzzy/status/2129879591292379156) `🟡 Por probar`  
+  Servidor MCP con acceso autenticado a Gmail, Calendar y Drive para agentes. [📝 Ver ficha](content/tools/google-workspace-mcp.md) `#mcp` `#google-workspace` `#gmail` `#typescript`
+
+- **[gemini-mcp](https://github.com/azmym/gemini-mcp)** `📦 Recursos` (`🏢 阿阳`) [𝕏 Tweet](https://x.com/2363yzzy/status/2129879591292379156) `🟡 Por probar`  
+  Servidor MCP que expone capacidades de Gemini vía Google AI Studio: texto, imagen, ejecución de código, búsqueda y análisis de archivos. [📝 Ver ficha](content/tools/gemini-mcp.md) `#mcp` `#gemini` `#ai-studio` `#python`
+
+- **[Strudel MCP](https://github.com/williamzujkowski/live-coding-music-mcp)** `📦 Recursos` (`🏢 Chain`) [𝕏 Tweet](https://x.com/achxvi/status/2129999383022190637) `🟡 Por probar`  
+  Servidor MCP que da a Claude control de Strudel.cc para live coding musical en el navegador. [📝 Ver ficha](content/tools/strudel-mcp.md) `#mcp` `#strudel` `#live-coding` `#typescript`
+
+- **[REAPER MCP](https://github.com/bonfire-systems/reaper-mcp)** `📦 Recursos` (`🏢 Chain`) [𝕏 Tweet](https://x.com/achxvi/status/2129999383022190637) `🟡 Por probar`  
+  Servidor MCP que permite a agentes crear proyectos completos, mezclados y masterizados en REAPER. [📝 Ver ficha](content/tools/reaper-mcp.md) `#mcp` `#reaper` `#musica` `#python`
+
+- **[FL Studio MCP](https://github.com/rosasynthesiz/flstudio-mcp)** `📦 Recursos` (`🏢 Chain`) [𝕏 Tweet](https://x.com/achxvi/status/2129999383022190637) `🟡 Por probar`  
+  Servidor MCP en Python para controlar FL Studio desde Claude, Cursor o Codex, con mezcla asistida, piano roll y patrones. [📝 Ver ficha](content/tools/fl-studio-mcp.md) `#mcp` `#fl-studio` `#musica` `#python`
+
+- **[Logic Pro MCP](https://github.com/MongLong0214/logic-pro-mcp)** `📦 Recursos` (`🏢 Chain`) [𝕏 Tweet](https://x.com/achxvi/status/2129999383022190637) `🟡 Por probar`  
+  Servidor MCP que controla Logic Pro y lee el proyecto de vuelta para el agente. [📝 Ver ficha](content/tools/logic-pro-mcp.md) `#mcp` `#logic-pro` `#musica` `#macos`
+
+- **[Ableton MCP](https://github.com/ahujasid/ableton-mcp)** `📦 Recursos` (`🏢 Chain`) [𝕏 Tweet](https://x.com/achxvi/status/2129999383022190637) `🟡 Por probar`  
+  Servidor MCP que deja a Claude crear tracks y clips en Ableton Live. [📝 Ver ficha](content/tools/ableton-mcp.md) `#mcp` `#ableton` `#musica` `#claude`
 
 - **[ibelick/skills](https://github.com/ibelick/skills)** `📦 Recursos` (`🏢 Erick`) [𝕏 Tweet](https://x.com/ErickSky/status/2129553491383214290) `🟡 Por probar`  
   Colección de skills para agentes de ibelick, con el lema "Making things with agents". [📝 Ver ficha](content/tools/ibelickskills.md) `#agent-skills` `#agentes-ia` `#claude-code`
@@ -1968,9 +2034,6 @@
 - **[Stitch Skills](https://github.com/google-labs-code/stitch-skills)** `📦 Recursos` (`🏢 seeco`) [🌐 Web](https://stitch.withgoogle.com/docs/mcp/setup) [𝕏 Tweet](https://x.com/seeconvm/status/2124956200450052431) `🟡 Por probar`  
   Librería de Agent Skills para el servidor MCP de Stitch: escribes un prompt y obtienes pantallas de UI. [📝 Ver ficha](content/tools/stitch-skills.md) `#agent-skills` `#mcp` `#stitch` `#ui` `#google-stitch` `#diseno`
 
-- **[gflow-cli](https://github.com/ffroliva/gflow-cli)** `📦 Recursos` (`🏢 诺诺`) [🌐 Web](https://ffroliva.github.io/gflow-cli) [𝕏 Tweet](https://x.com/shenghouxuyao/status/2125172107160227920) `🟡 Por probar`  
-  Servidor MCP y CLI en Python para Google Flow: genera video con Veo 3.1 y Omni e imágenes con Nano Banana/Imagen desde Claude Code, Cursor, Codex o la terminal. [📝 Ver ficha](content/tools/gflow-cli.md) `#mcp` `#python` `#video` `#imagen`
-
 - **[MCP Python SDK](https://github.com/modelcontextprotocol/python-sdk)** `📦 Recursos` (`🏢 divyansh tiwari`) [𝕏 Tweet](https://x.com/DivyanshT91162/status/2124198404024901922) `🟡 Por probar`  
   SDK oficial para construir servidores y clientes MCP propios. [📝 Ver ficha](content/tools/mcp-python-sdk.md) `#mcp` `#python` `#sdk`
 
@@ -2092,7 +2155,7 @@
   Librería open source en Python que permite a agentes de IA controlar un navegador real mediante instrucciones en lenguaje natural, sin Selenium ni selectores CSS frágiles, para automatizar tareas web de principio a fin. [📝 Ver ficha](content/tools/browser-use.md) `#ai-agents` `#browser-automation` `#python` `#llm` `#web-scraping` `#mcp` `#playwright` `#open-source` `#navegador` `#agentes` `#agentes-ia` `#automatizacion`
 
 - **[Agent-Reach](https://github.com/Panniantong/Agent-Reach)** `📦 Recursos` (`🏢 Panniantong`) ⭐ **109,614** [𝕏 Tweet](https://x.com/katsudev/status/2077021776412897641) `🟡 Por probar`  
-  CLI open source que da a tu agente de IA capacidad de lectura y búsqueda en X, Reddit, YouTube, GitHub, Bilibili y XiaoHongShu sin pagar APIs. [📝 Ver ficha](content/tools/agent-reach.md) `#mcp` `#ai-agent` `#cli` `#twitter-scraper` `#reddit` `#youtube` `#github` `#free-api`
+  CLI open source que da a tu agente de IA capacidad de lectura y búsqueda en X, Reddit, YouTube, GitHub, Bilibili y XiaoHongShu sin pagar APIs. [📝 Ver ficha](content/tools/agent-reach.md) `#mcp` `#ai-agent` `#cli` `#twitter-scraper` `#reddit` `#youtube` `#github` `#free-api` `#agentes-ia` `#scraping` `#python`
 
 - **[Graphify](https://github.com/Graphify-Labs/graphify)** `📦 Recursos` (`🏢 Graphify Labs`) ⭐ **143,397** [𝕏 Tweet](https://x.com/heyfredds/status/2077711063605203283) `🟡 Por probar`  
   Convierte cualquier base de código (junto con sus docs, esquemas SQL, configs y PDFs) en un grafo de conocimiento consultable que tu agente de IA interroga en lugar de leer archivo por archivo, acelerando la comprensión de proyectos grandes. [📝 Ver ficha](content/tools/graphify.md) `#knowledge-graph` `#ai-agents` `#claude-code` `#cursor` `#mcp` `#ast` `#tree-sitter` `#code-search` `#graphrag` `#local-first` `#agentes-ia` `#codebase`
@@ -2202,7 +2265,43 @@
 - **[t3code](https://github.com/pingdotgg/t3code)** `📦 Recursos` (`🏢 pingdotgg`) (`💰 Gratis`) ⭐ **38,343** [🌐 Web](https://t3.codes/) [𝕏 Tweet](https://x.com/csaba_kissi/status/2116071103206724053) `🟡 Por probar`  
   Un dashboard de código abierto para gestionar y visualizar agentes de IA, construido con tecnologías modernas para facilitar el desarrollo de aplicaciones basadas en inteligencia artificial. [📝 Ver ficha](content/tools/t3code.md) `#ai` `#agents` `#coding` `#open-source` `#control-plane` `#agentes` `#dashboard` `#ia` `#typescript` `#gratis` `#coding-agents`
 
-### 🎬 Prompts, Art & Video (171)
+### 🎬 Prompts, Art & Video (184)
+
+- **[FFrames](https://github.com/dmtrKovalenko/fframes)** `📦 Recursos` (`🏢 Charly Wargnier`) [🌐 Web](https://fframes.studio/) [𝕏 Tweet](https://x.com/DataChaz/status/2129719037840314801) `🟡 Por probar`  
+  Framework en Rust para renderizar video de forma programática y muy rápida. [📝 Ver ficha](content/tools/fframes.md) `#rust` `#video` `#renderizado`
+
+- **[Soundbox](https://github.com/HamSanders/soundbox)** `📦 Recursos` (`🏢 Chain`) [🌐 Web](https://mirli.app/) [𝕏 Tweet](https://x.com/achxvi/status/2129999383022190637) `🟡 Por probar`  
+  Alternativa open-source a ElevenLabs y Suno: efectos de sonido, música con letra, TTS y clonación de voz con modelos abiertos. [📝 Ver ficha](content/tools/soundbox.md) `#audio` `#musica` `#tts` `#mcp`
+
+- **[YoVoice](https://github.com/leemysw/yovoice)** `📦 Recursos` (`🏢 Chain`) [🌐 Web](https://yovoice.leemysw.com/) [𝕏 Tweet](https://x.com/achxvi/status/2129999383022190637) `🟡 Por probar`  
+  Estudio local open-source de audio y música con IA para macOS y Windows: TTS, clonación de voz y canciones con letra. [📝 Ver ficha](content/tools/yovoice.md) `#audio` `#tts` `#clonacion-de-voz` `#local-first`
+
+- **[ReelCue](https://github.com/bmz404/ReelCue)** `📦 Recursos` (`🏢 Chain`) [𝕏 Tweet](https://x.com/achxvi/status/2129999383022190637) `🟡 Por probar`  
+  Skill de agente para musicalizar video guiado por referencia, con efectos sincronizados y mezcla según diálogos. [📝 Ver ficha](content/tools/reelcue.md) `#agent-skills` `#video` `#efectos-de-sonido` `#python`
+
+- **[Omni Image Editor (HF Space)](https://huggingface.co/spaces/selfit-camera/Omni-Image-Editor)** `📦 Recursos` (`🏢 Enzo`) [𝕏 Tweet](https://x.com/Enzoooai/status/2129955914891608166) `🟡 Por probar`  
+  Space para editar y escalar cualquier foto. [📝 Ver ficha](content/tools/omni-image-editor-hf-space.md) `#huggingface` `#edicion-de-imagen` `#upscale`
+
+- **[MiniMax H3 Image (HF Space)](https://huggingface.co/spaces/MiniMaxAI/minimax-h3-image)** `📦 Recursos` (`🏢 Enzo`) [𝕏 Tweet](https://x.com/Enzoooai/status/2129955914891608166) `🟡 Por probar`  
+  Space de MiniMax para generar imágenes desde texto y editarlas. [📝 Ver ficha](content/tools/minimax-h3-image-hf-space.md) `#huggingface` `#text-to-image` `#edicion`
+
+- **[pi-H3 (HF Space)](https://huggingface.co/spaces/Lakonik/pi-H3)** `📦 Recursos` (`🏢 Enzo`) [𝕏 Tweet](https://x.com/Enzoooai/status/2129955914891608166) `🟡 Por probar`  
+  Space de Hugging Face para generar video rápido en 2 a 4 pasos. [📝 Ver ficha](content/tools/pi-h3-hf-space.md) `#huggingface` `#video` `#generacion-rapida`
+
+- **[Wan 2.2 (HF Space)](https://huggingface.co/spaces/zerogpu-aoti/wan2-2-fp8da-aoti-faster)** `📦 Recursos` (`🏢 Enzo`) [𝕏 Tweet](https://x.com/Enzoooai/status/2129955914891608166) `🟡 Por probar`  
+  Space de Hugging Face para convertir una foto en video con cuota gratis diaria. [📝 Ver ficha](content/tools/wan-22-hf-space.md) `#huggingface` `#video` `#image-to-video`
+
+- **[Matchering](https://github.com/sergree/matchering)** `📦 Recursos` (`🏢 EL KHOMSSI ABDERRAHIM⏳`) [𝕏 Tweet](https://x.com/AKhomssi/status/2129951313295528397) `🟡 Por probar`  
+  Herramienta de masterización automática que toma una grabación de referencia como guía. [📝 Ver ficha](content/tools/matchering.md) `#audio` `#mastering` `#python` `#open-source`
+
+- **[Pedalboard](https://github.com/spotify/pedalboard)** `📦 Recursos` (`🏢 EL KHOMSSI ABDERRAHIM⏳`) [𝕏 Tweet](https://x.com/AKhomssi/status/2129951313295528397) `🟡 Por probar`  
+  Librería Python de Spotify para aplicar efectos de audio profesionales por código. [📝 Ver ficha](content/tools/pedalboard.md) `#audio` `#efectos` `#python` `#spotify`
+
+- **[Basic Pitch](https://github.com/spotify/basic-pitch)** `📦 Recursos` (`🏢 EL KHOMSSI ABDERRAHIM⏳`) [𝕏 Tweet](https://x.com/AKhomssi/status/2129951313295528397) `🟡 Por probar`  
+  Librería de Spotify que convierte grabaciones de audio en MIDI editable. [📝 Ver ficha](content/tools/basic-pitch.md) `#audio` `#midi` `#python` `#spotify`
+
+- **[Demucs](https://github.com/facebookresearch/demucs)** `📦 Recursos` (`🏢 EL KHOMSSI ABDERRAHIM⏳`) [𝕏 Tweet](https://x.com/AKhomssi/status/2129951313295528397) `🟡 Por probar`  
+  Modelo de Meta que separa voces, batería, bajo y otros instrumentos en stems a partir de una mezcla. [📝 Ver ficha](content/tools/demucs.md) `#audio` `#separacion-de-pistas` `#python` `#open-source`
 
 - **[Perchance AI Image Generator](https://perchance.org/ai-text-to-image-generator)** `🚀 Producto` (`🏢 qilua`) [𝕏 Tweet](https://x.com/qilua02/status/2129414274779054246) `🟡 Por probar`  
   Generador web de imágenes por texto con IA, gratuito, ilimitado y sin registro. [📝 Ver ficha](content/tools/perchance-ai-image-generator.md) `#generacion-de-imagenes` `#text-to-image` `#ia-generativa` `#gratis`
@@ -2374,6 +2473,9 @@
 
 - **[WebGL Fluid Simulation](https://github.com/PavelDoGreat/WebGL-Fluid-Simulation)** `📦 Recursos` (`🏢 seeco`) [𝕏 Tweet](https://x.com/seeconvm/status/2124956200450052431) `🟡 Por probar`  
   Simulación de fluidos en WebGL con humo y tinta que se mueven. [📝 Ver ficha](content/tools/webgl-fluid-simulation.md) `#webgl` `#simulacion` `#shaders`
+
+- **[gflow-cli](https://github.com/ffroliva/gflow-cli)** `📦 Recursos` (`🏢 诺诺`) [🌐 Web](https://ffroliva.github.io/gflow-cli) [𝕏 Tweet](https://x.com/shenghouxuyao/status/2125172107160227920) `🟡 Por probar`  
+  Servidor MCP y CLI en Python para Google Flow: genera video con Veo 3.1 y Omni e imágenes con Nano Banana/Imagen desde Claude Code, Cursor, Codex o la terminal. [📝 Ver ficha](content/tools/gflow-cli.md) `#mcp` `#python` `#video` `#imagen` `#veo` `#generacion-de-video`
 
 - **[Sora](https://sora.com/)** `🚀 Producto` (`🏢 Alina Davy`) [𝕏 Tweet](https://x.com/AlinaDavy20/status/2124858370134057167) `🟡 Por probar`  
   Generar videos a partir de prompts. [📝 Ver ficha](content/tools/sora.md) `#video` `#ia`
@@ -2725,7 +2827,13 @@
 - **[Qdrant](https://github.com/qdrant/qdrant)** `📦 Recursos` (`🏢 Qdrant`) [🌐 Web](https://qdrant.tech/) [𝕏 Tweet](https://x.com/mdancho84/status/2086054601556410832) `🟡 Por probar`  
   Base de datos vectorial de alto rendimiento escrita en Rust para búsqueda por similitud y recuperación semántica a escala. [📝 Ver ficha](content/tools/qdrant.md) `#vector-database` `#rust` `#search` `#embeddings`
 
-### ⚡ Productivity & Tools (126)
+### ⚡ Productivity & Tools (128)
+
+- **[Enrich Labs Virality](https://agent.enrichlabs.ai/virality)** `🚀 Producto` (`🏢 Lyn Loi`) [𝕏 Tweet](https://x.com/lyn_l0i/status/2129987408800444770) `🟡 Por probar`  
+  Herramienta web de Enrich Labs orientada a analizar o mejorar la viralidad de contenido en redes. [📝 Ver ficha](content/tools/enrich-labs-virality.md) `#marketing` `#viralidad` `#redes-sociales` `#ia`
+
+- **[sheeridVerify](https://github.com/JenkinWoo/sheeridVerify)** `📦 Recursos` (`🏢 jackluos`) [𝕏 Tweet](https://x.com/jackluos3lpo/status/2129978289028829436) `🟡 Por probar`  
+  Proyecto Node.js (>=22.15) que automatiza el flujo de verificación de estudiante de SheerID con un panel web local y cola de tareas; el repo dice ser solo para enseñanza y pruebas autorizadas. [📝 Ver ficha](content/tools/sheeridverify.md) `#nodejs` `#automatizacion` `#sheerid` `#web`
 
 - **[Activepieces](https://github.com/activepieces/activepieces)** `📦 Recursos` (`🏢 divyansh tiwari`) [𝕏 Tweet](https://x.com/DivyanshT91162/status/2129056756986950052) `🟡 Por probar`  
   Automatizaciones con IA mediante un constructor visual de flujos. [📝 Ver ficha](content/tools/activepieces.md) `#automatizacion` `#no-code` `#flujos` `#ia`
@@ -3167,7 +3275,10 @@
 - **[Summarize.tech](https://summarize.tech/)** `📦 Recursos` (`👤 Alejo`) [𝕏 Tweet](https://x.com/ecommartinez/status/2093765893381595627) `🟡 Por probar`  
   Herramienta basada en IA que genera resúmenes con marcas de tiempo de cualquier vídeo largo de YouTube a partir de su transcripción. [📝 Ver ficha](content/tools/summarizetech.md) `#youtube` `#resumen` `#llm`
 
-### 📚 Documentation & Resources (60)
+### 📚 Documentation & Resources (61)
+
+- **[Cybersecurity Projects](https://github.com/CarterPerez-dev/Cybersecurity-Projects)** `🧠 Consejos` (`🏢 Anastasis Vasileiadis`) [𝕏 Tweet](https://x.com/Anastasis_King/status/2129881312156668324) `🟡 Por probar`  
+  Colección open-source de 70 proyectos prácticos de ciberseguridad, de principiante a avanzado, con código y roadmaps de certificación. [📝 Ver ficha](content/tools/cybersecurity-projects.md) `#ciberseguridad` `#infosec` `#proyectos` `#aprendizaje`
 
 - **[Ciência da Computação (Universidade Livre)](https://github.com/Universidade-Livre/ciencia-da-computacao)** `🧠 Consejos` (`🏢 GitTrend`) [𝕏 Tweet](https://x.com/GitTrend0x/status/2129010383650251157) `🟡 Por probar`  
   Ruta autodidacta y gratuita de ciencias de la computación organizada como una carrera universitaria por la comunidad brasileña Universidade Livre. [📝 Ver ficha](content/tools/cincia-da-computao-universidade-livre.md) `#ciencias-computacion` `#autodidacta` `#curriculo`
@@ -3514,9 +3625,57 @@
 
 ---
 
-## 💼 Apartado 3: Trabajo Remoto & Oportunidades Freelance (64)
+## 💼 Apartado 3: Trabajo Remoto & Oportunidades Freelance (80)
 
 > Ofertas de empleo remoto (Mundial / LATAM), proyectos freelance, bolsas de trabajo y plataformas para devs.
+
+- **[Whop](https://whop.com/)** `📦 Recursos` (`🏢 Rhyne`) [𝕏 Tweet](https://x.com/RhyneXBT/status/2129811372108357639) `🟡 Por probar`  
+  Plataforma para vender membresías, cursos o comunidades. [📝 Ver ficha](content/jobs/whop.md) `#membresias` `#cursos` `#comunidades`
+
+- **[Binance Square Write to Earn](https://binance.com/en/square)** `📦 Recursos` (`🏢 Rhyne`) [𝕏 Tweet](https://x.com/RhyneXBT/status/2129811372108357639) `🟡 Por probar`  
+  Programa que paga semanalmente en USDC según las comisiones de trading de tus lectores. [📝 Ver ficha](content/jobs/binance-square-write-to-earn.md) `#escritura` `#creadores` `#usdc`
+
+- **[ETHGlobal](https://ethglobal.com/)** `📦 Recursos` (`🏢 Rhyne`) [𝕏 Tweet](https://x.com/RhyneXBT/status/2129811372108357639) `🟡 Por probar`  
+  Hackathons de Ethereum con premios de partners. [📝 Ver ficha](content/jobs/ethglobal.md) `#hackathons` `#ethereum` `#premios`
+
+- **[DoraHacks](https://dorahacks.io/)** `📦 Recursos` (`🏢 Rhyne`) [𝕏 Tweet](https://x.com/RhyneXBT/status/2129811372108357639) `🟡 Por probar`  
+  Plataforma de hackathons; el tuit menciona uno con bolsa de $40K abierta hasta el 18 de diciembre. [📝 Ver ficha](content/jobs/dorahacks.md) `#hackathons` `#premios` `#web3`
+
+- **[Sherlock](https://sherlock.xyz/)** `📦 Recursos` (`🏢 Rhyne`) [𝕏 Tweet](https://x.com/RhyneXBT/status/2129811372108357639) `🟡 Por probar`  
+  Bug bounties sobre protocolos seleccionados. [📝 Ver ficha](content/jobs/sherlock.md) `#bug-bounty` `#seguridad` `#web3`
+
+- **[HackenProof](https://hackenproof.com/)** `📦 Recursos` (`🏢 Rhyne`) [𝕏 Tweet](https://x.com/RhyneXBT/status/2129811372108357639) `🟡 Por probar`  
+  Plataforma de bug bounties y concursos de seguridad. [📝 Ver ficha](content/jobs/hackenproof.md) `#bug-bounty` `#seguridad` `#concursos`
+
+- **[Cantina](https://cantina.xyz/)** `📦 Recursos` (`🏢 Rhyne`) [𝕏 Tweet](https://x.com/RhyneXBT/status/2129811372108357639) `🟡 Por probar`  
+  Bug bounties y competencias de seguridad; el tuit reporta $57M+ pagados. [📝 Ver ficha](content/jobs/cantina.md) `#bug-bounty` `#seguridad` `#auditoria`
+
+- **[Immunefi](https://immunefi.com/)** `📦 Recursos` (`🏢 Rhyne`) [𝕏 Tweet](https://x.com/RhyneXBT/status/2129811372108357639) `🟡 Por probar`  
+  Plataforma de bug bounties y competencias de auditoría para quienes programan o auditan. [📝 Ver ficha](content/jobs/immunefi.md) `#bug-bounty` `#seguridad` `#auditoria`
+
+- **[Superteam Earn](https://superteam.fun/earn)** `📦 Recursos` (`🏢 Rhyne`) [𝕏 Tweet](https://x.com/RhyneXBT/status/2129811372108357639) `🟡 Por probar`  
+  Bounties y gigs, con unos $130K en listados activos esa semana según el tuit. [📝 Ver ficha](content/jobs/superteam-earn.md) `#bounties` `#freelance` `#web3`
+
+- **[TaskOn](https://taskon.xyz/)** `📦 Recursos` (`🏢 Rhyne`) [𝕏 Tweet](https://x.com/RhyneXBT/status/2129811372108357639) `🟡 Por probar`  
+  Quests en proyectos web3 con recompensas que dependen de cada campaña. [📝 Ver ficha](content/jobs/taskon.md) `#web3` `#quests` `#bounties`
+
+- **[Zealy](https://zealy.io/)** `📦 Recursos` (`🏢 Rhyne`) [𝕏 Tweet](https://x.com/RhyneXBT/status/2129811372108357639) `🟡 Por probar`  
+  Quests de comunidad web3; algunas quests de creador pagan en USDC. [📝 Ver ficha](content/jobs/zealy.md) `#web3` `#quests` `#comunidad`
+
+- **[Kaito Studio](https://studio.kaito.ai/)** `📦 Recursos` (`🏢 Rhyne`) [𝕏 Tweet](https://x.com/RhyneXBT/status/2129811372108357639) `🟡 Por probar`  
+  Postulas y las marcas eligen creadores para campañas web3. [📝 Ver ficha](content/jobs/kaito-studio.md) `#web3` `#campanas` `#creadores`
+
+- **[Airaa](https://airaa.xyz/)** `📦 Recursos` (`🏢 Rhyne`) [𝕏 Tweet](https://x.com/RhyneXBT/status/2129811372108357639) `🟡 Por probar`  
+  Bounties para creadores y briefs de clips con pago en USDC en Base tras aprobación. [📝 Ver ficha](content/jobs/airaa.md) `#bounties` `#creadores` `#web3`
+
+- **[Vyro](https://vyro.com/)** `📦 Recursos` (`🏢 Rhyne`) [𝕏 Tweet](https://x.com/RhyneXBT/status/2129811372108357639) `🟡 Por probar`  
+  Plataforma de clipping de MrBeast que paga según las reglas de vistas de cada campaña. [📝 Ver ficha](content/jobs/vyro.md) `#clipping` `#creadores` `#video-corto`
+
+- **[Clipster](https://clipster.com/)** `📦 Recursos` (`🏢 Rhyne`) [𝕏 Tweet](https://x.com/RhyneXBT/status/2129811372108357639) `🟡 Por probar`  
+  Plataforma de clipping donde publicas en tus propias cuentas y cobras por desempeño. [📝 Ver ficha](content/jobs/clipster.md) `#clipping` `#creadores` `#video-corto`
+
+- **[Content Rewards](https://contentrewards.com/)** `📦 Recursos` (`🏢 Rhyne`) [𝕏 Tweet](https://x.com/RhyneXBT/status/2129811372108357639) `🟡 Por probar`  
+  Plataforma de campañas de clipping y UGC que paga por vistas en video corto. [📝 Ver ficha](content/jobs/content-rewards.md) `#clipping` `#ugc` `#creadores`
 
 - **[Backdoor (hiringrightnow)](https://hiringrightnow.com/)** `📦 Recursos` (`🏢 Shivendra`) [𝕏 Tweet](https://x.com/voidshivendra/status/2129092298990371195) `🟡 Por probar`  
   Pega tu LinkedIn y obtén startups que contratan perfiles como el tuyo, el fundador a contactar y un borrador de email. [📝 Ver ficha](content/jobs/backdoor-hiringrightnow.md) `#startups` `#busqueda-empleo` `#linkedin`
@@ -3537,7 +3696,7 @@
   Plataforma de trabajo remoto mencionada para ganar en dólares. [📝 Ver ficha](content/jobs/wishup.md) `#remoto` `#pagos-usd` `#asistente-virtual`
 
 - **[Contra](https://contra.com/)** `📦 Recursos` (`🏢 ʀᴀᴍ`) [𝕏 Tweet](https://x.com/ramdevkar07/status/2125591625812574552) `🟡 Por probar`  
-  Plataforma freelance para conseguir proyectos y cobrar en dólares. [📝 Ver ficha](content/jobs/contra.md) `#freelance` `#pagos-usd` `#remoto`
+  Plataforma freelance para conseguir proyectos y cobrar en dólares. [📝 Ver ficha](content/jobs/contra.md) `#freelance` `#pagos-usd` `#remoto` `#usdc` `#sin-comision`
 
 - **[RemoteJobs.org](https://remotejobs.org/)** `📦 Recursos` (`🏢 Abhishek Swami`) [𝕏 Tweet](https://x.com/swamiabhishek45/status/2121435883228573788) `🟡 Por probar`  
   Bolsa de empleo centrada en vacantes remotas. [📝 Ver ficha](content/jobs/remotejobsorg.md) `#bolsa-de-empleo` `#remoto`

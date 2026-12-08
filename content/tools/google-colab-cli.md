@@ -7,12 +7,20 @@ tags:
   - cli
   - google-colab
   - agentes-ia
+  - colab
+  - gpu
+  - python
+  - google
 status: to_try
 date_added: '2026-11-26'
 created_at: '2026-11-26T04:17:17.714Z'
+updated_at: '2026-12-08T04:18:32.897Z'
 source_tweet: 'https://x.com/akira_papa_IT/status/2125318736030957904'
-author: あきらパパ【生成AI活用エンジニア&３児のパパ】
-author_handle: akira_papa_IT
+source_tweets:
+  - 'https://x.com/akira_papa_IT/status/2125318736030957904'
+  - 'https://x.com/2363yzzy/status/2129879591292379156'
+author: 阿阳
+author_handle: 2363yzzy
 entry_type: tool
 company: あきらパパ【生成AI活用エンジニア&３児のパパ】
 classified_by: Importado del vault

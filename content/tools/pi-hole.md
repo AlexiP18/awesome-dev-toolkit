@@ -1,6 +1,7 @@
 ---
 name: Pi-hole
 url: 'https://github.com/pi-hole/pi-hole'
+website_url: 'https://pi-hole.net/'
 category: DevOps & Cloud
 conjunto: recursos
 tags:
@@ -9,16 +10,20 @@ tags:
   - bloqueo-anuncios
   - red
   - bloqueo-de-anuncios
+  - adblock
+  - raspberry-pi
+  - shell
 status: to_try
 date_added: '2026-11-14'
 created_at: '2026-11-14T04:14:30.794Z'
-updated_at: '2026-11-18T04:20:53.984Z'
+updated_at: '2026-12-08T04:18:29.379Z'
 source_tweet: 'https://x.com/Fluyeporlaweb/status/2120952769259733282'
 source_tweets:
   - 'https://x.com/Fluyeporlaweb/status/2120952769259733282'
   - 'https://x.com/HeLi8866/status/2121510272880054718'
-author: 何笠同学
-author_handle: HeLi8866
+  - 'https://x.com/rammcodes/status/2129831910214140102'
+author: Ram Maheshwari
+author_handle: rammcodes
 entry_type: tool
 company: PA13L0
 classified_by: Importado del vault

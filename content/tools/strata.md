@@ -8,12 +8,19 @@ tags:
   - llm-local
   - instalacion
   - claude-code
+  - llm
+  - cpp
+  - local-first
 status: to_try
 date_added: '2026-12-06'
 created_at: '2026-12-06T04:24:57.772Z'
+updated_at: '2026-12-08T04:18:29.779Z'
 source_tweet: 'https://x.com/mikenevermiss/status/2129279747007894005'
-author: MIKE
-author_handle: mikenevermiss
+source_tweets:
+  - 'https://x.com/mikenevermiss/status/2129279747007894005'
+  - 'https://x.com/trending_repos/status/2129925895544565941'
+author: Trending GitHub Repositories
+author_handle: trending_repos
 entry_type: tool
 company: MIKE
 classified_by: Importado del vault

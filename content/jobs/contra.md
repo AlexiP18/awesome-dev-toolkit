@@ -7,12 +7,18 @@ tags:
   - freelance
   - pagos-usd
   - remoto
+  - usdc
+  - sin-comision
 status: to_try
 date_added: '2026-11-27'
 created_at: '2026-11-27T04:14:37.808Z'
+updated_at: '2026-12-08T04:18:31.385Z'
 source_tweet: 'https://x.com/ramdevkar07/status/2125591625812574552'
-author: ʀᴀᴍ
-author_handle: ramdevkar07
+source_tweets:
+  - 'https://x.com/ramdevkar07/status/2125591625812574552'
+  - 'https://x.com/RhyneXBT/status/2129811372108357639'
+author: Rhyne
+author_handle: RhyneXBT
 entry_type: job_remote
 company: ʀᴀᴍ
 classified_by: Importado del vault

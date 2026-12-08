@@ -1,6 +1,7 @@
 ---
 name: zlib CLI
 url: 'https://github.com/heartleo/zlib'
+website_url: 'https://zlib.heartleo.dev/'
 category: CLI & Terminal
 conjunto: recursos
 tags:
@@ -8,12 +9,17 @@ tags:
   - cli
   - ebooks
   - agentes
+  - agentes-ia
 status: to_try
 date_added: '2026-12-02'
 created_at: '2026-12-02T04:20:49.548Z'
+updated_at: '2026-12-08T04:18:30.143Z'
 source_tweet: 'https://x.com/rammcodes/status/2127669178224226700'
-author: Ram Maheshwari
-author_handle: rammcodes
+source_tweets:
+  - 'https://x.com/rammcodes/status/2127669178224226700'
+  - 'https://x.com/IA_Quijote/status/2129916884048920719'
+author: Don Quijote de la IA
+author_handle: IA_Quijote
 entry_type: tool
 company: Ram Maheshwari
 classified_by: Importado del vault
