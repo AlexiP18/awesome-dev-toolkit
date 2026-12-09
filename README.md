@@ -2,8 +2,8 @@
 
 > Colección curada en **3 apartados esenciales** (Herramientas, Consejos Técnicos y Trabajo Remoto/Freelance) y clasificada por **Conjuntos** (📦 Recursos, 💡 Inspiración, 🚀 Producto y 🧠 Consejos) descubiertos en **X/Twitter**, sincronizados automáticamente con notas individuales de **Obsidian** y un catálogo interactivo con IA.
 
-[![Herramientas](https://img.shields.io/badge/🛠️_Herramientas-1154-blue?style=for-the-badge)]()
-[![Consejos](https://img.shields.io/badge/💡_Consejos-30-8E75C2?style=for-the-badge)]()
+[![Herramientas](https://img.shields.io/badge/🛠️_Herramientas-1157-blue?style=for-the-badge)]()
+[![Consejos](https://img.shields.io/badge/💡_Consejos-31-8E75C2?style=for-the-badge)]()
 [![Trabajo Remoto](https://img.shields.io/badge/💼_Trabajo_Remoto-80-0284C7?style=for-the-badge)]()
 [![Obsidian Ready](https://img.shields.io/badge/Obsidian-Segundo_Cerebro-7C3AED?style=for-the-badge&logo=obsidian)]()
 
@@ -11,13 +11,13 @@
 
 ## 📑 Los 3 Apartados del Toolkit
 
-- [🛠️ Apartado 1: Herramientas de Desarrollo](#-apartado-1-herramientas--repositorios-de-software-1154) (1154)
-- [💡 Apartado 2: Consejos Técnicos & Buenas Prácticas](#-apartado-2-consejos-técnicos--buenas-prácticas-30) (30)
+- [🛠️ Apartado 1: Herramientas de Desarrollo](#-apartado-1-herramientas--repositorios-de-software-1157) (1157)
+- [💡 Apartado 2: Consejos Técnicos & Buenas Prácticas](#-apartado-2-consejos-técnicos--buenas-prácticas-31) (31)
 - [💼 Apartado 3: Trabajo Remoto & Freelance](#-apartado-3-trabajo-remoto--oportunidades-freelance-80) (80)
 
 ---
 
-## 🛠️ Apartado 1: Herramientas & Repositorios de Software (1154)
+## 🛠️ Apartado 1: Herramientas & Repositorios de Software (1157)
 
 > Bibliotecas, utilidades CLI, herramientas de desarrollo, devtools, productos técnicos y hardware guardados desde X.
 
@@ -1251,7 +1251,13 @@
 - **[Supabase](https://github.com/supabase/supabase)** `📦 Recursos` (`🏢 supabase`) (`💰 Gratis`) ⭐ **114,442** [𝕏 Tweet](https://x.com/Hartdrawss/status/2114235601708876102) `🟡 Por probar`  
   Una plataforma de desarrollo de código abierto basada en PostgreSQL que ofrece una alternativa a Firebase, proporcionando una base de datos dedicada y herramientas para construir aplicaciones web, móviles y de IA con autenticación y APIs en tiempo real. [📝 Ver ficha](content/tools/supabase.md) `#backend` `#database` `#firebase-alternative` `#open-source` `#postgresql` `#auth` `#realtime` `#ai` `#typescript`
 
-### 🐳 DevOps & Cloud (51)
+### 🐳 DevOps & Cloud (53)
+
+- **[Caddy](https://github.com/caddyserver/caddy)** `📦 Recursos` (`🏢 Ethan`) [𝕏 Tweet](https://x.com/ethan11O1/status/2130089978336260120) `🟡 Por probar`  
+  Servidor web y reverse proxy con HTTPS automático, usado en el hilo como puerta de entrada segura a una API compatible con OpenAI. [📝 Ver ficha](content/tools/caddy.md) `#servidor-web` `#reverse-proxy` `#https` `#go`
+
+- **[FRP](https://github.com/fatedier/frp)** `📦 Recursos` (`🏢 Ethan`) [𝕏 Tweet](https://x.com/ethan11O1/status/2130089978336260120) `🟡 Por probar`  
+  Reverse proxy rápido para exponer servicios locales detrás de NAT o firewall mediante un túnel; en el hilo se usa para dar acceso remoto a un servidor de inferencia. [📝 Ver ficha](content/tools/frp.md) `#reverse-proxy` `#tunel` `#networking` `#self-hosting`
 
 - **[Hoody](https://hoody.com/)** `🚀 Producto` (`🏢 Tuong`) [𝕏 Tweet](https://x.com/Hu14951738/status/2129999390983221625) `🟡 Por probar`  
   Servicio que ofrece gratis 3 máquinas Linux con 2 CPU y 3 GB de RAM cada una, sin tarjeta. [📝 Ver ficha](content/tools/hoody.md) `#linux` `#servidores` `#free-tier` `#contenedores`
@@ -1406,7 +1412,10 @@
 - **[Sevalla.com Hosting](https://sevalla.com/)** `🚀 Producto` (`🏢 Csaba Kissi`) [𝕏 Tweet](https://x.com/csaba_kissi/status/2112068533924626841) `🟡 Por probar`  
   Un servicio de hosting full-stack que soporta múltiples lenguajes de programación como PHP, JavaScript, Go y Python, ideal para desplegar aplicaciones completas. [📝 Ver ficha](content/tools/sevallacom-hosting.md) `#deploy` `#cloud` `#infraestructura` `#hosting` `#full-stack` `#php` `#javascript` `#go` `#python` `#backend` `#paas`
 
-### 🤖 AI & Machine Learning (156)
+### 🤖 AI & Machine Learning (157)
+
+- **[NInfer](https://github.com/Neroued/ninfer)** `📦 Recursos` (`🏢 Ethan`) [𝕏 Tweet](https://x.com/ethan11O1/status/2130089978336260120) `🟡 Por probar`  
+  Motor de inferencia de LLM optimizado para GPU NVIDIA, usado para servir Qwen4-35B-A3B en una sola GPU con decodificación especulativa y caché KV cuantizada. [📝 Ver ficha](content/tools/ninfer.md) `#inferencia` `#llm` `#cuda` `#qwen` `#decodificacion-especulativa`
 
 - **[MiniCPM5 Demo (HF Space)](https://huggingface.co/spaces/openbmb/MiniCPM5-15B-A2.5B-Demo)** `📦 Recursos` (`🏢 Enzo`) [𝕏 Tweet](https://x.com/Enzoooai/status/2129955914891608166) `🟡 Por probar`  
   Demo de chat estilo ChatGPT gratuita con el modelo MiniCPM5 de OpenBMB. [📝 Ver ficha](content/tools/minicpm5-demo-hf-space.md) `#huggingface` `#llm` `#chat`
@@ -3513,7 +3522,7 @@
 
 ---
 
-## 💡 Apartado 2: Consejos Técnicos & Buenas Prácticas (30)
+## 💡 Apartado 2: Consejos Técnicos & Buenas Prácticas (31)
 
 > Trucos prácticos, comandos, snippets de código y lecciones de arquitectura e ingeniería de software.
 
@@ -3547,7 +3556,10 @@
 - **[15 proyectos de AWS en lugar de certificaciones](https://x.com/yourclouddude/status/2124994053687083260)** `🧠 Consejos` (`🏢 YourCloudDude | AWS & Python`) [𝕏 Tweet](https://x.com/yourclouddude/status/2124994053687083260) `🟡 Por probar`  
   Hoja de ruta de 15 proyectos prácticos de AWS por nivel para demostrar habilidades en lugar de acumular certificaciones. [📝 Ver ficha](content/tips/15-proyectos-de-aws-en-lugar-de-certificaciones.md) `#aws` `#cloud` `#proyectos` `#serverless`
 
-### 🤖 AI & Machine Learning (3)
+### 🤖 AI & Machine Learning (4)
+
+- **[Desplegar Qwen4-35B-A3B en Google Colab con NInfer](https://x.com/ethan11O1/status/2130089978336260120)** `🧠 Consejos` (`🏢 Ethan`) [🌐 Web](https://colab.research.google.com/) [𝕏 Tweet](https://x.com/ethan11O1/status/2130089978336260120) `🟡 Por probar`  
+  Hilo de pasos para aprovechar los créditos de GPU de Colab incluidos en Google AI Ultra y servir Qwen4-35B-A3B con NInfer, dejando que un agente de código (Pi, Claude Code o Codex) haga el despliegue vía Colab CLI. [📝 Ver ficha](content/tips/desplegar-qwen4-35b-a3b-en-google-colab-con-ninfer.md) `#colab` `#gpu` `#qwen` `#inferencia` `#agentes`
 
 - **[Crédito de Gemini API en Google Developer Program](https://me.developers.google.com/benefits)** `🧠 Consejos` (`🏢 Vox`) [𝕏 Tweet](https://x.com/Voxyz_ai/status/2127432479715758283) `🟡 Por probar`  
   Consejo para reclamar el crédito mensual de Gemini API y Cloud incluido con Google AI Pro y usarlo desde cualquier agente. [📝 Ver ficha](content/tips/crdito-de-gemini-api-en-google-developer-program.md) `#gemini` `#api` `#creditos` `#google-ai-pro`
