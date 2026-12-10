@@ -1,0 +1,493 @@
+[
+ {
+  "tweet_id": "2130751128744939745",
+  "text": "Source 🔗: github. com/Bubka/2FAuth",
+  "author_name": "Ram Maheshwari",
+  "author_handle": "rammcodes",
+  "created_at": "2026-12-09T19:47:11.000Z",
+  "urls": [
+   "https://github.com/Bubka/2FAuth"
+  ],
+  "note_tweet": null,
+  "items": [
+   {
+    "name": "2FAuth",
+    "url": "https://github.com/Bubka/2FAuth",
+    "website_url": null,
+    "category": "Productivity & Tools",
+    "conjunto": "recursos",
+    "tags": [
+     "2fa",
+     "totp",
+     "self-hosted",
+     "autenticacion",
+     "seguridad"
+    ],
+    "summary": "Alternativa autoalojada a Google Authenticator para generar y gestionar todos tus códigos 2FA desde tu propio servidor.",
+    "highlights": [
+     "Genera códigos 2FA y añade cuentas escaneando códigos QR",
+     "Importa desde Google Authenticator, Aegis y 2FAS",
+     "Organiza cuentas en grupos y permite compartir acceso con otros usuarios",
+     "Accesible desde cualquier dispositivo sin depender de una nube de terceros"
+    ],
+    "entry_type": "tool"
+   }
+  ]
+ },
+ {
+  "tweet_id": "2130697947071566097",
+  "text": "Aprovechando que opencode está regalando Ember 1.1 hasta el 15 de diciembre les voy a mostrar como pueden usarlo fuera de opencode gratis SIN SUSCRIPCION e incluso usarlo ilimitadamente.\n\nVamos a routear con un proxi las llamadas a opencode a un puerto local, luego desde https://t.co/Z59o5NdH3t",
+  "author_name": "Edi Vasquez",
+  "author_handle": "Ejosmen_xyz",
+  "created_at": "2026-12-09T16:15:51.000Z",
+  "urls": [
+   "https://github.com/edies76/opencode-free-proxy"
+  ],
+  "note_tweet": "Aprovechando que opencode está regalando Ember 1.1 hasta el 15 de diciembre les voy a mostrar como pueden usarlo fuera de opencode gratis SIN SUSCRIPCION e incluso usarlo ilimitadamente.\n\nVamos a routear con un proxi las llamadas a opencode a un puerto local, luego desde cualquier otro harness apuntamos a ese puerto como endpoint.\n\nYa yo lo tenia funcionando en mi pc pero lo subo a github para que lo usen:\nhttps://t.co/e6Km7trb3o\n\nclonen el repo y corran npm start: https://t.co/q2Zr9NTCZV despues apuntan grok build, cline o lo que usen a localhost:3090/v1, cualquier key y el modelo muse-ember-1.1-free",
+  "items": [
+   {
+    "name": "opencode-free-proxy",
+    "url": "https://github.com/edies76/opencode-free-proxy",
+    "website_url": null,
+    "category": "Agentes & Protocolo MCP",
+    "conjunto": "recursos",
+    "tags": [
+     "opencode",
+     "proxy",
+     "nodejs",
+     "llm",
+     "coding-agents"
+    ],
+    "summary": "Proxy local en Node.js que enruta las llamadas de opencode a un puerto local para usar el modelo Muse Ember 1.1 gratis desde otros harnesses de agentes de código.",
+    "highlights": [
+     "Se clona y se arranca con npm start",
+     "Expone un endpoint compatible en localhost:3090/v1 con cualquier key",
+     "Permite apuntar Grok Build, Cline u otros agentes al modelo muse-ember-1.1-free",
+     "Aprovecha la promoción gratuita de opencode hasta el 15 de diciembre"
+    ],
+    "entry_type": "tool"
+   }
+  ]
+ },
+ {
+  "tweet_id": "2130663759782039758",
+  "text": "FREE AI WORTH $600+ TODAY 😭\n9 verified freebies from today — save this before 2 of them expire tonight:\n\n1. Nano Banana 3 — free image model in the Gemini app, no sub needed.\nhttps://t.co/WBOK21FuEN\n\n2. Muse Ember 1.1 — free 1M-context coding model until 15 Dec.",
+  "author_name": "Tuong",
+  "author_handle": "Hu14951738",
+  "created_at": "2026-12-09T14:00:00.000Z",
+  "urls": [
+   "https://gemini.google.com/",
+   "https://dev.meta.ai/resources/blog/build-with-muse-ember-1-1",
+   "https://huggingface.co/docs/hub/spaces-zerogpu",
+   "https://www.kimi.com/",
+   "https://kilocode.ai/",
+   "https://neon.tech/",
+   "https://upstash.com/",
+   "https://huggingface.co/",
+   "https://superteam.fun/earn/listing/long-tail-ai-agents-with-coingecko-data/"
+  ],
+  "note_tweet": "FREE AI WORTH $600+ TODAY 😭\n9 verified freebies from today — save this before 2 of them expire tonight:\n\n1. Nano Banana 3 — free image model in the Gemini app, no sub needed.\nhttps://t.co/wlAzS5b5HZ\n\n2. Muse Ember 1.1 — free 1M-context coding model until 15 Dec.\nhttps://t.co/uhTlLk1x8j\n\n3. HF ZeroGPU — free Blackwell GPU, 5 min a day.\nhttps://t.co/rtKehJgOef\n\n4. Kimi K3 — free 2.8T-param chat, 1M context.\nhttps://t.co/Iea6NIBPFq\n\n5. Kilo Code — free open-source coding agent.\nhttps://t.co/AWdqOLo8fm\n\n6. Neon — free Postgres forever, no card.\nhttps://t.co/fNrmwlQXwO\n\n7. Upstash — free Redis, 500K commands/month.\nhttps://t.co/EnmDtoz687\n\n8. Kandinsky 6.0 Lite — free video with sound + lip-sync.\nhttps://t.co/730jyHKtib\n\n9. CoinGecko Long Tail — $25,000 hackathon for AI agents, ends 15 Dec.\nhttps://t.co/E1CFiuVW0V\n\n⚠️ Traps to avoid:\n- Devin SWE-2.1 free ends ~15:00 VN today — Desktop/CLI only, not Cloud.\n- Higgsfield $500K contest EXTENDED to 19:00 VN Sun 13/12 — 45-90s film, show something green.\n- Muse Ember is free until 23:59 PT 15 Dec — after that $0.07/$0.35 per 1M tokens.\n- Kandinsky needs a 16GB GPU to self-host — use the free Hugging Face demo instead.\n\nSave this ASAP — Devin free ends tonight.",
+  "items": [
+   {
+    "name": "Nano Banana 3",
+    "url": "https://gemini.google.com/",
+    "website_url": null,
+    "category": "Prompts, Art & Video",
+    "conjunto": "producto",
+    "tags": [
+     "generacion-imagenes",
+     "gemini",
+     "google",
+     "ia-generativa"
+    ],
+    "summary": "Modelo de generación de imágenes disponible gratis en la app de Gemini, sin necesidad de suscripción.",
+    "highlights": [
+     "Uso gratuito dentro de la app Gemini",
+     "No requiere suscripción de pago"
+    ],
+    "entry_type": "product_showcase",
+    "company": "Google"
+   },
+   {
+    "name": "Muse Ember 1.1",
+    "url": "https://dev.meta.ai/resources/blog/build-with-muse-ember-1-1",
+    "website_url": null,
+    "category": "AI & Machine Learning",
+    "conjunto": "producto",
+    "tags": [
+     "llm",
+     "coding",
+     "contexto-largo",
+     "meta"
+    ],
+    "summary": "Modelo de código con contexto de 1M tokens, gratuito hasta el 15 de diciembre y luego de pago por tokens.",
+    "highlights": [
+     "Contexto de 1M tokens orientado a programación",
+     "Gratis hasta las 23:59 PT del 15 de diciembre",
+     "Después cuesta $0.07/$0.35 por 1M tokens (entrada/salida)"
+    ],
+    "entry_type": "product_showcase",
+    "company": "Meta"
+   },
+   {
+    "name": "Hugging Face ZeroGPU",
+    "url": "https://huggingface.co/docs/hub/spaces-zerogpu",
+    "website_url": null,
+    "category": "AI & Machine Learning",
+    "conjunto": "producto",
+    "tags": [
+     "gpu",
+     "huggingface",
+     "inferencia",
+     "spaces"
+    ],
+    "summary": "GPU Blackwell gratuita en Hugging Face Spaces con un límite de 5 minutos al día para ejecutar demos e inferencia.",
+    "highlights": [
+     "GPU Blackwell sin costo",
+     "Cuota de 5 minutos diarios",
+     "Integrada en Hugging Face Spaces"
+    ],
+    "entry_type": "product_showcase",
+    "company": "Hugging Face"
+   },
+   {
+    "name": "Kimi K3",
+    "url": "https://www.kimi.com/",
+    "website_url": null,
+    "category": "AI & Machine Learning",
+    "conjunto": "producto",
+    "tags": [
+     "llm",
+     "chatbot",
+     "contexto-largo",
+     "kimi"
+    ],
+    "summary": "Chat gratuito con un modelo de 2.8T parámetros y ventana de contexto de 1M tokens.",
+    "highlights": [
+     "Modelo de 2.8T parámetros",
+     "Contexto de 1M tokens",
+     "Acceso gratuito vía web"
+    ],
+    "entry_type": "product_showcase"
+   },
+   {
+    "name": "Kilo Code",
+    "url": "https://kilocode.ai/",
+    "website_url": null,
+    "category": "Agentes & Protocolo MCP",
+    "conjunto": "recursos",
+    "tags": [
+     "coding-agents",
+     "open-source",
+     "ia",
+     "vscode"
+    ],
+    "summary": "Agente de código open source y gratuito para programar con ayuda de IA.",
+    "highlights": [
+     "Agente de programación de código abierto",
+     "Uso gratuito"
+    ],
+    "entry_type": "tool"
+   },
+   {
+    "name": "Neon",
+    "url": "https://neon.tech/",
+    "website_url": null,
+    "category": "Backend & APIs",
+    "conjunto": "producto",
+    "tags": [
+     "postgres",
+     "base-de-datos",
+     "serverless",
+     "free-tier"
+    ],
+    "summary": "Servicio de Postgres gestionado con plan gratuito permanente y sin tarjeta de crédito.",
+    "highlights": [
+     "Postgres gratis para siempre",
+     "No pide tarjeta para registrarse"
+    ],
+    "entry_type": "product_showcase"
+   },
+   {
+    "name": "Upstash",
+    "url": "https://upstash.com/",
+    "website_url": null,
+    "category": "Backend & APIs",
+    "conjunto": "producto",
+    "tags": [
+     "redis",
+     "serverless",
+     "cache",
+     "free-tier"
+    ],
+    "summary": "Redis serverless gestionado con plan gratuito de 500K comandos al mes.",
+    "highlights": [
+     "Redis gratis con 500K comandos/mes",
+     "Servicio gestionado serverless"
+    ],
+    "entry_type": "product_showcase"
+   },
+   {
+    "name": "Kandinsky 6.0 Lite",
+    "url": "https://huggingface.co/",
+    "website_url": null,
+    "category": "Prompts, Art & Video",
+    "conjunto": "recursos",
+    "tags": [
+     "generacion-video",
+     "lip-sync",
+     "huggingface",
+     "ia-generativa"
+    ],
+    "summary": "Modelo gratuito de generación de video con sonido y sincronización labial, usable desde una demo en Hugging Face.",
+    "highlights": [
+     "Genera video con audio y lip-sync",
+     "Autoalojarlo requiere una GPU de 16GB",
+     "Alternativa: demo gratuita en Hugging Face"
+    ],
+    "entry_type": "tool"
+   },
+   {
+    "name": "CoinGecko Long Tail AI Agents Hackathon",
+    "url": "https://superteam.fun/earn/listing/long-tail-ai-agents-with-coingecko-data/",
+    "website_url": null,
+    "category": "Trabajo & Freelance",
+    "conjunto": null,
+    "tags": [
+     "hackathon",
+     "agentes-ia",
+     "coingecko",
+     "bounty"
+    ],
+    "summary": "Hackathon con $25,000 en premios para construir agentes de IA con datos de CoinGecko, publicado en Superteam Earn.",
+    "highlights": [
+     "Bolsa de premios de $25,000",
+     "Enfocado en agentes de IA con datos de CoinGecko",
+     "Termina el 15 de diciembre"
+    ],
+    "entry_type": "job_remote",
+    "company": "CoinGecko",
+    "location": "Remoto",
+    "salary": "$25,000 en premios"
+   }
+  ]
+ },
+ {
+  "tweet_id": "2130677305538171032",
+  "text": "Designing with AI? you need to save this 🔖\n\n1-  https://t.co/8GjQBK54GY  UI kits and design assets\n2- https://t.co/0K11z0TiAa  Design resources.\n3- https://t.co/fXUsnlsP4m 150+ React components\n4- https://t.co/V7ViGKud2b  Interactive UI components\n5- https://t.co/Yhg4OCAZ21 https://t.co/tYiSMBucgJ",
+  "author_name": "Nero",
+  "author_handle": "neropursue",
+  "created_at": "2026-12-09T14:53:50.000Z",
+  "urls": [
+   "http://horizonx.so",
+   "http://inspora.design",
+   "http://affectui.com",
+   "http://bencho.dev",
+   "http://60fps.design",
+   "http://boardui.com",
+   "http://land-book.com",
+   "http://saaspo.com",
+   "http://footer.design"
+  ],
+  "note_tweet": "Designing with AI? you need to save this 🔖\n\n1-  https://t.co/HZDQ254WJ4  UI kits and design assets\n2- https://t.co/mNrTXcBvFT  Design resources.\n3- https://t.co/Die3MteT8P 150+ React components\n4- https://t.co/AJSZJA9mvL  Interactive UI components\n5- https://t.co/SBNFYdavi6   Mobile UI animations\n6- https://t.co/3Zr8fNNAw6   UI components for modern products\n7- https://t.co/aYpn6AKqPK   Website design inspiration\n8- https://t.co/Kyuy0jGwBi   Best SaaS Website Designs\n9- https://t.co/vnDZnCxg6p — Website footer inspiration",
+  "items": [
+   {
+    "name": "HorizonX",
+    "url": "http://horizonx.so",
+    "website_url": null,
+    "category": "Frontend & UI",
+    "conjunto": "recursos",
+    "tags": [
+     "ui-kit",
+     "diseno",
+     "assets"
+    ],
+    "summary": "Colección de UI kits y assets de diseño para acelerar el diseño de interfaces.",
+    "highlights": [
+     "UI kits listos para usar",
+     "Assets de diseño reutilizables"
+    ],
+    "entry_type": "tool"
+   },
+   {
+    "name": "Inspora",
+    "url": "http://inspora.design",
+    "website_url": null,
+    "category": "Frontend & UI",
+    "conjunto": "inspiracion",
+    "tags": [
+     "diseno",
+     "recursos-diseno",
+     "inspiracion"
+    ],
+    "summary": "Directorio de recursos de diseño para buscar referencias e inspiración al diseñar interfaces.",
+    "highlights": [
+     "Recopila recursos de diseño",
+     "Útil como fuente de referencias visuales"
+    ],
+    "entry_type": "tool"
+   },
+   {
+    "name": "AffectUI",
+    "url": "http://affectui.com",
+    "website_url": null,
+    "category": "Frontend & UI",
+    "conjunto": "recursos",
+    "tags": [
+     "react",
+     "componentes",
+     "ui"
+    ],
+    "summary": "Librería con más de 150 componentes React para construir interfaces.",
+    "highlights": [
+     "Más de 150 componentes React",
+     "Pensada para diseñar y construir UI rápido"
+    ],
+    "entry_type": "tool"
+   },
+   {
+    "name": "Bencho",
+    "url": "http://bencho.dev",
+    "website_url": null,
+    "category": "Frontend & UI",
+    "conjunto": "recursos",
+    "tags": [
+     "componentes",
+     "ui-interactiva",
+     "frontend"
+    ],
+    "summary": "Colección de componentes de UI interactivos para interfaces web.",
+    "highlights": [
+     "Componentes interactivos",
+     "Orientado a interfaces modernas"
+    ],
+    "entry_type": "tool"
+   },
+   {
+    "name": "60fps",
+    "url": "http://60fps.design",
+    "website_url": null,
+    "category": "Frontend & UI",
+    "conjunto": "inspiracion",
+    "tags": [
+     "animacion",
+     "mobile",
+     "ui"
+    ],
+    "summary": "Galería de animaciones de UI móvil para inspirarse en microinteracciones.",
+    "highlights": [
+     "Animaciones de interfaces móviles",
+     "Referencia de microinteracciones"
+    ],
+    "entry_type": "tool"
+   },
+   {
+    "name": "BoardUI",
+    "url": "http://boardui.com",
+    "website_url": null,
+    "category": "Frontend & UI",
+    "conjunto": "recursos",
+    "tags": [
+     "componentes",
+     "ui",
+     "saas"
+    ],
+    "summary": "Componentes de UI para productos digitales modernos.",
+    "highlights": [
+     "Componentes para productos modernos",
+     "Pensado para interfaces de producto"
+    ],
+    "entry_type": "tool"
+   },
+   {
+    "name": "Land-book",
+    "url": "http://land-book.com",
+    "website_url": null,
+    "category": "Frontend & UI",
+    "conjunto": "inspiracion",
+    "tags": [
+     "inspiracion",
+     "landing-page",
+     "diseno-web"
+    ],
+    "summary": "Galería de inspiración de diseño de sitios web y landing pages.",
+    "highlights": [
+     "Catálogo de diseños web",
+     "Referencias para landing pages"
+    ],
+    "entry_type": "tool"
+   },
+   {
+    "name": "Saaspo",
+    "url": "http://saaspo.com",
+    "website_url": null,
+    "category": "Frontend & UI",
+    "conjunto": "inspiracion",
+    "tags": [
+     "saas",
+     "landing-page",
+     "inspiracion"
+    ],
+    "summary": "Galería con los mejores diseños de sitios web SaaS.",
+    "highlights": [
+     "Ejemplos curados de webs SaaS",
+     "Referencia para páginas de producto"
+    ],
+    "entry_type": "tool"
+   },
+   {
+    "name": "Footer.design",
+    "url": "http://footer.design",
+    "website_url": null,
+    "category": "Frontend & UI",
+    "conjunto": "inspiracion",
+    "tags": [
+     "footer",
+     "diseno-web",
+     "inspiracion"
+    ],
+    "summary": "Galería de inspiración centrada en footers de sitios web.",
+    "highlights": [
+     "Ejemplos de footers web",
+     "Referencia para el pie de página de un sitio"
+    ],
+    "entry_type": "tool"
+   }
+  ]
+ },
+ {
+  "tweet_id": "2130540058071708109",
+  "text": "Source 🔗: github. com/PurpleDoubleD/locally-uncensored",
+  "author_name": "Ram Maheshwari",
+  "author_handle": "rammcodes",
+  "created_at": "2026-12-09T05:48:28.000Z",
+  "urls": [
+   "https://github.com/PurpleDoubleD/locally-uncensored"
+  ],
+  "note_tweet": null,
+  "items": [
+   {
+    "name": "Locally Uncensored",
+    "url": "https://github.com/PurpleDoubleD/locally-uncensored",
+    "website_url": null,
+    "category": "AI & Machine Learning",
+    "conjunto": "recursos",
+    "tags": [
+     "llm-local",
+     "ollama",
+     "lm-studio",
+     "offline",
+     "generacion-imagenes"
+    ],
+    "summary": "Estudio de IA de escritorio para ejecutar modelos sin censura de forma local y offline, sin Docker ni terminal.",
+    "highlights": [
+     "Chat con modelos locales y generación de imágenes y video",
+     "Se conecta a Ollama y LM Studio",
+     "Funciona completamente offline",
+     "Incluye agentes de código para crear apps"
+    ],
+    "entry_type": "tool"
+   }
+  ]
+ }
+]

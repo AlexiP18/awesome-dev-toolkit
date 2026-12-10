@@ -13,15 +13,16 @@ tags:
 status: to_try
 date_added: '2026-11-07'
 created_at: '2026-11-07T20:40:41.442Z'
-updated_at: '2026-11-29T04:16:30.920Z'
+updated_at: '2026-12-10T04:16:43.576Z'
 source_tweet: 'https://x.com/BardhylBytyqi/status/2118838961602748834'
 source_tweets:
   - 'https://x.com/BardhylBytyqi/status/2118838961602748834'
   - 'https://x.com/Dionisselamii/status/2124246724319297825'
   - 'https://x.com/nikosolenne/status/2126078111473074572'
   - 'https://x.com/notcodesid/status/2126712721211269184'
-author: "sid \U0001F331"
-author_handle: notcodesid
+  - 'https://x.com/neropursue/status/2130677305538171032'
+author: Nero
+author_handle: neropursue
 entry_type: tool
 company: Dionis
 classified_by: Importado del vault

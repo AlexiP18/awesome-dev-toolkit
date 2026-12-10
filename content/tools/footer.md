@@ -13,7 +13,7 @@ tags:
 status: to_try
 date_added: '2026-11-07'
 created_at: '2026-11-07T20:40:41.443Z'
-updated_at: '2026-12-06T04:24:56.998Z'
+updated_at: '2026-12-10T04:16:43.826Z'
 source_tweet: 'https://x.com/BardhylBytyqi/status/2118838961602748834'
 source_tweets:
   - 'https://x.com/BardhylBytyqi/status/2118838961602748834'
@@ -22,8 +22,9 @@ source_tweets:
   - 'https://x.com/csaba_kissi/status/2128753250358964515'
   - 'https://x.com/himanshubuildss/status/2129367344476803173'
   - 'https://x.com/ronixtec/status/2129263522634760619'
-author: ronix
-author_handle: ronixtec
+  - 'https://x.com/neropursue/status/2130677305538171032'
+author: Nero
+author_handle: neropursue
 entry_type: tool
 company: niko.
 classified_by: Importado del vault

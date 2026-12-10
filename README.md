@@ -2,22 +2,22 @@
 
 > Colección curada en **3 apartados esenciales** (Herramientas, Consejos Técnicos y Trabajo Remoto/Freelance) y clasificada por **Conjuntos** (📦 Recursos, 💡 Inspiración, 🚀 Producto y 🧠 Consejos) descubiertos en **X/Twitter**, sincronizados automáticamente con notas individuales de **Obsidian** y un catálogo interactivo con IA.
 
-[![Herramientas](https://img.shields.io/badge/🛠️_Herramientas-1157-blue?style=for-the-badge)]()
+[![Herramientas](https://img.shields.io/badge/🛠️_Herramientas-1168-blue?style=for-the-badge)]()
 [![Consejos](https://img.shields.io/badge/💡_Consejos-31-8E75C2?style=for-the-badge)]()
-[![Trabajo Remoto](https://img.shields.io/badge/💼_Trabajo_Remoto-80-0284C7?style=for-the-badge)]()
+[![Trabajo Remoto](https://img.shields.io/badge/💼_Trabajo_Remoto-81-0284C7?style=for-the-badge)]()
 [![Obsidian Ready](https://img.shields.io/badge/Obsidian-Segundo_Cerebro-7C3AED?style=for-the-badge&logo=obsidian)]()
 
 ---
 
 ## 📑 Los 3 Apartados del Toolkit
 
-- [🛠️ Apartado 1: Herramientas de Desarrollo](#-apartado-1-herramientas--repositorios-de-software-1157) (1157)
+- [🛠️ Apartado 1: Herramientas de Desarrollo](#-apartado-1-herramientas--repositorios-de-software-1168) (1168)
 - [💡 Apartado 2: Consejos Técnicos & Buenas Prácticas](#-apartado-2-consejos-técnicos--buenas-prácticas-31) (31)
-- [💼 Apartado 3: Trabajo Remoto & Freelance](#-apartado-3-trabajo-remoto--oportunidades-freelance-80) (80)
+- [💼 Apartado 3: Trabajo Remoto & Freelance](#-apartado-3-trabajo-remoto--oportunidades-freelance-81) (81)
 
 ---
 
-## 🛠️ Apartado 1: Herramientas & Repositorios de Software (1157)
+## 🛠️ Apartado 1: Herramientas & Repositorios de Software (1168)
 
 > Bibliotecas, utilidades CLI, herramientas de desarrollo, devtools, productos técnicos y hardware guardados desde X.
 
@@ -89,7 +89,10 @@
 - **[Lazygit](https://github.com/jesseduffield/lazygit)** `📦 Recursos` (`👤 Jesse Duffield`) ⭐ **52,000** [𝕏 Tweet](https://x.com/jesseduffield/status/123456789) `🟢 En uso`  
   Una interfaz de usuario de terminal simple y rápida para comandos de git, escrita en Go con gocui. [📝 Ver ficha](content/tools/lazygit.md) `#git` `#terminal` `#go` `#productivity`
 
-### 🎨 Frontend & UI (339)
+### 🎨 Frontend & UI (340)
+
+- **[Saaspo](https://saaspo.com/)** `💡 Inspiración` (`🏢 Nero`) [𝕏 Tweet](https://x.com/neropursue/status/2130677305538171032) `🟡 Por probar`  
+  Galería con los mejores diseños de sitios web SaaS. [📝 Ver ficha](content/tools/saaspo.md) `#saas` `#landing-page` `#inspiracion`
 
 - **[Papercraft](https://github.com/xikhar/papercraft)** `📦 Recursos` (`🏢 Erick`) [𝕏 Tweet](https://x.com/ErickSky/status/2129928658936610978) `🟡 Por probar`  
   Skill de agente para construir juegos, escenas interactivas, páginas web y animaciones con estilo papercraft pop-up. [📝 Ver ficha](content/tools/papercraft.md) `#agent-skills` `#threejs` `#animacion` `#javascript`
@@ -238,8 +241,8 @@
 - **[Landddding](https://landddding.com/)** `💡 Inspiración` (`🏢 niko.`) [𝕏 Tweet](https://x.com/nikosolenne/status/2126078111473074572) `🟡 Por probar`  
   Galería de landings de primer nivel. [📝 Ver ficha](content/tools/landddding.md) `#landing-pages` `#inspiracion` `#diseno`
 
-- **[HorizonX](https://horizonx.so/)** `🚀 Producto` (`🏢 Basit A. Khan`) [𝕏 Tweet](https://x.com/basit_designs/status/2126350942396411955) `🟡 Por probar`  
-  Biblioteca grande y premium de componentes de código para interfaces. [📝 Ver ficha](content/tools/horizonx.md) `#componentes` `#ui` `#biblioteca` `#ui-kits` `#figma` `#shaders` `#mcp`
+- **[HorizonX](https://horizonx.so/)** `📦 Recursos` (`🏢 Basit A. Khan`) [𝕏 Tweet](https://x.com/basit_designs/status/2126350942396411955) `🟡 Por probar`  
+  Biblioteca grande y premium de componentes de código para interfaces. [📝 Ver ficha](content/tools/horizonx.md) `#componentes` `#ui` `#biblioteca` `#ui-kits` `#figma` `#shaders` `#mcp` `#ui-kit` `#diseno` `#assets`
 
 - **[Featured.club](https://featured.club/)** `💡 Inspiración` (`🏢 Basit A. Khan`) [𝕏 Tweet](https://x.com/basit_designs/status/2126350942396411955) `🟡 Por probar`  
   Sitio para descubrir webs y diseños inspiradores de internet. [📝 Ver ficha](content/tools/featuredclub.md) `#inspiracion` `#web-design` `#galeria`
@@ -742,11 +745,11 @@
 - **[21st](https://21st.dev/)** `📦 Recursos` (`🏢 21st`) [𝕏 Tweet](https://x.com/neropursue/status/2108798041192862144) `🟡 Por probar`  
   Marketplace con más de 12.000 componentes React y Tailwind CSS, plantillas y temas shadcn creados por ingenieros de diseño. [📝 Ver ficha](content/tools/21st.md) `#react` `#componentes` `#shadcn` `#marketplace` `#tailwind` `#ui-components` `#templates` `#ui` `#prompts`
 
-- **[Inspora](https://www.inspora.design/)** `💡 Inspiración` (`🏢 Inspora`) [𝕏 Tweet](https://x.com/neropursue/status/2108798041192862144) `🟡 Por probar`  
-  Colección curada de diseños y maquetas web que sirve como fuente de inspiración visual para equipos de frontend y diseño de producto. [📝 Ver ficha](content/tools/inspora.md) `#design-inspiration` `#ui` `#gallery` `#web-design`
+- **[Inspora](https://inspora.design/)** `💡 Inspiración` (`🏢 Inspora`) [𝕏 Tweet](https://x.com/neropursue/status/2108798041192862144) `🟡 Por probar`  
+  Colección curada de diseños y maquetas web que sirve como fuente de inspiración visual para equipos de frontend y diseño de producto. [📝 Ver ficha](content/tools/inspora.md) `#design-inspiration` `#ui` `#gallery` `#web-design` `#diseno` `#recursos-diseno` `#inspiracion`
 
-- **[affectUI](https://www.affectui.com/)** `🚀 Producto` (`🏢 affectUI`) [𝕏 Tweet](https://x.com/neropursue/status/2108798041192862144) `🟡 Por probar`  
-  Biblioteca de componentes React, pantallas y bloques listos para productos de IA y SaaS, con archivos únicos sin dependencias externas. [📝 Ver ficha](content/tools/affectui.md) `#react` `#ui-components` `#frontend` `#saas` `#ai-products`
+- **[affectUI](https://affectui.com/)** `📦 Recursos` (`🏢 affectUI`) [𝕏 Tweet](https://x.com/neropursue/status/2108798041192862144) `🟡 Por probar`  
+  Biblioteca de componentes React, pantallas y bloques listos para productos de IA y SaaS, con archivos únicos sin dependencias externas. [📝 Ver ficha](content/tools/affectui.md) `#react` `#ui-components` `#frontend` `#saas` `#ai-products` `#componentes` `#ui`
 
 - **[Arc UI Signature Pad](https://uiarc.dev/components/signature-pad)** `📦 Recursos` (`🏢 Arc UI`) [🌐 Web](https://uiarc.dev/) [𝕏 Tweet](https://x.com/eliakuratli/status/2108839218856558925) `🟡 Por probar`  
   Componente de firma digital para React que dibuja trazos de tinta suaves con grosor variable según la velocidad del puntero, permitiendo guardar la firma como PNG o SVG. [📝 Ver ficha](content/tools/arc-ui-signature-pad.md) `#react` `#componentes-ui` `#signature-pad` `#shadcn` `#canvas` `#svg`
@@ -964,8 +967,8 @@
 - **[Reverse UI](https://reverseui.com/)** `📦 Recursos` (`👤 Houdayfa`) [𝕏 Tweet](https://x.com/HoudayfaDesign/status/2112166735826579845) `🟡 Por probar`  
   Colección premium de más de 50 componentes UI animados y personalizables, listos para usar y fáciles de integrar, diseñados para potenciar y hacer destacar aplicaciones web modernas. [📝 Ver ficha](content/tools/reverse-ui.md) `#premium` `#animated components` `#ui components` `#web apps` `#customizable`
 
-- **[BoardUI](https://www.boardui.com/)** `📦 Recursos` (`👤 Houdayfa`) [𝕏 Tweet](https://x.com/HoudayfaDesign/status/2112166735826579845) `🟡 Por probar`  
-  Sistema de diseño React para construir dashboards y productos basados en agentes, que ofrece 103 componentes, incluyendo 19 tarjetas de gráficos, 10 plantillas profesionales y código fuente editable. [📝 Ver ficha](content/tools/boardui.md) `#react` `#ui components` `#dashboards` `#design system` `#tailwind css` `#templates` `#data-rich` `#agentic products`
+- **[BoardUI](https://boardui.com/)** `📦 Recursos` (`🏢 Nero`) [𝕏 Tweet](https://x.com/HoudayfaDesign/status/2112166735826579845) `🟡 Por probar`  
+  Sistema de diseño React para construir dashboards y productos basados en agentes, que ofrece 103 componentes, incluyendo 19 tarjetas de gráficos, 10 plantillas profesionales y código fuente editable. [📝 Ver ficha](content/tools/boardui.md) `#react` `#ui components` `#dashboards` `#design system` `#tailwind css` `#templates` `#data-rich` `#agentic products` `#componentes` `#ui` `#saas`
 
 - **[Transitions.dev](https://transitions.dev/)** `📦 Recursos` (`👤 Houdayfa`) [𝕏 Tweet](https://x.com/HoudayfaDesign/status/2112166735826579845) `🟡 Por probar`  
   Colección de transiciones de UI esenciales para aplicaciones web, diseñada para crear interfaces fluidas y modernas, con la opción de copiar y pegar o usar con agentes de codificación. [📝 Ver ficha](content/tools/transitionsdev.md) `#ui transitions` `#animations` `#fluid interfaces` `#web apps` `#ai agents` `#copy-paste`
@@ -976,8 +979,8 @@
 - **[Opensource UI](https://opensourceui.in/)** `📦 Recursos` (`👤 Houdayfa`) [𝕏 Tweet](https://x.com/HoudayfaDesign/status/2112166735826579845) `🟡 Por probar`  
   Librería gratuita de UI para React y Next.js que ofrece más de 200 componentes listos para copiar y personalizar, con licencia MIT y soporte para Tailwind CSS y TypeScript. [📝 Ver ficha](content/tools/opensource-ui.md) `#free` `#open-source` `#react` `#next.js` `#ui components` `#tailwind css` `#copy-paste` `#typescript`
 
-- **[Bencho.dev](https://bencho.dev/)** `📦 Recursos` (`👤 Houdayfa`) [𝕏 Tweet](https://x.com/HoudayfaDesign/status/2112166735826579845) `🟡 Por probar`  
-  Proporciona animaciones interactivas para React, permitiendo crear interfaces modernas y pulidas con efectos visuales dinámicos que mejoran la experiencia de usuario. [📝 Ver ficha](content/tools/benchodev.md) `#frontend` `#react` `#ui` `#microinteracciones` `#animations` `#interactive ui` `#modern interfaces`
+- **[Bencho.dev](https://bencho.dev/)** `📦 Recursos` (`🏢 Nero`) [𝕏 Tweet](https://x.com/HoudayfaDesign/status/2112166735826579845) `🟡 Por probar`  
+  Proporciona animaciones interactivas para React, permitiendo crear interfaces modernas y pulidas con efectos visuales dinámicos que mejoran la experiencia de usuario. [📝 Ver ficha](content/tools/benchodev.md) `#frontend` `#react` `#ui` `#microinteracciones` `#animations` `#interactive ui` `#modern interfaces` `#componentes` `#ui-interactiva`
 
 - **[Tailgrids](https://tailgrids.com/)** `📦 Recursos` (`👤 Houdayfa`) [𝕏 Tweet](https://x.com/HoudayfaDesign/status/2112166735826579845) `🟡 Por probar`  
   Biblioteca de componentes React de código abierto construida con Tailwind CSS, diseñada para acelerar el desarrollo de interfaces de usuario con un sistema de diseño completo. [📝 Ver ficha](content/tools/tailgrids.md) `#ui components` `#tailwind css` `#react` `#design system` `#ui development` `#open-source`
@@ -1108,7 +1111,13 @@
 - **[taste-skill](https://github.com/Leonxlnx/taste-skill)** `📦 Recursos` (`🏢 Sujay.`) ⭐ **102,562** [🌐 Web](https://tasteskill.dev/) [𝕏 Tweet](https://x.com/Fluyeporlaweb/status/1987654321098765432) `🟡 Por probar`  
   Herramienta que dota a los agentes de código de habilidades de dirección de arte, permitiéndoles diseñar interfaces web con un estilo más humano y referencias reales, evitando el aspecto genérico generado por la IA. [📝 Ver ficha](content/tools/taste-skill.md) `#agent-skills` `#ai-agents` `#anti-slop` `#claude-code` `#codex` `#cursor` `#design-system` `#frontend` `#landing-page` `#ui-design` `#web-design` `#design` `#code-generation` `#diseno` `#motion` `#estilo` `#agent-skill` `#ui` `#diseno-web` `#anti-ai-slop` `#direccion-de-arte`
 
-### ⚙️ Backend & APIs (47)
+### ⚙️ Backend & APIs (49)
+
+- **[Upstash](https://upstash.com/)** `🚀 Producto` (`🏢 Tuong`) [𝕏 Tweet](https://x.com/Hu14951738/status/2130663759782039758) `🟡 Por probar`  
+  Redis serverless gestionado con plan gratuito de 500K comandos al mes. [📝 Ver ficha](content/tools/upstash.md) `#redis` `#serverless` `#cache` `#free-tier`
+
+- **[Neon](https://neon.tech/)** `🚀 Producto` (`🏢 Tuong`) [𝕏 Tweet](https://x.com/Hu14951738/status/2130663759782039758) `🟡 Por probar`  
+  Servicio de Postgres gestionado con plan gratuito permanente y sin tarjeta de crédito. [📝 Ver ficha](content/tools/neon.md) `#postgres` `#base-de-datos` `#serverless` `#free-tier`
 
 - **[WACRM](https://github.com/ArnasDon/wacrm)** `📦 Recursos` (`🏢 Charly Wargnier`) [🌐 Web](https://wacrm.tech/) [𝕏 Tweet](https://x.com/DataChaz/status/2129884918746636675) `🟡 Por probar`  
   Plantilla de CRM autoalojable para WhatsApp en TypeScript, con bandeja compartida, contactos, pipelines de ventas, difusiones y automatizaciones sin código. [📝 Ver ficha](content/tools/wacrm.md) `#whatsapp` `#crm` `#typescript` `#self-hosted`
@@ -1412,7 +1421,19 @@
 - **[Sevalla.com Hosting](https://sevalla.com/)** `🚀 Producto` (`🏢 Csaba Kissi`) [𝕏 Tweet](https://x.com/csaba_kissi/status/2112068533924626841) `🟡 Por probar`  
   Un servicio de hosting full-stack que soporta múltiples lenguajes de programación como PHP, JavaScript, Go y Python, ideal para desplegar aplicaciones completas. [📝 Ver ficha](content/tools/sevallacom-hosting.md) `#deploy` `#cloud` `#infraestructura` `#hosting` `#full-stack` `#php` `#javascript` `#go` `#python` `#backend` `#paas`
 
-### 🤖 AI & Machine Learning (157)
+### 🤖 AI & Machine Learning (161)
+
+- **[Locally Uncensored](https://github.com/PurpleDoubleD/locally-uncensored)** `📦 Recursos` (`🏢 Ram Maheshwari`) [𝕏 Tweet](https://x.com/rammcodes/status/2130540058071708109) `🟡 Por probar`  
+  Estudio de IA de escritorio para ejecutar modelos sin censura de forma local y offline, sin Docker ni terminal. [📝 Ver ficha](content/tools/locally-uncensored.md) `#llm-local` `#ollama` `#lm-studio` `#offline` `#generacion-imagenes`
+
+- **[Kimi K3](https://kimi.com/)** `🚀 Producto` (`🏢 Tuong`) [𝕏 Tweet](https://x.com/Hu14951738/status/2130663759782039758) `🟡 Por probar`  
+  Chat gratuito con un modelo de 2.8T parámetros y ventana de contexto de 1M tokens. [📝 Ver ficha](content/tools/kimi-k3.md) `#llm` `#chatbot` `#contexto-largo` `#kimi`
+
+- **[Hugging Face ZeroGPU](https://huggingface.co/docs/hub/spaces-zerogpu)** `🚀 Producto` (`🏢 Tuong`) [𝕏 Tweet](https://x.com/Hu14951738/status/2130663759782039758) `🟡 Por probar`  
+  GPU Blackwell gratuita en Hugging Face Spaces con un límite de 5 minutos al día para ejecutar demos e inferencia. [📝 Ver ficha](content/tools/hugging-face-zerogpu.md) `#gpu` `#huggingface` `#inferencia` `#spaces`
+
+- **[Muse Ember 1.1](https://dev.meta.ai/resources/blog/build-with-muse-ember-1-1)** `🚀 Producto` (`🏢 Tuong`) [𝕏 Tweet](https://x.com/Hu14951738/status/2130663759782039758) `🟡 Por probar`  
+  Modelo de código con contexto de 1M tokens, gratuito hasta el 15 de diciembre y luego de pago por tokens. [📝 Ver ficha](content/tools/muse-ember-11.md) `#llm` `#coding` `#contexto-largo` `#meta`
 
 - **[NInfer](https://github.com/Neroued/ninfer)** `📦 Recursos` (`🏢 Ethan`) [𝕏 Tweet](https://x.com/ethan11O1/status/2130089978336260120) `🟡 Por probar`  
   Motor de inferencia de LLM optimizado para GPU NVIDIA, usado para servir Qwen4-35B-A3B en una sola GPU con decodificación especulativa y caché KV cuantizada. [📝 Ver ficha](content/tools/ninfer.md) `#inferencia` `#llm` `#cuda` `#qwen` `#decodificacion-especulativa`
@@ -1885,7 +1906,13 @@
 - **[Cursor Plugins](https://github.com/cursor/plugins)** `🧠 Consejos` (`🏢 Cursor`) (`💰 Gratis`) ⭐ **15,035** [𝕏 Tweet](https://x.com/csaba_kissi/status/2116071103206724053) `🟡 Por probar`  
   Colección de plugins de codificación asistida por IA para la plataforma Cursor, diseñados para mejorar la productividad del desarrollador con funcionalidades inteligentes. [📝 Ver ficha](content/tools/cursor-plugins.md) `#ai` `#coding` `#plugins` `#ia` `#desarrollo` `#typescript` `#gratis`
 
-### 🤖 Agentes & Protocolo MCP (129)
+### 🤖 Agentes & Protocolo MCP (131)
+
+- **[Kilo Code](https://kilocode.ai/)** `📦 Recursos` (`🏢 Tuong`) [𝕏 Tweet](https://x.com/Hu14951738/status/2130663759782039758) `🟡 Por probar`  
+  Agente de código open source y gratuito para programar con ayuda de IA. [📝 Ver ficha](content/tools/kilo-code.md) `#coding-agents` `#open-source` `#ia` `#vscode`
+
+- **[opencode-free-proxy](https://github.com/edies76/opencode-free-proxy)** `📦 Recursos` (`🏢 Edi Vasquez`) [𝕏 Tweet](https://x.com/Ejosmen_xyz/status/2130697947071566097) `🟡 Por probar`  
+  Proxy local en Node.js que enruta las llamadas de opencode a un puerto local para usar el modelo Muse Ember 1.1 gratis desde otros harnesses de agentes de código. [📝 Ver ficha](content/tools/opencode-free-proxy.md) `#opencode` `#proxy` `#nodejs` `#llm` `#coding-agents`
 
 - **[Rust Blender MCP](https://github.com/EL4CTEO/rust-blender-mcp)** `📦 Recursos` (`🏢 Ram Maheshwari`) [𝕏 Tweet](https://x.com/rammcodes/status/2129691040001188264) `🟡 Por probar`  
   Servidor MCP para Blender escrito en Rust, con llamadas a herramientas unas 20 veces más rápidas. [📝 Ver ficha](content/tools/rust-blender-mcp.md) `#mcp` `#blender` `#rust` `#3d`
@@ -2274,7 +2301,10 @@
 - **[t3code](https://github.com/pingdotgg/t3code)** `📦 Recursos` (`🏢 pingdotgg`) (`💰 Gratis`) ⭐ **38,343** [🌐 Web](https://t3.codes/) [𝕏 Tweet](https://x.com/csaba_kissi/status/2116071103206724053) `🟡 Por probar`  
   Un dashboard de código abierto para gestionar y visualizar agentes de IA, construido con tecnologías modernas para facilitar el desarrollo de aplicaciones basadas en inteligencia artificial. [📝 Ver ficha](content/tools/t3code.md) `#ai` `#agents` `#coding` `#open-source` `#control-plane` `#agentes` `#dashboard` `#ia` `#typescript` `#gratis` `#coding-agents`
 
-### 🎬 Prompts, Art & Video (184)
+### 🎬 Prompts, Art & Video (185)
+
+- **[Nano Banana 3](https://gemini.google.com/)** `🚀 Producto` (`🏢 Tuong`) [𝕏 Tweet](https://x.com/Hu14951738/status/2130663759782039758) `🟡 Por probar`  
+  Modelo de generación de imágenes disponible gratis en la app de Gemini, sin necesidad de suscripción. [📝 Ver ficha](content/tools/nano-banana-3.md) `#generacion-imagenes` `#gemini` `#google` `#ia-generativa`
 
 - **[FFrames](https://github.com/dmtrKovalenko/fframes)** `📦 Recursos` (`🏢 Charly Wargnier`) [🌐 Web](https://fframes.studio/) [𝕏 Tweet](https://x.com/DataChaz/status/2129719037840314801) `🟡 Por probar`  
   Framework en Rust para renderizar video de forma programática y muy rápida. [📝 Ver ficha](content/tools/fframes.md) `#rust` `#video` `#renderizado`
@@ -2836,7 +2866,10 @@
 - **[Qdrant](https://github.com/qdrant/qdrant)** `📦 Recursos` (`🏢 Qdrant`) [🌐 Web](https://qdrant.tech/) [𝕏 Tweet](https://x.com/mdancho84/status/2086054601556410832) `🟡 Por probar`  
   Base de datos vectorial de alto rendimiento escrita en Rust para búsqueda por similitud y recuperación semántica a escala. [📝 Ver ficha](content/tools/qdrant.md) `#vector-database` `#rust` `#search` `#embeddings`
 
-### ⚡ Productivity & Tools (128)
+### ⚡ Productivity & Tools (129)
+
+- **[2FAuth](https://github.com/Bubka/2FAuth)** `📦 Recursos` (`🏢 Ram Maheshwari`) [𝕏 Tweet](https://x.com/rammcodes/status/2130751128744939745) `🟡 Por probar`  
+  Alternativa autoalojada a Google Authenticator para generar y gestionar todos tus códigos 2FA desde tu propio servidor. [📝 Ver ficha](content/tools/2fauth.md) `#2fa` `#totp` `#self-hosted` `#autenticacion` `#seguridad`
 
 - **[Enrich Labs Virality](https://agent.enrichlabs.ai/virality)** `🚀 Producto` (`🏢 Lyn Loi`) [𝕏 Tweet](https://x.com/lyn_l0i/status/2129987408800444770) `🟡 Por probar`  
   Herramienta web de Enrich Labs orientada a analizar o mejorar la viralidad de contenido en redes. [📝 Ver ficha](content/tools/enrich-labs-virality.md) `#marketing` `#viralidad` `#redes-sociales` `#ia`
@@ -3637,9 +3670,12 @@
 
 ---
 
-## 💼 Apartado 3: Trabajo Remoto & Oportunidades Freelance (80)
+## 💼 Apartado 3: Trabajo Remoto & Oportunidades Freelance (81)
 
 > Ofertas de empleo remoto (Mundial / LATAM), proyectos freelance, bolsas de trabajo y plataformas para devs.
+
+- **[CoinGecko Long Tail AI Agents Hackathon](https://superteam.fun/earn/listing/long-tail-ai-agents-with-coingecko-data)** `📦 Recursos` (`🏢 Tuong`) [𝕏 Tweet](https://x.com/Hu14951738/status/2130663759782039758) `🟡 Por probar`  
+  Hackathon con $25,000 en premios para construir agentes de IA con datos de CoinGecko, publicado en Superteam Earn. [📝 Ver ficha](content/jobs/coingecko-long-tail-ai-agents-hackathon.md) `#hackathon` `#agentes-ia` `#coingecko` `#bounty`
 
 - **[Whop](https://whop.com/)** `📦 Recursos` (`🏢 Rhyne`) [𝕏 Tweet](https://x.com/RhyneXBT/status/2129811372108357639) `🟡 Por probar`  
   Plataforma para vender membresías, cursos o comunidades. [📝 Ver ficha](content/jobs/whop.md) `#membresias` `#cursos` `#comunidades`

@@ -2,7 +2,7 @@
 name: HorizonX
 url: 'https://horizonx.so/'
 category: Frontend & UI
-conjunto: producto
+conjunto: recursos
 tags:
   - componentes
   - ui
@@ -11,16 +11,20 @@ tags:
   - figma
   - shaders
   - mcp
+  - ui-kit
+  - diseno
+  - assets
 status: to_try
 date_added: '2026-11-28'
 created_at: '2026-11-28T04:21:14.427Z'
-updated_at: '2026-12-06T04:24:57.165Z'
+updated_at: '2026-12-10T04:16:43.330Z'
 source_tweet: 'https://x.com/basit_designs/status/2126350942396411955'
 source_tweets:
   - 'https://x.com/basit_designs/status/2126350942396411955'
   - 'https://x.com/ronixtec/status/2129263522634760619'
-author: ronix
-author_handle: ronixtec
+  - 'https://x.com/neropursue/status/2130677305538171032'
+author: Nero
+author_handle: neropursue
 entry_type: tool
 company: Basit A. Khan
 classified_by: Importado del vault

@@ -14,13 +14,14 @@ tags:
 status: to_try
 date_added: '2026-11-23'
 created_at: '2026-11-23T04:20:20.387Z'
-updated_at: '2026-12-03T04:10:55.426Z'
+updated_at: '2026-12-10T04:16:43.698Z'
 source_tweet: 'https://x.com/Dionisselamii/status/2124246724319297825'
 source_tweets:
   - 'https://x.com/Dionisselamii/status/2124246724319297825'
   - 'https://x.com/csaba_kissi/status/2128031986149384582'
-author: Csaba Kissi
-author_handle: csaba_kissi
+  - 'https://x.com/neropursue/status/2130677305538171032'
+author: Nero
+author_handle: neropursue
 entry_type: tool
 company: Dionis
 classified_by: Importado del vault

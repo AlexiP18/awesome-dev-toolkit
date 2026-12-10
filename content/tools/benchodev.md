@@ -2,6 +2,7 @@
 name: Bencho.dev
 url: 'https://bencho.dev/'
 category: Frontend & UI
+conjunto: recursos
 tags:
   - frontend
   - react
@@ -10,19 +11,22 @@ tags:
   - animations
   - interactive ui
   - modern interfaces
+  - componentes
+  - ui-interactiva
 status: to_try
 date_added: '2026-11-03'
 created_at: '2026-11-03T17:04:42.094Z'
+updated_at: '2026-12-10T04:16:43.518Z'
 source_tweet: 'https://x.com/HoudayfaDesign/status/2112166735826579845'
-author: Houdayfa
-author_handle: HoudayfaDesign
-entry_type: tool
-classified_by: Google Gemini (Flash)
-conjunto: recursos
 source_tweets:
   - 'https://x.com/HoudayfaDesign/status/2112166735826579845'
   - 'https://x.com/Hartdrawss/status/2108799722727059563'
-updated_at: '2026-11-13T05:00:36.268Z'
+  - 'https://x.com/neropursue/status/2130677305538171032'
+author: Nero
+author_handle: neropursue
+entry_type: tool
+company: Nero
+classified_by: Importado del vault
 ---
 # Bencho.dev
 
