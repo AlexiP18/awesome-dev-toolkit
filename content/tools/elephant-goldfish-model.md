@@ -8,12 +8,18 @@ tags:
   - plugin
   - arquitectura
   - code-review
+  - antigravity
+  - diseno-software
 status: to_try
 date_added: '2026-11-20'
 created_at: '2026-11-20T04:21:03.872Z'
+updated_at: '2026-12-11T04:18:01.723Z'
 source_tweet: 'https://x.com/so_ainsight/status/2123252436093829531'
-author: そう@『n8nの教科書』マイナビ出版 10/22発売
-author_handle: so_ainsight
+source_tweets:
+  - 'https://x.com/so_ainsight/status/2123252436093829531'
+  - 'https://x.com/awe0_io/status/2131037838821220626'
+author: 阿零
+author_handle: awe0_io
 entry_type: tool
 company: そう@『n8nの教科書』マイナビ出版 10/22発売
 classified_by: Importado del vault

@@ -2,29 +2,35 @@
 
 > Colección curada en **3 apartados esenciales** (Herramientas, Consejos Técnicos y Trabajo Remoto/Freelance) y clasificada por **Conjuntos** (📦 Recursos, 💡 Inspiración, 🚀 Producto y 🧠 Consejos) descubiertos en **X/Twitter**, sincronizados automáticamente con notas individuales de **Obsidian** y un catálogo interactivo con IA.
 
-[![Herramientas](https://img.shields.io/badge/🛠️_Herramientas-1168-blue?style=for-the-badge)]()
-[![Consejos](https://img.shields.io/badge/💡_Consejos-31-8E75C2?style=for-the-badge)]()
-[![Trabajo Remoto](https://img.shields.io/badge/💼_Trabajo_Remoto-81-0284C7?style=for-the-badge)]()
+[![Herramientas](https://img.shields.io/badge/🛠️_Herramientas-1199-blue?style=for-the-badge)]()
+[![Consejos](https://img.shields.io/badge/💡_Consejos-43-8E75C2?style=for-the-badge)]()
+[![Trabajo Remoto](https://img.shields.io/badge/💼_Trabajo_Remoto-82-0284C7?style=for-the-badge)]()
 [![Obsidian Ready](https://img.shields.io/badge/Obsidian-Segundo_Cerebro-7C3AED?style=for-the-badge&logo=obsidian)]()
 
 ---
 
 ## 📑 Los 3 Apartados del Toolkit
 
-- [🛠️ Apartado 1: Herramientas de Desarrollo](#-apartado-1-herramientas--repositorios-de-software-1168) (1168)
-- [💡 Apartado 2: Consejos Técnicos & Buenas Prácticas](#-apartado-2-consejos-técnicos--buenas-prácticas-31) (31)
-- [💼 Apartado 3: Trabajo Remoto & Freelance](#-apartado-3-trabajo-remoto--oportunidades-freelance-81) (81)
+- [🛠️ Apartado 1: Herramientas de Desarrollo](#-apartado-1-herramientas--repositorios-de-software-1199) (1199)
+- [💡 Apartado 2: Consejos Técnicos & Buenas Prácticas](#-apartado-2-consejos-técnicos--buenas-prácticas-43) (43)
+- [💼 Apartado 3: Trabajo Remoto & Freelance](#-apartado-3-trabajo-remoto--oportunidades-freelance-82) (82)
 
 ---
 
-## 🛠️ Apartado 1: Herramientas & Repositorios de Software (1168)
+## 🛠️ Apartado 1: Herramientas & Repositorios de Software (1199)
 
 > Bibliotecas, utilidades CLI, herramientas de desarrollo, devtools, productos técnicos y hardware guardados desde X.
 
-### 🛠️ CLI & Terminal (22)
+### 🛠️ CLI & Terminal (25)
+
+- **[BBOT](https://github.com/blacklanternsecurity/bbot)** `📦 Recursos` (`🏢 Cabs`) [𝕏 Tweet](https://x.com/ecapridev/status/2131079184491700475) `🟡 Por probar`  
+  Escáner OSINT recursivo de Black Lantern Security para reconocimiento y enumeración de superficie de ataque. [📝 Ver ficha](content/tools/bbot.md) `#osint` `#seguridad` `#recon` `#python`
+
+- **[Nano Banana CLI (nano-banana-2-skill)](https://github.com/kingbootoshi/nano-banana-2-skill)** `📦 Recursos` (`🏢 anstap`) [𝕏 Tweet](https://x.com/anstapnever/status/2130772189129662635) `🟡 Por probar`  
+  CLI que genera PNG transparentes con un solo comando usando Nano Banana. [📝 Ver ficha](content/tools/nano-banana-cli-nano-banana-2-skill.md) `#cli` `#nano-banana` `#png`
 
 - **[Google Workspace CLI (gws)](https://github.com/googleworkspace/cli)** `📦 Recursos` (`🏢 阿阳`) [🌐 Web](https://developers.google.com/workspace/guides/workspace-cli) [𝕏 Tweet](https://x.com/2363yzzy/status/2129879591292379156) `🟡 Por probar`  
-  CLI en Rust para las APIs de Google Workspace, útil para que un agente gestione Drive, Gmail, Docs y Sheets. [📝 Ver ficha](content/tools/google-workspace-cli-gws.md) `#cli` `#google-workspace` `#rust` `#drive`
+  CLI en Rust para las APIs de Google Workspace, útil para que un agente gestione Drive, Gmail, Docs y Sheets. [📝 Ver ficha](content/tools/google-workspace-cli-gws.md) `#cli` `#google-workspace` `#rust` `#drive` `#agentes`
 
 - **[SEO Audit Skill](https://github.com/seo-skills/seo-audit-skill)** `📦 Recursos` (`🏢 Emre Elbeyoglu`) [𝕏 Tweet](https://x.com/elbeyoglu/status/2129273004144423294) `🟡 Por probar`  
   Herramienta open source de auditoría SEO que analiza un sitio en local: Core Web Vitals, SEO técnico, datos estructurados, accesibilidad y seguridad. [📝 Ver ficha](content/tools/seo-audit-skill.md) `#seo` `#auditoria-web` `#core-web-vitals` `#cli`
@@ -46,6 +52,9 @@
 
 - **[ast-grep](https://github.com/ast-grep/ast-grep)** `📦 Recursos` (`🏢 Chase`) [𝕏 Tweet](https://x.com/0xChaseTM/status/2124999022666543477) `🟡 Por probar`  
   Herramienta para buscar otras instancias de un patrón de código problemático usando el AST. [📝 Ver ficha](content/tools/ast-grep.md) `#ast` `#busqueda-codigo` `#refactor`
+
+- **[gflow-cli](https://github.com/ffroliva/gflow-cli)** `📦 Recursos` (`🏢 诺诺`) [🌐 Web](https://ffroliva.github.io/gflow-cli) [𝕏 Tweet](https://x.com/shenghouxuyao/status/2125172107160227920) `🟡 Por probar`  
+  Servidor MCP y CLI en Python para Google Flow: genera video con Veo 3.1 y Omni e imágenes con Nano Banana/Imagen desde Claude Code, Cursor, Codex o la terminal. [📝 Ver ficha](content/tools/gflow-cli.md) `#mcp` `#python` `#video` `#imagen` `#veo` `#generacion-de-video` `#cli` `#google-flow` `#nano-banana`
 
 - **[Gemini API CLI](https://github.com/google-gemini/gemini-api-cli)** `📦 Recursos` (`🏢 HashVibe | AI`) [🌐 Web](https://ai.google.dev/gemini-api/docs) [𝕏 Tweet](https://x.com/hashvibedev/status/2125172005632692502) `🟡 Por probar`  
   CLI experimental escrita en Go para usar la API de Gemini desde la terminal. [📝 Ver ficha](content/tools/gemini-api-cli.md) `#go` `#gemini` `#cli` `#google` `#claude-code`
@@ -89,7 +98,10 @@
 - **[Lazygit](https://github.com/jesseduffield/lazygit)** `📦 Recursos` (`👤 Jesse Duffield`) ⭐ **52,000** [𝕏 Tweet](https://x.com/jesseduffield/status/123456789) `🟢 En uso`  
   Una interfaz de usuario de terminal simple y rápida para comandos de git, escrita en Go con gocui. [📝 Ver ficha](content/tools/lazygit.md) `#git` `#terminal` `#go` `#productivity`
 
-### 🎨 Frontend & UI (340)
+### 🎨 Frontend & UI (341)
+
+- **[AI Studio Skill](https://github.com/scrolltide/ai-studio-skill)** `📦 Recursos` (`🏢 anstap`) [𝕏 Tweet](https://x.com/anstapnever/status/2130772189129662635) `🟡 Por probar`  
+  Skill que convierte tus imágenes en un sitio web con scroll. [📝 Ver ficha](content/tools/ai-studio-skill.md) `#skill` `#sitio-web` `#nano-banana`
 
 - **[Saaspo](https://saaspo.com/)** `💡 Inspiración` (`🏢 Nero`) [𝕏 Tweet](https://x.com/neropursue/status/2130677305538171032) `🟡 Por probar`  
   Galería con los mejores diseños de sitios web SaaS. [📝 Ver ficha](content/tools/saaspo.md) `#saas` `#landing-page` `#inspiracion`
@@ -518,7 +530,7 @@
   Diccionario visual de UI que asigna nombre, concepto, ejemplo y prompt listo para usar a cada elemento de una interfaz, pensado para que puedas describir con precisión a modelos de IA lo que quieres construir. [📝 Ver ficha](content/tools/name-that-ui.md) `#ui` `#diseno` `#referencia` `#qa` `#frontend` `#design` `#prompts` `#ia` `#diccionario`
 
 - **[Refero Styles — Librería de DESIGN.md](https://styles.refero.design/)** `💡 Inspiración` (`🏢 Refero`) [🌐 Web](https://refero.design/) [𝕏 Tweet](https://x.com/ftcarpe/status/2077683479869833526) `🟡 Por probar`  
-  Librería con más de 2000 archivos DESIGN.md generados a partir de estilos de sitios web reales, que documentan paletas de colores, tipografías, espaciados y layouts para reutilizarlos como referencia en tus propios proyectos o pasárselos a un agente de IA. [📝 Ver ficha](content/tools/refero-styles-librera-de-designmd.md) `#design` `#design-system` `#ui-ux` `#inspiracion` `#frontend` `#css` `#tipografia` `#ai-readable` `#estilos` `#ui` `#diseno-producto` `#referencias` `#ux` `#design-systems` `#colores` `#design-md`
+  Librería con más de 2000 archivos DESIGN.md generados a partir de estilos de sitios web reales, que documentan paletas de colores, tipografías, espaciados y layouts para reutilizarlos como referencia en tus propios proyectos o pasárselos a un agente de IA. [📝 Ver ficha](content/tools/refero-styles-librera-de-designmd.md) `#design` `#design-system` `#ui-ux` `#inspiracion` `#frontend` `#css` `#tipografia` `#ai-readable` `#estilos` `#ui` `#diseno-producto` `#referencias` `#ux` `#design-systems` `#colores` `#design-md` `#diseno-web`
 
 - **[CSS Loader Library (Colorion)](https://cssloaders.colorion.co/)** `📦 Recursos` (`🏢 Colorion`) [🌐 Web](https://colorion.co/) [𝕏 Tweet](https://x.com/csaba_kissi/status/2077648980528295956) `🟡 Por probar`  
   Biblioteca de 99 spinners de carga en CSS puro, con licencia MIT, que permite copiar el código de cada loader con un clic y prompts de IA listos para usar. [📝 Ver ficha](content/tools/css-loader-library-colorion.md) `#css` `#loaders` `#spinners` `#animations` `#frontend` `#mit`
@@ -1111,7 +1123,13 @@
 - **[taste-skill](https://github.com/Leonxlnx/taste-skill)** `📦 Recursos` (`🏢 Sujay.`) ⭐ **102,562** [🌐 Web](https://tasteskill.dev/) [𝕏 Tweet](https://x.com/Fluyeporlaweb/status/1987654321098765432) `🟡 Por probar`  
   Herramienta que dota a los agentes de código de habilidades de dirección de arte, permitiéndoles diseñar interfaces web con un estilo más humano y referencias reales, evitando el aspecto genérico generado por la IA. [📝 Ver ficha](content/tools/taste-skill.md) `#agent-skills` `#ai-agents` `#anti-slop` `#claude-code` `#codex` `#cursor` `#design-system` `#frontend` `#landing-page` `#ui-design` `#web-design` `#design` `#code-generation` `#diseno` `#motion` `#estilo` `#agent-skill` `#ui` `#diseno-web` `#anti-ai-slop` `#direccion-de-arte`
 
-### ⚙️ Backend & APIs (49)
+### ⚙️ Backend & APIs (51)
+
+- **[MongoDB for Students](https://x.com/StudentOffersHQ/status/2130800911819866181)** `🚀 Producto` (`🏢 Student Offers`) [𝕏 Tweet](https://x.com/StudentOffersHQ/status/2130800911819866181) `🎓 Promo Académica` `🟡 Por probar`  
+  Oferta de MongoDB para estudiantes: $50 en créditos de Atlas y un examen de certificación gratis ($150). [📝 Ver ficha](content/tools/mongodb-for-students.md) `#mongodb` `#estudiantes` `#github-student-pack` `#certificacion`
+
+- **[Firebase Documentation](https://firebase.google.com/docs)** `📦 Recursos` (`🏢 Atal`) [𝕏 Tweet](https://x.com/ZabihullahAtal/status/2131016675021476008) `🟡 Por probar`  
+  Documentación oficial de Firebase para construir backends de apps web y móviles. [📝 Ver ficha](content/tools/firebase-documentation.md) `#firebase` `#backend` `#google`
 
 - **[Upstash](https://upstash.com/)** `🚀 Producto` (`🏢 Tuong`) [𝕏 Tweet](https://x.com/Hu14951738/status/2130663759782039758) `🟡 Por probar`  
   Redis serverless gestionado con plan gratuito de 500K comandos al mes. [📝 Ver ficha](content/tools/upstash.md) `#redis` `#serverless` `#cache` `#free-tier`
@@ -1260,7 +1278,10 @@
 - **[Supabase](https://github.com/supabase/supabase)** `📦 Recursos` (`🏢 supabase`) (`💰 Gratis`) ⭐ **114,442** [𝕏 Tweet](https://x.com/Hartdrawss/status/2114235601708876102) `🟡 Por probar`  
   Una plataforma de desarrollo de código abierto basada en PostgreSQL que ofrece una alternativa a Firebase, proporcionando una base de datos dedicada y herramientas para construir aplicaciones web, móviles y de IA con autenticación y APIs en tiempo real. [📝 Ver ficha](content/tools/supabase.md) `#backend` `#database` `#firebase-alternative` `#open-source` `#postgresql` `#auth` `#realtime` `#ai` `#typescript`
 
-### 🐳 DevOps & Cloud (53)
+### 🐳 DevOps & Cloud (54)
+
+- **[Cloud Run Documentation](https://cloud.google.com/run/docs)** `📦 Recursos` (`🏢 Atal`) [𝕏 Tweet](https://x.com/ZabihullahAtal/status/2131016675021476008) `🟡 Por probar`  
+  Documentación oficial de Cloud Run para desplegar aplicaciones en contenedores en Google Cloud. [📝 Ver ficha](content/tools/cloud-run-documentation.md) `#cloud-run` `#google-cloud` `#contenedores` `#serverless`
 
 - **[Caddy](https://github.com/caddyserver/caddy)** `📦 Recursos` (`🏢 Ethan`) [𝕏 Tweet](https://x.com/ethan11O1/status/2130089978336260120) `🟡 Por probar`  
   Servidor web y reverse proxy con HTTPS automático, usado en el hilo como puerta de entrada segura a una API compatible con OpenAI. [📝 Ver ficha](content/tools/caddy.md) `#servidor-web` `#reverse-proxy` `#https` `#go`
@@ -1272,7 +1293,7 @@
   Servicio que ofrece gratis 3 máquinas Linux con 2 CPU y 3 GB de RAM cada una, sin tarjeta. [📝 Ver ficha](content/tools/hoody.md) `#linux` `#servidores` `#free-tier` `#contenedores`
 
 - **[Google Developer Program](https://developers.google.com/program)** `🚀 Producto` (`🏢 阿阳`) [𝕏 Tweet](https://x.com/2363yzzy/status/2129879591292379156) `🟡 Por probar`  
-  Programa de Google que, según el tuit, da créditos mensuales (10 USD en Pro, hasta 100 USD en Ultra) para APIs de Gemini y Google Cloud. [📝 Ver ficha](content/tools/google-developer-program.md) `#google-cloud` `#creditos` `#gemini`
+  Programa de Google que, según el tuit, da créditos mensuales (10 USD en Pro, hasta 100 USD en Ultra) para APIs de Gemini y Google Cloud. [📝 Ver ficha](content/tools/google-developer-program.md) `#google-cloud` `#creditos` `#gemini` `#google` `#creditos-cloud` `#programa-desarrolladores`
 
 - **[GTHost](https://gthost.com/)** `🚀 Producto` (`🏢 Daniel Fornez`) [𝕏 Tweet](https://x.com/DanielFornez/status/2130008788698579226) `🟡 Por probar`  
   Proveedor de servidores dedicados; la recomendación es comprar uno completo y virtualizar con Proxmox. [📝 Ver ficha](content/tools/gthost.md) `#servidores-dedicados` `#proxmox` `#hosting`
@@ -1421,7 +1442,16 @@
 - **[Sevalla.com Hosting](https://sevalla.com/)** `🚀 Producto` (`🏢 Csaba Kissi`) [𝕏 Tweet](https://x.com/csaba_kissi/status/2112068533924626841) `🟡 Por probar`  
   Un servicio de hosting full-stack que soporta múltiples lenguajes de programación como PHP, JavaScript, Go y Python, ideal para desplegar aplicaciones completas. [📝 Ver ficha](content/tools/sevallacom-hosting.md) `#deploy` `#cloud` `#infraestructura` `#hosting` `#full-stack` `#php` `#javascript` `#go` `#python` `#backend` `#paas`
 
-### 🤖 AI & Machine Learning (161)
+### 🤖 AI & Machine Learning (165)
+
+- **[all-uncensored-ai](https://github.com/51bodila/all-uncensored-ai)** `📦 Recursos` (`🏢 codila`) [𝕏 Tweet](https://x.com/0xCodila/status/2131089917497471386) `🟡 Por probar`  
+  Instala con un comando tu propia IA sin censura en el ordenador o el móvil: detecta el dispositivo, elige el mejor modelo y lo ajusta en Ollama. [📝 Ver ficha](content/tools/all-uncensored-ai.md) `#ollama` `#llm-local` `#sin-censura` `#offline`
+
+- **[Veo 3 + Nano Banana Gemini API Quickstart](https://github.com/google-gemini/veo-3-nano-banana-gemini-api-quickstart)** `📦 Recursos` (`🏢 anstap`) [𝕏 Tweet](https://x.com/anstapnever/status/2130772189129662635) `🟡 Por probar`  
+  App inicial oficial de Google para usar Veo 3 y Nano Banana con la API de Gemini. [📝 Ver ficha](content/tools/veo-3-nano-banana-gemini-api-quickstart.md) `#gemini-api` `#veo` `#nano-banana` `#quickstart`
+
+- **[Nodecode (DeepSeek V4.1 Flash Abliterated)](https://nodecode.ai/account/top-up?promo=2XHUMAN)** `🚀 Producto` (`🏢 Peng`) [𝕏 Tweet](https://x.com/pengsonal/status/2130568588180537473) `🟡 Por probar`  
+  Servicio de API que ofrece DeepSeek V4.1 Flash en versión abliterated (sin rechazos) sin tener que alojar el modelo. [📝 Ver ficha](content/tools/nodecode-deepseek-v41-flash-abliterated.md) `#deepseek` `#llm` `#api` `#sin-censura`
 
 - **[Locally Uncensored](https://github.com/PurpleDoubleD/locally-uncensored)** `📦 Recursos` (`🏢 Ram Maheshwari`) [𝕏 Tweet](https://x.com/rammcodes/status/2130540058071708109) `🟡 Por probar`  
   Estudio de IA de escritorio para ejecutar modelos sin censura de forma local y offline, sin Docker ni terminal. [📝 Ver ficha](content/tools/locally-uncensored.md) `#llm-local` `#ollama` `#lm-studio` `#offline` `#generacion-imagenes`
@@ -1522,8 +1552,8 @@
 - **[Khoj](https://github.com/khoj-ai/khoj)** `📦 Recursos` (`🏢 divyansh tiwari`) [𝕏 Tweet](https://x.com/DivyanshT91162/status/2128714330250281304) `🟡 Por probar`  
   Segundo cerebro personal con IA que busca y responde sobre tu propio conocimiento. [📝 Ver ficha](content/tools/khoj.md) `#second-brain` `#rag` `#busqueda` `#self-hosted`
 
-- **[Gemini Notebook (NotebookLM)](https://notebook.google.com/)** `🚀 Producto` (`🏢 PA13L0`) [𝕏 Tweet](https://x.com/Fluyeporlaweb/status/2127838894070653074) `🟡 Por probar`  
-  Herramienta de Google (antes NotebookLM) que resume PDFs subidos, responde preguntas sobre ellos y genera un pódcast. [📝 Ver ficha](content/tools/gemini-notebook-notebooklm.md) `#google` `#notebooklm` `#resumenes` `#pdf`
+- **[Gemini Notebook (NotebookLM)](https://notebook.google.com/)** `🚀 Producto` (`🏢 PA13L0`) [𝕏 Tweet](https://x.com/Fluyeporlaweb/status/2127838894070653074) `🎓 Promo Académica` `🟡 Por probar`  
+  Herramienta de Google (antes NotebookLM) que resume PDFs subidos, responde preguntas sobre ellos y genera un pódcast. [📝 Ver ficha](content/tools/gemini-notebook-notebooklm.md) `#google` `#notebooklm` `#resumenes` `#pdf` `#estudiantes`
 
 - **[MuJoCo](https://github.com/google-deepmind/mujoco)** `📦 Recursos` (`🏢 divyansh tiwari`) [𝕏 Tweet](https://x.com/DivyanshT91162/status/2127364692062728669) `🟡 Por probar`  
   Motor de simulación física para robótica e investigación. [📝 Ver ficha](content/tools/mujoco.md) `#fisica` `#simulacion` `#robotica`
@@ -1768,6 +1798,9 @@
 - **[Phind](https://phind.com/)** `🚀 Producto` (`🏢 Phind`) [𝕏 Tweet](https://x.com/ecommartinez/status/2093765893381595627) `🟡 Por probar`  
   Buscador con IA orientado a desarrolladores que responde preguntas técnicas citando documentación y fuentes del resultado. [📝 Ver ficha](content/tools/phind.md) `#buscador ia` `#desarrollo` `#debugging` `#busqueda` `#ia` `#desarrolladores` `#buscador` `#programacion`
 
+- **[Consensus](https://consensus.app/)** `🚀 Producto` (`🏢 Consensus`) [𝕏 Tweet](https://x.com/ecommartinez/status/2093765893381595627) `🎓 Promo Académica` `🟡 Por probar`  
+  Buscador con IA que responde preguntas científicas indicando el grado de consenso en la literatura con citas de los papers. [📝 Ver ficha](content/tools/consensus.md) `#busqueda cientifica` `#ia` `#evidencia` `#investigacion` `#papers` `#estudiantes`
+
 - **[Last 30 Days](https://github.com/mvanhorn/last30days-skill)** `📦 Recursos` (`🏢 mvanhorn`) ⭐ **66,752** [𝕏 Tweet](https://x.com/hasantoxr/status/2096255783415779684) `🟡 Por probar`  
   Skill de agente de IA que investiga temas recientes en Reddit, X, YouTube, Hacker News, Polymarket y la web, y sintetiza un resumen fundamentado. [📝 Ver ficha](content/tools/last-30-days.md) `#ai-skill` `#research` `#social-media` `#trends` `#claude`
 
@@ -1906,7 +1939,28 @@
 - **[Cursor Plugins](https://github.com/cursor/plugins)** `🧠 Consejos` (`🏢 Cursor`) (`💰 Gratis`) ⭐ **15,035** [𝕏 Tweet](https://x.com/csaba_kissi/status/2116071103206724053) `🟡 Por probar`  
   Colección de plugins de codificación asistida por IA para la plataforma Cursor, diseñados para mejorar la productividad del desarrollador con funcionalidades inteligentes. [📝 Ver ficha](content/tools/cursor-plugins.md) `#ai` `#coding` `#plugins` `#ia` `#desarrollo` `#typescript` `#gratis`
 
-### 🤖 Agentes & Protocolo MCP (131)
+### 🤖 Agentes & Protocolo MCP (138)
+
+- **[Blueprint MCP](https://github.com/ArcadeAI/blueprint-mcp)** `📦 Recursos` (`🏢 anstap`) [𝕏 Tweet](https://x.com/anstapnever/status/2130772189129662635) `🟡 Por probar`  
+  Servidor MCP que convierte todo tu código en un diagrama limpio. [📝 Ver ficha](content/tools/blueprint-mcp.md) `#mcp` `#diagramas` `#arquitectura`
+
+- **[MCP Image](https://github.com/shinpr/mcp-image)** `📦 Recursos` (`🏢 anstap`) [𝕏 Tweet](https://x.com/anstapnever/status/2130772189129662635) `🟡 Por probar`  
+  Servidor MCP de generación de imágenes que optimiza el prompt antes de dibujar. [📝 Ver ficha](content/tools/mcp-image.md) `#mcp` `#prompts` `#imagen`
+
+- **[Nano Banana MCP Server](https://github.com/zhongweili/nanobanana-mcp-server)** `📦 Recursos` (`🏢 anstap`) [𝕏 Tweet](https://x.com/anstapnever/status/2130772189129662635) `🟡 Por probar`  
+  Servidor MCP para generar imágenes 4K con Nano Banana desde cualquier agente. [📝 Ver ficha](content/tools/nano-banana-mcp-server.md) `#mcp` `#nano-banana` `#imagen`
+
+- **[Nano Banana Pro Prompts Recommend Skill](https://github.com/YouMind-OpenLab/nano-banana-pro-prompts-recommend-skill)** `📦 Recursos` (`🏢 anstap`) [𝕏 Tweet](https://x.com/anstapnever/status/2130772189129662635) `🟡 Por probar`  
+  Skill para que tu agente elija entre más de 10.000 prompts de imagen. [📝 Ver ficha](content/tools/nano-banana-pro-prompts-recommend-skill.md) `#skill` `#prompts` `#nano-banana`
+
+- **[CC Nano Banana](https://github.com/kkoppenhaver/cc-nano-banana)** `📦 Recursos` (`🏢 anstap`) [𝕏 Tweet](https://x.com/anstapnever/status/2130772189129662635) `🟡 Por probar`  
+  Integra Nano Banana en Claude Code para que el agente genere las imágenes. [📝 Ver ficha](content/tools/cc-nano-banana.md) `#claude-code` `#nano-banana` `#skill`
+
+- **[agy-fast](https://github.com/INK-Q/agy-fast)** `📦 Recursos` (`🏢 阿零`) [𝕏 Tweet](https://x.com/awe0_io/status/2131037838821220626) `🟡 Por probar`  
+  Plugin acelerador basado en MCP para Google Antigravity (CLI, escritorio e IDE) que reduce turnos de LLM y consumo de tokens. [📝 Ver ficha](content/tools/agy-fast.md) `#antigravity` `#mcp` `#plugin` `#tokens`
+
+- **[Agy Powertools](https://github.com/WhiteBr1ck/agy-powertools)** `📦 Recursos` (`🏢 阿零`) [𝕏 Tweet](https://x.com/awe0_io/status/2131037838821220626) `🟡 Por probar`  
+  Plugin para Google Antigravity 2.0 que mejora la interfaz nativa y muestra en tiempo real el contexto, la caché y el uso de cuota. [📝 Ver ficha](content/tools/agy-powertools.md) `#antigravity` `#plugin` `#agentes` `#monitoreo`
 
 - **[Kilo Code](https://kilocode.ai/)** `📦 Recursos` (`🏢 Tuong`) [𝕏 Tweet](https://x.com/Hu14951738/status/2130663759782039758) `🟡 Por probar`  
   Agente de código open source y gratuito para programar con ayuda de IA. [📝 Ver ficha](content/tools/kilo-code.md) `#coding-agents` `#open-source` `#ia` `#vscode`
@@ -1927,10 +1981,10 @@
   Playbook abierto y guard de pre-envío para evitar rechazos en App Store y Google Play, con una skill para agentes de código. [📝 Ver ficha](content/tools/app-store-compliance.md) `#app-store` `#google-play` `#mobile` `#agent-skills`
 
 - **[Google Workspace MCP](https://github.com/aaronsb/google-workspace-mcp)** `📦 Recursos` (`🏢 阿阳`) [𝕏 Tweet](https://x.com/2363yzzy/status/2129879591292379156) `🟡 Por probar`  
-  Servidor MCP con acceso autenticado a Gmail, Calendar y Drive para agentes. [📝 Ver ficha](content/tools/google-workspace-mcp.md) `#mcp` `#google-workspace` `#gmail` `#typescript`
+  Servidor MCP con acceso autenticado a Gmail, Calendar y Drive para agentes. [📝 Ver ficha](content/tools/google-workspace-mcp.md) `#mcp` `#google-workspace` `#gmail` `#typescript` `#calendar`
 
 - **[gemini-mcp](https://github.com/azmym/gemini-mcp)** `📦 Recursos` (`🏢 阿阳`) [𝕏 Tweet](https://x.com/2363yzzy/status/2129879591292379156) `🟡 Por probar`  
-  Servidor MCP que expone capacidades de Gemini vía Google AI Studio: texto, imagen, ejecución de código, búsqueda y análisis de archivos. [📝 Ver ficha](content/tools/gemini-mcp.md) `#mcp` `#gemini` `#ai-studio` `#python`
+  Servidor MCP que expone capacidades de Gemini vía Google AI Studio: texto, imagen, ejecución de código, búsqueda y análisis de archivos. [📝 Ver ficha](content/tools/gemini-mcp.md) `#mcp` `#gemini` `#ai-studio` `#python` `#multimodal`
 
 - **[Strudel MCP](https://github.com/williamzujkowski/live-coding-music-mcp)** `📦 Recursos` (`🏢 Chain`) [𝕏 Tweet](https://x.com/achxvi/status/2129999383022190637) `🟡 Por probar`  
   Servidor MCP que da a Claude control de Strudel.cc para live coding musical en el navegador. [📝 Ver ficha](content/tools/strudel-mcp.md) `#mcp` `#strudel` `#live-coding` `#typescript`
@@ -2128,7 +2182,7 @@
   Proyecto para empezar a usar varias herramientas de código con IA en sus niveles gratuitos, invocables desde escritorio, apps o navegador. [📝 Ver ficha](content/tools/free-claude-code.md) `#claude-code` `#agentes` `#coding` `#codex` `#tokens-gratis` `#harness`
 
 - **[Elephant Goldfish Model](https://github.com/google/elephant-goldfish-model)** `📦 Recursos` (`🏢 そう@『n8nの教科書』マイナビ出版 10/22発売`) [𝕏 Tweet](https://x.com/so_ainsight/status/2123252436093829531) `🟡 Por probar`  
-  Extensión open source de Google para diseñar y revisar software junto a agentes de IA, integrable como plugin. [📝 Ver ficha](content/tools/elephant-goldfish-model.md) `#agentes` `#plugin` `#arquitectura` `#code-review`
+  Extensión open source de Google para diseñar y revisar software junto a agentes de IA, integrable como plugin. [📝 Ver ficha](content/tools/elephant-goldfish-model.md) `#agentes` `#plugin` `#arquitectura` `#code-review` `#antigravity` `#diseno-software`
 
 - **[Modern Web Guidance](https://github.com/GoogleChrome/modern-web-guidance-src)** `🧠 Consejos` (`🏢 そう@『n8nの教科書』マイナビ出版 10/22発売`) [𝕏 Tweet](https://x.com/so_ainsight/status/2123252436093829531) `🟡 Por probar`  
   Guía de Google Chrome para alinear a los agentes de código con las prácticas actuales de desarrollo web. [📝 Ver ficha](content/tools/modern-web-guidance.md) `#agentes` `#web` `#buenas-practicas` `#chrome`
@@ -2301,7 +2355,40 @@
 - **[t3code](https://github.com/pingdotgg/t3code)** `📦 Recursos` (`🏢 pingdotgg`) (`💰 Gratis`) ⭐ **38,343** [🌐 Web](https://t3.codes/) [𝕏 Tweet](https://x.com/csaba_kissi/status/2116071103206724053) `🟡 Por probar`  
   Un dashboard de código abierto para gestionar y visualizar agentes de IA, construido con tecnologías modernas para facilitar el desarrollo de aplicaciones basadas en inteligencia artificial. [📝 Ver ficha](content/tools/t3code.md) `#ai` `#agents` `#coding` `#open-source` `#control-plane` `#agentes` `#dashboard` `#ia` `#typescript` `#gratis` `#coding-agents`
 
-### 🎬 Prompts, Art & Video (185)
+### 🎬 Prompts, Art & Video (195)
+
+- **[Video2X](https://github.com/k4yt3x/video2x)** `📦 Recursos` (`🏢 Kadir Uludağ`) [𝕏 Tweet](https://x.com/kadiruludag/status/2130693958397481137) `🟡 Por probar`  
+  Herramienta open source para escalar video, GIFs e imágenes con algoritmos de superresolución basados en machine learning. [📝 Ver ficha](content/tools/video2x.md) `#upscaling` `#video` `#interpolacion`
+
+- **[LangCore Live2D Studio](https://github.com/Misakago/langcore-live2d-studio)** `📦 Recursos` (`🏢 Ram Maheshwari`) [𝕏 Tweet](https://x.com/rammcodes/status/2131128715333800259) `🟡 Por probar`  
+  Estudio Live2D en WebGL2 sin SDK que convierte un dibujo en un personaje animado de 47 partes (rig de Nano Banana 3). [📝 Ver ficha](content/tools/langcore-live2d-studio.md) `#live2d` `#webgl` `#nano-banana` `#face-tracking`
+
+- **[RePixel](https://github.com/juansebsol/re-pixel)** `📦 Recursos` (`🏢 Ram Maheshwari`) [𝕏 Tweet](https://x.com/rammcodes/status/2131104212549534132) `🟡 Por probar`  
+  App de escritorio open source escrita en Rust para escalar, mejorar y restaurar imágenes con IA. [📝 Ver ficha](content/tools/repixel.md) `#rust` `#upscaling` `#restauracion-imagen` `#escritorio`
+
+- **[NanoBanana PPT Skills](https://github.com/op7418/NanoBanana-PPT-Skills)** `📦 Recursos` (`🏢 anstap`) [𝕏 Tweet](https://x.com/anstapnever/status/2130772189129662635) `🟡 Por probar`  
+  Skills para generar diapositivas con transiciones de video usando Nano Banana. [📝 Ver ficha](content/tools/nanobanana-ppt-skills.md) `#skill` `#presentaciones` `#video`
+
+- **[Awesome Nano Banana Pro Prompts](https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts)** `💡 Inspiración` (`🏢 anstap`) [𝕏 Tweet](https://x.com/anstapnever/status/2130772189129662635) `🟡 Por probar`  
+  Más de 10.000 prompts para Nano Banana Pro con vistas previas. [📝 Ver ficha](content/tools/awesome-nano-banana-pro-prompts.md) `#prompts` `#nano-banana` `#awesome-list`
+
+- **[Awesome Nano Banana Images](https://github.com/PicoTrex/Awesome-Nano-Banana-images)** `💡 Inspiración` (`🏢 anstap`) [𝕏 Tweet](https://x.com/anstapnever/status/2130772189129662635) `🟡 Por probar`  
+  Colección de ideas creativas con Nano Banana, cada una con su prompt. [📝 Ver ficha](content/tools/awesome-nano-banana-images.md) `#awesome-list` `#prompts` `#nano-banana`
+
+- **[GenMedia Creative Studio](https://github.com/GoogleCloudPlatform/genmedia-creative-studio)** `📦 Recursos` (`🏢 anstap`) [𝕏 Tweet](https://x.com/anstapnever/status/2130772189129662635) `🟡 Por probar`  
+  Estudio oficial de Google para generar imágenes, video y música. [📝 Ver ficha](content/tools/genmedia-creative-studio.md) `#google-cloud` `#video` `#imagen` `#musica`
+
+- **[Image Extender](https://github.com/boona13/image-extender)** `📦 Recursos` (`🏢 anstap`) [𝕏 Tweet](https://x.com/anstapnever/status/2130772189129662635) `🟡 Por probar`  
+  Extiende cualquier imagen en cualquier dirección (outpainting). [📝 Ver ficha](content/tools/image-extender.md) `#outpainting` `#imagen` `#nano-banana`
+
+- **[Open Scenes](https://github.com/egeozin/open-scenes)** `📦 Recursos` (`🏢 anstap`) [𝕏 Tweet](https://x.com/anstapnever/status/2130772189129662635) `🟡 Por probar`  
+  Permite reiluminar una imagen en vivo a 60 fps. [📝 Ver ficha](content/tools/open-scenes.md) `#nano-banana` `#relighting` `#imagen`
+
+- **[Banana Slides](https://github.com/Anionex/banana-slides)** `📦 Recursos` (`🏢 anstap`) [𝕏 Tweet](https://x.com/anstapnever/status/2130772189129662635) `🟡 Por probar`  
+  Genera una presentación completa a partir de una sola frase usando Nano Banana. [📝 Ver ficha](content/tools/banana-slides.md) `#nano-banana` `#presentaciones` `#slides`
+
+- **[PlayBanana3](https://github.com/xikhar/playbanana3)** `📦 Recursos` (`🏢 anstap`) [𝕏 Tweet](https://x.com/anstapnever/status/2130772189129662635) `🟡 Por probar`  
+  Convierte una sola imagen en una escena 3D que se puede girar, usando Gemini Nano Banana 3. [📝 Ver ficha](content/tools/playbanana3.md) `#nano-banana` `#gemini` `#3d`
 
 - **[Nano Banana 3](https://gemini.google.com/)** `🚀 Producto` (`🏢 Tuong`) [𝕏 Tweet](https://x.com/Hu14951738/status/2130663759782039758) `🟡 Por probar`  
   Modelo de generación de imágenes disponible gratis en la app de Gemini, sin necesidad de suscripción. [📝 Ver ficha](content/tools/nano-banana-3.md) `#generacion-imagenes` `#gemini` `#google` `#ia-generativa`
@@ -2512,9 +2599,6 @@
 
 - **[WebGL Fluid Simulation](https://github.com/PavelDoGreat/WebGL-Fluid-Simulation)** `📦 Recursos` (`🏢 seeco`) [𝕏 Tweet](https://x.com/seeconvm/status/2124956200450052431) `🟡 Por probar`  
   Simulación de fluidos en WebGL con humo y tinta que se mueven. [📝 Ver ficha](content/tools/webgl-fluid-simulation.md) `#webgl` `#simulacion` `#shaders`
-
-- **[gflow-cli](https://github.com/ffroliva/gflow-cli)** `📦 Recursos` (`🏢 诺诺`) [🌐 Web](https://ffroliva.github.io/gflow-cli) [𝕏 Tweet](https://x.com/shenghouxuyao/status/2125172107160227920) `🟡 Por probar`  
-  Servidor MCP y CLI en Python para Google Flow: genera video con Veo 3.1 y Omni e imágenes con Nano Banana/Imagen desde Claude Code, Cursor, Codex o la terminal. [📝 Ver ficha](content/tools/gflow-cli.md) `#mcp` `#python` `#video` `#imagen` `#veo` `#generacion-de-video`
 
 - **[Sora](https://sora.com/)** `🚀 Producto` (`🏢 Alina Davy`) [𝕏 Tweet](https://x.com/AlinaDavy20/status/2124858370134057167) `🟡 Por probar`  
   Generar videos a partir de prompts. [📝 Ver ficha](content/tools/sora.md) `#video` `#ia`
@@ -2866,7 +2950,16 @@
 - **[Qdrant](https://github.com/qdrant/qdrant)** `📦 Recursos` (`🏢 Qdrant`) [🌐 Web](https://qdrant.tech/) [𝕏 Tweet](https://x.com/mdancho84/status/2086054601556410832) `🟡 Por probar`  
   Base de datos vectorial de alto rendimiento escrita en Rust para búsqueda por similitud y recuperación semántica a escala. [📝 Ver ficha](content/tools/qdrant.md) `#vector-database` `#rust` `#search` `#embeddings`
 
-### ⚡ Productivity & Tools (129)
+### ⚡ Productivity & Tools (132)
+
+- **[PixelPerch](https://github.com/Rover1218/PixelPerch)** `📦 Recursos` (`🏢 Ram Maheshwari`) [𝕏 Tweet](https://x.com/rammcodes/status/2130971263644389539) `🟡 Por probar`  
+  Dynamic Island y dock de vidrio (sustituto de la barra de tareas) para Windows 11, en un solo archivo escrito en Rust. [📝 Ver ficha](content/tools/pixelperch.md) `#windows` `#rust` `#dock` `#dynamic-island`
+
+- **[GeeLark RPA](https://geelark.com/blog/android-app-and-browser-automation-geelark-rpa)** `🚀 Producto` (`🏢 GeeLark`) [𝕏 Tweet](https://x.com/GeeLarkofficial/status/2131212121237057744) `🟡 Por probar`  
+  Artículo sobre GeeLark RPA para automatizar tareas en apps Android y navegador. [📝 Ver ficha](content/tools/geelark-rpa.md) `#rpa` `#automatizacion` `#android`
+
+- **[Nano PDF](https://github.com/gavrielc/Nano-PDF)** `📦 Recursos` (`🏢 anstap`) [𝕏 Tweet](https://x.com/anstapnever/status/2130772189129662635) `🟡 Por probar`  
+  Edita un PDF pidiéndolo en lenguaje natural, con Nano Banana. [📝 Ver ficha](content/tools/nano-pdf.md) `#pdf` `#nano-banana` `#edicion`
 
 - **[2FAuth](https://github.com/Bubka/2FAuth)** `📦 Recursos` (`🏢 Ram Maheshwari`) [𝕏 Tweet](https://x.com/rammcodes/status/2130751128744939745) `🟡 Por probar`  
   Alternativa autoalojada a Google Authenticator para generar y gestionar todos tus códigos 2FA desde tu propio servidor. [📝 Ver ficha](content/tools/2fauth.md) `#2fa` `#totp` `#self-hosted` `#autenticacion` `#seguridad`
@@ -3255,7 +3348,7 @@
 - **[UsageRank](https://usagerank.com/)** `📦 Recursos` (`👤 Csaba Kissi`) [𝕏 Tweet](https://x.com/csaba_kissi/status/2114632289070273009) `🟡 Por probar`  
   Una plataforma para compartir y clasificar el uso de modelos de IA como Claude Code y Codex, permitiendo a los desarrolladores comparar su consumo de tokens y gastos en un leaderboard público. [📝 Ver ficha](content/tools/usagerank.md) `#ia` `#claude` `#codex` `#productividad` `#analitica` `#metricas`
 
-### 🌐 Sitios útiles generales (20)
+### 🌐 Sitios útiles generales (19)
 
 - **[Anna's Archive](http://annasarchive.org)** `📦 Recursos` (`👤 Ochoa`) [𝕏 Tweet](https://x.com/Elochoaa__/status/2123350146956112381) `🟡 Por probar`  
   Buscador que la lista describe como un índice de cada libro que se haya escrito. [📝 Ver ficha](content/tools/annas-archive.md) `#libros` `#buscador` `#zona-gris-legal`
@@ -3271,9 +3364,6 @@
 
 - **[PrivNote](https://privnote.com/)** `📦 Recursos` (`👤 Alejo`) [𝕏 Tweet](https://x.com/ecommartinez/status/2093765893381595627) `🟡 Por probar`  
   Servicio para enviar notas cifradas que se autodestruyen tras su primera lectura y opcionalmente con contraseña. [📝 Ver ficha](content/tools/privnote.md) `#seguridad` `#mensajes` `#autodestruccion`
-
-- **[Consensus](https://consensus.app/)** `📦 Recursos` (`🏢 Consensus`) [𝕏 Tweet](https://x.com/ecommartinez/status/2093765893381595627) `🟡 Por probar`  
-  Buscador con IA que responde preguntas científicas indicando el grado de consenso en la literatura con citas de los papers. [📝 Ver ficha](content/tools/consensus.md) `#busqueda cientifica` `#ia` `#evidencia`
 
 - **[Sci-Hub](http://sci-hub.se/)** `📦 Recursos` (`👤 Alejo`) [𝕏 Tweet](https://x.com/ecommartinez/status/2093765893381595627) `🟡 Por probar`  
   Repositorio que da acceso al texto completo de artículos científicos mediante su DOI o URL del editor. [📝 Ver ficha](content/tools/sci-hub.md) `#papers` `#acceso abierto` `#investigacion` `#zona-gris-legal`
@@ -3317,7 +3407,10 @@
 - **[Summarize.tech](https://summarize.tech/)** `📦 Recursos` (`👤 Alejo`) [𝕏 Tweet](https://x.com/ecommartinez/status/2093765893381595627) `🟡 Por probar`  
   Herramienta basada en IA que genera resúmenes con marcas de tiempo de cualquier vídeo largo de YouTube a partir de su transcripción. [📝 Ver ficha](content/tools/summarizetech.md) `#youtube` `#resumen` `#llm`
 
-### 📚 Documentation & Resources (61)
+### 📚 Documentation & Resources (62)
+
+- **[Google Cloud Documentation](https://cloud.google.com/docs)** `📦 Recursos` (`🏢 Atal`) [𝕏 Tweet](https://x.com/ZabihullahAtal/status/2131016675021476008) `🟡 Por probar`  
+  Documentación oficial de todos los servicios de Google Cloud. [📝 Ver ficha](content/tools/google-cloud-documentation.md) `#google-cloud` `#documentacion`
 
 - **[Cybersecurity Projects](https://github.com/CarterPerez-dev/Cybersecurity-Projects)** `🧠 Consejos` (`🏢 Anastasis Vasileiadis`) [𝕏 Tweet](https://x.com/Anastasis_King/status/2129881312156668324) `🟡 Por probar`  
   Colección open-source de 70 proyectos prácticos de ciberseguridad, de principiante a avanzado, con código y roadmaps de certificación. [📝 Ver ficha](content/tools/cybersecurity-projects.md) `#ciberseguridad` `#infosec` `#proyectos` `#aprendizaje`
@@ -3555,7 +3648,7 @@
 
 ---
 
-## 💡 Apartado 2: Consejos Técnicos & Buenas Prácticas (31)
+## 💡 Apartado 2: Consejos Técnicos & Buenas Prácticas (43)
 
 > Trucos prácticos, comandos, snippets de código y lecciones de arquitectura e ingeniería de software.
 
@@ -3578,7 +3671,10 @@
 - **[10 proyectos de backend para aprender ingeniería real](https://x.com/sadkatwt/status/2126287211930988954)** `🧠 Consejos` (`🏢 sadkat`) [𝕏 Tweet](https://x.com/sadkatwt/status/2126287211930988954) `🟡 Por probar`  
   Hilo con 10 proyectos de backend más allá del CRUD, cada uno con su recurso de aprendizaje. [📝 Ver ficha](content/tips/10-proyectos-de-backend-para-aprender-ingeniera-real.md) `#backend` `#system-design` `#redis` `#kafka`
 
-### 🐳 DevOps & Cloud (3)
+### 🐳 DevOps & Cloud (4)
+
+- **[Google Cloud Professional Cloud Developer Certification](https://cloud.google.com/learn/certification/cloud-developer)** `🧠 Consejos` (`🏢 Atal`) [𝕏 Tweet](https://x.com/ZabihullahAtal/status/2131016675021476008) `🟡 Por probar`  
+  Página oficial de la certificación Professional Cloud Developer con guía del examen y preguntas de ejemplo. [📝 Ver ficha](content/tips/google-cloud-professional-cloud-developer-certification.md) `#certificacion` `#google-cloud` `#cloud-developer`
 
 - **[Tencent Cloud Free Tier](https://tencentcloud.com/act/pro/FreeTier)** `🧠 Consejos` (`🏢 Tuong`) [𝕏 Tweet](https://x.com/Hu14951738/status/2127356982336336100) `🟡 Por probar`  
   Consejo para obtener 3 meses gratis de VPS en Tencent Cloud como usuario nuevo. [📝 Ver ficha](content/tips/tencent-cloud-free-tier.md) `#tencent-cloud` `#vps` `#free-tier` `#cloud`
@@ -3603,7 +3699,10 @@
 - **[Colección de Prompts para Claude Opus 5.5 (y más)](https://note.com/okapi_fukugyo/n/n10efb0c51723?sub_rt=share_pw)** `🧠 Consejos` (`👤 おかぴ｜@AI副業40代会社員`) [𝕏 Tweet](https://x.com/okapi_fukugyo/status/2111262269887971459) `🟡 Por probar`  
   Guía completa y actualizada con 60 prompts avanzados para Claude Opus 5.5, Sonnet 5.5 y Haiku 5.5, diseñados para generar contenido, incluyendo videos, posts de redes sociales y material de marketing. [📝 Ver ficha](content/tips/coleccin-de-prompts-para-claude-opus-55-y-ms.md) `#ai` `#llm` `#prompts` `#claude` `#prompt_engineering` `#content_generation` `#marketing` `#video`
 
-### 🤖 Agentes & Protocolo MCP (2)
+### 🤖 Agentes & Protocolo MCP (3)
+
+- **[GeeLark MCP](https://geelark.com/blog/geelark-mcp)** `🧠 Consejos` (`🏢 GeeLark`) [𝕏 Tweet](https://x.com/GeeLarkofficial/status/2131212121237057744) `🟡 Por probar`  
+  Guía de configuración del servidor MCP de GeeLark y 7 casos de uso con agentes de IA. [📝 Ver ficha](content/tips/geelark-mcp.md) `#mcp` `#cloud-phone` `#agentes`
 
 - **[Agent skills del equipo de Gemini para Gemini 4 Neon (revisar repo)](https://x.com/0xCodila/status/2126392552148668561)** `🧠 Consejos` (`🏢 codila`) [𝕏 Tweet](https://x.com/0xCodila/status/2126392552148668561) `🟡 Por probar`  
   Hilo que recomienda instalar el repositorio de agent skills de Google para Gemini 4 Neon en Antigravity; el tuit no enlaza el repo, solo una imagen y un artículo. [📝 Ver ficha](content/tips/agent-skills-del-equipo-de-gemini-para-gemini-4-neon-revisar-repo.md) `#gemini` `#agent-skills` `#antigravity`
@@ -3625,7 +3724,37 @@
 - **[Gemini Pro gratis 3 meses vía certificados de Google](https://grow.google/certificates)** `🧠 Consejos` (`🏢 Mikasa`) [𝕏 Tweet](https://x.com/ishuverse0/status/2124535738817798261) `🟡 Por probar`  
   Truco para obtener 3 meses de Gemini Pro gratis inscribiéndose en un certificado profesional de Google en Coursera, sin carnet de estudiante. [📝 Ver ficha](content/tips/gemini-pro-gratis-3-meses-va-certificados-de-google.md) `#gemini` `#google` `#coursera` `#promocion`
 
-### 📚 Documentation & Resources (10)
+### 📚 Documentation & Resources (20)
+
+- **[GeeLark – Cloud phone vs emulador Android](https://geelark.com/blog/cloud-phone-vs-android-emulator)** `🧠 Consejos` (`🏢 GeeLark`) [𝕏 Tweet](https://x.com/GeeLarkofficial/status/2131212121237057744) `🟡 Por probar`  
+  Artículo de GeeLark con pruebas que comparan un cloud phone frente a un emulador Android. [📝 Ver ficha](content/tips/geelark-cloud-phone-vs-emulador-android.md) `#cloud-phone` `#emulador` `#android`
+
+- **[GeeLark – ¿Qué es un cloud phone?](https://geelark.com/blog/what-is-a-cloud-phone)** `🧠 Consejos` (`🏢 GeeLark`) [𝕏 Tweet](https://x.com/GeeLarkofficial/status/2131212121237057744) `🟡 Por probar`  
+  Artículo de GeeLark que explica cómo funcionan los teléfonos en la nube. [📝 Ver ficha](content/tips/geelark-qu-es-un-cloud-phone.md) `#cloud-phone` `#android` `#geelark`
+
+- **[Google Skills](https://skills.google/)** `🧠 Consejos` (`🏢 Atal`) [𝕏 Tweet](https://x.com/ZabihullahAtal/status/2131016675021476008) `🟡 Por probar`  
+  Plataforma de Google con cursos, rutas, labs prácticos y skill badges. [📝 Ver ficha](content/tips/google-skills.md) `#google` `#cursos` `#labs` `#skill-badges`
+
+- **[Google for Developers Learning Pathways](https://developers.google.com/learn/pathways)** `🧠 Consejos` (`🏢 Atal`) [𝕏 Tweet](https://x.com/ZabihullahAtal/status/2131016675021476008) `🟡 Por probar`  
+  Rutas de aprendizaje de Google for Developers con quizzes y badges compartibles. [📝 Ver ficha](content/tips/google-for-developers-learning-pathways.md) `#google` `#rutas-aprendizaje` `#badges`
+
+- **[Google Codelabs](https://codelabs.developers.google.com/)** `🧠 Consejos` (`🏢 Atal`) [𝕏 Tweet](https://x.com/ZabihullahAtal/status/2131016675021476008) `🟡 Por probar`  
+  Más de 1.000 tutoriales prácticos de Google para aprender construyendo proyectos. [📝 Ver ficha](content/tips/google-codelabs.md) `#codelabs` `#tutoriales` `#google`
+
+- **[Android Development with Gemini](https://developers.google.com/solutions/pages/android-with-ai)** `🧠 Consejos` (`🏢 Atal`) [𝕏 Tweet](https://x.com/ZabihullahAtal/status/2131016675021476008) `🟡 Por probar`  
+  Página de soluciones de Google para desarrollar apps Android con IA y Gemini. [📝 Ver ficha](content/tips/android-development-with-gemini.md) `#android` `#gemini` `#ia`
+
+- **[Firebase + Flutter Realtime Learning Pathway](https://developers.google.com/learn/pathways/firebase-flutter-realtime)** `🧠 Consejos` (`🏢 Atal`) [𝕏 Tweet](https://x.com/ZabihullahAtal/status/2131016675021476008) `🟡 Por probar`  
+  Ruta oficial de Google para crear apps Flutter conectadas a Firebase en tiempo real. [📝 Ver ficha](content/tips/firebase-flutter-realtime-learning-pathway.md) `#firebase` `#flutter` `#tiempo-real`
+
+- **[Intro to Flutter – Google Learning Pathway](https://developers.google.com/learn/pathways/intro-to-flutter)** `🧠 Consejos` (`🏢 Atal`) [𝕏 Tweet](https://x.com/ZabihullahAtal/status/2131016675021476008) `🟡 Por probar`  
+  Ruta oficial de Google para aprender a construir apps con Flutter. [📝 Ver ficha](content/tips/intro-to-flutter-google-learning-pathway.md) `#flutter` `#dart` `#movil`
+
+- **[Google Cloud – Application Development Learning Path](https://cloud.google.com/learn/training/application-development)** `🧠 Consejos` (`🏢 Atal`) [𝕏 Tweet](https://x.com/ZabihullahAtal/status/2131016675021476008) `🟡 Por probar`  
+  Ruta oficial de aprendizaje para desarrollar aplicaciones con servicios de Google Cloud y preparar la certificación Cloud Developer. [📝 Ver ficha](content/tips/google-cloud-application-development-learning-path.md) `#google-cloud` `#desarrollo-apps` `#certificacion`
+
+- **[Google Cloud Training](https://cloud.google.com/learn/training)** `🧠 Consejos` (`🏢 Atal`) [𝕏 Tweet](https://x.com/ZabihullahAtal/status/2131016675021476008) `🟡 Por probar`  
+  Catálogo oficial de formación de Google Cloud; incluye Google Cloud Fundamentals: Core Infrastructure. [📝 Ver ficha](content/tips/google-cloud-training.md) `#google-cloud` `#cursos` `#cloud`
 
 - **[DevOps-Intro (Innopolis)](https://github.com/inno-devops-labs/DevOps-Intro)** `🧠 Consejos` (`🏢 Ayaan 🐧`) [𝕏 Tweet](https://x.com/twtayaan/status/2127232145621999710) `🟡 Por probar`  
   Curso universitario gratuito de DevOps de 10 semanas en GitHub que lleva una app de Git a la nube con un proyecto de punta a punta. [📝 Ver ficha](content/tips/devops-intro-innopolis.md) `#devops` `#curso` `#ci-cd` `#docker`
@@ -3670,9 +3799,12 @@
 
 ---
 
-## 💼 Apartado 3: Trabajo Remoto & Oportunidades Freelance (81)
+## 💼 Apartado 3: Trabajo Remoto & Oportunidades Freelance (82)
 
 > Ofertas de empleo remoto (Mundial / LATAM), proyectos freelance, bolsas de trabajo y plataformas para devs.
+
+- **[Burn the Chat (OpenUI)](https://burnthechat.com/)** `📦 Recursos` (`🏢 OpenUI`) [𝕏 Tweet](https://x.com/openuidev/status/2131078998947958832) `🟡 Por probar`  
+  Concurso de OpenUI que reparte $15.000 en créditos de OpenUI Cloud entre participantes. [📝 Ver ficha](content/jobs/burn-the-chat-openui.md) `#hackathon` `#openui` `#creditos`
 
 - **[CoinGecko Long Tail AI Agents Hackathon](https://superteam.fun/earn/listing/long-tail-ai-agents-with-coingecko-data)** `📦 Recursos` (`🏢 Tuong`) [𝕏 Tweet](https://x.com/Hu14951738/status/2130663759782039758) `🟡 Por probar`  
   Hackathon con $25,000 en premios para construir agentes de IA con datos de CoinGecko, publicado en Superteam Earn. [📝 Ver ficha](content/jobs/coingecko-long-tail-ai-agents-hackathon.md) `#hackathon` `#agentes-ia` `#coingecko` `#bounty`

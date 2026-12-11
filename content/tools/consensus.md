@@ -1,25 +1,29 @@
 ---
 name: Consensus
 url: 'https://consensus.app/'
-category: 'Sitios útiles generales'
+category: AI & Machine Learning
+conjunto: producto
 tags:
   - busqueda cientifica
   - ia
   - evidencia
+  - investigacion
+  - papers
+  - estudiantes
 status: to_try
 date_added: '2026-11-06'
 created_at: '2026-11-06T03:45:44.015Z'
-updated_at: '2026-11-21T04:20:00.000Z'
+updated_at: '2026-12-11T04:18:06.395Z'
 source_tweet: 'https://x.com/ecommartinez/status/2093765893381595627'
 source_tweets:
   - 'https://x.com/ecommartinez/status/2093765893381595627'
   - 'https://x.com/Elochoaa__/status/2123350146956112381'
-author: Alejo
-author_handle: ecommartinez
-entry_type: tool
+  - 'https://x.com/CryptoWithunter/status/2130997370456588482'
+author: Hunter
+author_handle: CryptoWithunter
+entry_type: product_showcase
 company: Consensus
-classified_by: DeepSeek Directo (deepseek-flash)
-conjunto: recursos
+classified_by: Importado del vault
 ---
 # Consensus
 

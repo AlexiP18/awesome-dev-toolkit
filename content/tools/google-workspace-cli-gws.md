@@ -9,12 +9,17 @@ tags:
   - google-workspace
   - rust
   - drive
+  - agentes
 status: to_try
 date_added: '2026-12-08'
 created_at: '2026-12-08T04:18:33.180Z'
+updated_at: '2026-12-11T04:18:05.017Z'
 source_tweet: 'https://x.com/2363yzzy/status/2129879591292379156'
-author: 阿阳
-author_handle: 2363yzzy
+source_tweets:
+  - 'https://x.com/2363yzzy/status/2129879591292379156'
+  - 'https://x.com/simplifyinAI/status/2130867117125935598'
+author: Simplifying AI
+author_handle: simplifyinAI
 entry_type: tool
 company: 阿阳
 classified_by: Importado del vault

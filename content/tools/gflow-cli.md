@@ -2,7 +2,7 @@
 name: gflow-cli
 url: 'https://github.com/ffroliva/gflow-cli'
 website_url: 'https://ffroliva.github.io/gflow-cli'
-category: 'Prompts, Art & Video'
+category: CLI & Terminal
 conjunto: recursos
 tags:
   - mcp
@@ -11,16 +11,20 @@ tags:
   - imagen
   - veo
   - generacion-de-video
+  - cli
+  - google-flow
+  - nano-banana
 status: to_try
 date_added: '2026-11-25'
 created_at: '2026-11-25T04:11:50.003Z'
-updated_at: '2026-12-08T04:18:33.036Z'
+updated_at: '2026-12-11T04:18:04.008Z'
 source_tweet: 'https://x.com/shenghouxuyao/status/2125172107160227920'
 source_tweets:
   - 'https://x.com/shenghouxuyao/status/2125172107160227920'
   - 'https://x.com/2363yzzy/status/2129879591292379156'
-author: 阿阳
-author_handle: 2363yzzy
+  - 'https://x.com/anstapnever/status/2130772189129662635'
+author: anstap
+author_handle: anstapnever
 entry_type: tool
 company: 诺诺
 classified_by: Importado del vault

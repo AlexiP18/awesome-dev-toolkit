@@ -21,10 +21,11 @@ tags:
   - design-systems
   - colores
   - design-md
+  - diseno-web
 status: to_try
 date_added: '2026-11-06'
 created_at: '2026-11-06T17:32:16.126Z'
-updated_at: '2026-12-06T04:24:57.111Z'
+updated_at: '2026-12-11T04:18:05.406Z'
 source_tweet: 'https://x.com/ftcarpe/status/2077683479869833526'
 source_tweets:
   - 'https://x.com/ftcarpe/status/2077683479869833526'
@@ -32,8 +33,9 @@ source_tweets:
   - 'https://x.com/iamtanzil_/status/2110941301344481761'
   - 'https://x.com/brunosolenne/status/2127822312284291495'
   - 'https://x.com/ronixtec/status/2129263522634760619'
-author: ronix
-author_handle: ronixtec
+  - 'https://x.com/ceesargarridor/status/2131078774183891184'
+author: César Garrido
+author_handle: ceesargarridor
 entry_type: tool
 company: Refero
 classified_by: Importado del vault
