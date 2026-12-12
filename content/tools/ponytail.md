@@ -1,24 +1,40 @@
 ---
 name: ponytail
 url: 'https://github.com/DietrichGebert/ponytail'
-category: AI & Machine Learning
+website_url: 'https://ponytail.dev/'
+category: Agentes & Protocolo MCP
+conjunto: recursos
 tags:
+  - ai
+  - coding-agents
+  - open-source
+  - code-generation
+  - tokens
   - ai-agents
   - llm
   - prompt-engineering
   - coding
   - automation
   - javascript
+  - agent-skills
+  - claude-code
+  - calidad-codigo
 stars: 182214
 status: to_try
 date_added: '2026-11-02'
 created_at: '2026-11-02T03:24:23.139Z'
+updated_at: '2026-12-06T04:24:54.708Z'
 source_tweet: 'https://x.com/csaba_kissi/status/2115357959341703241'
-author: Csaba Kissi
-author_handle: csaba_kissi
+source_tweets:
+  - 'https://x.com/csaba_kissi/status/2115357959341703241'
+  - 'https://x.com/csaba_kissi/status/2110993750596222986'
+  - 'https://x.com/csaba_kissi/status/2128753250358964515'
+  - 'https://x.com/RoundtableSpace/status/2129308578519601428'
+author: 0xMarioNawfal
+author_handle: RoundtableSpace
 entry_type: tool
-classified_by: Google Gemini (Flash)
-conjunto: consejos
+company: Csaba Kissi
+classified_by: Importado del vault
 ---
 # ponytail
 
@@ -41,3 +57,6 @@ conjunto: consejos
 ## 🔗 Referencias
 - Repositorio de código (GitHub): [https://github.com/DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail)
 - Tweet origen: [Ver en X](https://x.com/csaba_kissi/status/2115357959341703241)
+
+## Tweets de origen adicionales
+- Tweet origen adicional: [Ver en X](https://x.com/csaba_kissi/status/2110993750596222986)

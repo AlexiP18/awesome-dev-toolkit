@@ -2,20 +2,30 @@
 name: 60fps
 url: 'https://60fps.design/'
 category: Frontend & UI
+conjunto: inspiracion
 tags:
   - animaciones
   - mobile
   - ui
   - motion
+  - animacion
+  - micro-interacciones
 status: to_try
 date_added: '2026-11-07'
 created_at: '2026-11-07T20:40:41.442Z'
+updated_at: '2026-12-10T04:16:43.576Z'
 source_tweet: 'https://x.com/BardhylBytyqi/status/2118838961602748834'
-author: Bardhyl Bytyqi
-author_handle: BardhylBytyqi
+source_tweets:
+  - 'https://x.com/BardhylBytyqi/status/2118838961602748834'
+  - 'https://x.com/Dionisselamii/status/2124246724319297825'
+  - 'https://x.com/nikosolenne/status/2126078111473074572'
+  - 'https://x.com/notcodesid/status/2126712721211269184'
+  - 'https://x.com/neropursue/status/2130677305538171032'
+author: Nero
+author_handle: neropursue
 entry_type: tool
-classified_by: DeepSeek Directo (deepseek-flash)
-conjunto: inspiracion
+company: Dionis
+classified_by: Importado del vault
 ---
 # 60fps
 

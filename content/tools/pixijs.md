@@ -2,6 +2,7 @@
 name: PixiJS
 url: 'https://github.com/pixijs/pixijs'
 category: Frontend & UI
+conjunto: recursos
 tags:
   - 2d-graphics
   - webgl
@@ -12,21 +13,23 @@ tags:
   - typescript
   - renderer
   - gpu-accelerated
+  - 2d
+  - javascript
+  - render
 stars: 48617
 status: to_try
 date_added: '2026-11-02'
 created_at: '2026-11-02T17:19:17.234Z'
+updated_at: '2026-12-06T04:24:53.379Z'
 source_tweet: 'https://x.com/e1genqq/status/2114445900131013003'
-author: eigen
-author_handle: e1genqq
+source_tweets:
+  - 'https://x.com/e1genqq/status/2114445900131013003'
+  - 'https://x.com/AKhomssi/status/2129097940476256397'
+author: EL KHOMSSI ABDERRAHIM⏳
+author_handle: AKhomssi
 entry_type: tool
 company: pixijs
-location: 'null'
-salary: 'null'
-price: 'null'
-academic_promo_details: 'null'
-classified_by: Google Gemini (Flash)
-conjunto: recursos
+classified_by: Importado del vault
 ---
 # PixiJS
 

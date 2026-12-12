@@ -1,24 +1,32 @@
 ---
 name: 500 AI Agents Projects
 url: 'https://github.com/ashishpatel26/500-AI-Agents-Projects'
-category: AI & Machine Learning
+category: Documentation & Resources
+conjunto: inspiracion
 tags:
   - ai-agents
   - genai
   - github
   - machine-learning
   - recursos
+  - agentes-ia
+  - crewai
+  - langgraph
+  - awesome-list
 stars: 39336
 status: to_try
 date_added: '2026-11-06'
 created_at: '2026-11-06T15:34:27.830Z'
+updated_at: '2026-12-05T04:22:06.860Z'
 source_tweet: 'https://x.com/csaba_kissi/status/2081639101170585623'
-author: Csaba Kissi
-author_handle: csaba_kissi
+source_tweets:
+  - 'https://x.com/csaba_kissi/status/2081639101170585623'
+  - 'https://x.com/Catnologix/status/2128976481829191715'
+author: Catnologix | AI Tools & Apps
+author_handle: Catnologix
 entry_type: tool
 company: ashishpatel26
-classified_by: DeepSeek Directo (deepseek-flash)
-conjunto: recursos
+classified_by: Importado del vault
 ---
 # 500 AI Agents Projects
 

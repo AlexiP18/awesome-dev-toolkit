@@ -1,21 +1,33 @@
 ---
 name: Footer
-url: 'https://www.footer.design/'
+url: 'https://footer.design/'
 category: Frontend & UI
+conjunto: inspiracion
 tags:
   - footer
   - inspiracion
   - web-design
   - componentes
+  - galeria-ui
+  - diseno-web
 status: to_try
 date_added: '2026-11-07'
 created_at: '2026-11-07T20:40:41.443Z'
+updated_at: '2026-12-10T04:16:43.826Z'
 source_tweet: 'https://x.com/BardhylBytyqi/status/2118838961602748834'
-author: Bardhyl Bytyqi
-author_handle: BardhylBytyqi
+source_tweets:
+  - 'https://x.com/BardhylBytyqi/status/2118838961602748834'
+  - 'https://x.com/nikosolenne/status/2126078111473074572'
+  - 'https://x.com/brunosolenne/status/2127822312284291495'
+  - 'https://x.com/csaba_kissi/status/2128753250358964515'
+  - 'https://x.com/himanshubuildss/status/2129367344476803173'
+  - 'https://x.com/ronixtec/status/2129263522634760619'
+  - 'https://x.com/neropursue/status/2130677305538171032'
+author: Nero
+author_handle: neropursue
 entry_type: tool
-classified_by: DeepSeek Directo (deepseek-flash)
-conjunto: inspiracion
+company: niko.
+classified_by: Importado del vault
 ---
 # Footer
 

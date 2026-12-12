@@ -2,6 +2,7 @@
 name: LibreChat
 url: 'https://github.com/danny-avila/LibreChat'
 category: AI & Machine Learning
+conjunto: recursos
 tags:
   - chatgpt
   - claude
@@ -9,17 +10,26 @@ tags:
   - multi-modelo
   - self-hosting
   - typescript
+  - llm
+  - chat-ui
+  - self-hosted
+  - chat-ia
+  - multi-proveedor
 stars: 46785
 status: to_try
 date_added: '2026-11-06'
 created_at: '2026-11-06T03:10:27.197Z'
+updated_at: '2026-12-06T04:24:50.107Z'
 source_tweet: 'https://x.com/brenzhills/status/2100222045535731755'
-author: brenz.
-author_handle: brenzhills
+source_tweets:
+  - 'https://x.com/brenzhills/status/2100222045535731755'
+  - 'https://x.com/JafarNajafov/status/2128796529909797204'
+  - 'https://x.com/AKhomssi/status/2129140722226143545'
+author: EL KHOMSSI ABDERRAHIM⏳
+author_handle: AKhomssi
 entry_type: tool
 company: LibreChat
-classified_by: DeepSeek Directo (deepseek-flash)
-conjunto: recursos
+classified_by: Importado del vault
 ---
 # LibreChat
 
