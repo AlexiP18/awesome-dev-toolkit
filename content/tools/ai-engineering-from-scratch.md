@@ -14,17 +14,20 @@ tags:
   - ingenieria-ia
   - llm
   - agentes-ia
+  - ia
+  - deep-learning
 status: to_try
 date_added: '2026-11-06'
 created_at: '2026-11-06T03:17:20.342Z'
-updated_at: '2026-12-06T04:24:56.583Z'
+updated_at: '2026-12-12T04:17:49.111Z'
 source_tweet: 'https://x.com/santtiagom_/status/2098482390209638843'
 source_tweets:
   - 'https://x.com/santtiagom_/status/2098482390209638843'
   - 'https://x.com/ATechAjay/status/2128843219521978684'
   - 'https://x.com/voidshivendra/status/2129092298990371195'
-author: Shivendra
-author_handle: voidshivendra
+  - 'https://x.com/csaba_kissi/status/2130938526053421340'
+author: Csaba Kissi
+author_handle: csaba_kissi
 entry_type: tool
 company: Ajay Yadav
 has_academic_promo: true
