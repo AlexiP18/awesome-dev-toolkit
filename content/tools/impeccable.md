@@ -20,11 +20,13 @@ tags:
   - anti-ai-slop
   - claude-code
   - revision-visual
+  - auditoria
+  - agentes-ia
 stars: 102958
 status: to_try
 date_added: '2026-11-05'
 created_at: '2026-11-05T03:19:51.928Z'
-updated_at: '2026-12-06T04:24:51.046Z'
+updated_at: '2026-12-13T04:17:24.388Z'
 source_tweet: 'https://x.com/midudev/status/2117981377878524133'
 source_tweets:
   - 'https://x.com/midudev/status/2117981377878524133'
@@ -36,8 +38,9 @@ source_tweets:
   - 'https://x.com/brunosolenne/status/2127108234292912266'
   - 'https://x.com/flxrnc/status/2127508040735957029'
   - 'https://x.com/nikosolenne/status/2128982192051147024'
-author: niko.
-author_handle: nikosolenne
+  - 'https://x.com/mmunozlab/status/2131836758447014192'
+author: mmunoz
+author_handle: mmunozlab
 entry_type: tool
 company: Sujay.
 classified_by: Importado del vault
