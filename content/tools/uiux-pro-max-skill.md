@@ -22,11 +22,12 @@ tags:
   - agent-skill
   - claude-code
   - claude
+  - tailwind
 stars: 144657
 status: to_try
 date_added: '2026-11-03'
 created_at: '2026-11-03T16:27:28.260Z'
-updated_at: '2026-12-06T04:24:50.988Z'
+updated_at: '2026-12-15T04:24:45.425Z'
 source_tweet: 'https://x.com/csaba_kissi/status/2117522406730572218'
 source_tweets:
   - 'https://x.com/csaba_kissi/status/2117522406730572218'
@@ -38,8 +39,9 @@ source_tweets:
   - 'https://x.com/samuelbushii/status/2127043319444177382'
   - 'https://x.com/lucass0x/status/2127880900272652364'
   - 'https://x.com/nikosolenne/status/2128982192051147024'
-author: niko.
-author_handle: nikosolenne
+  - 'https://x.com/BenjaminUIX/status/2131997992727286221'
+author: BenjaminUIX
+author_handle: BenjaminUIX
 entry_type: tool
 company: Saurav
 classified_by: Importado del vault

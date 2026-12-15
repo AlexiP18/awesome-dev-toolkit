@@ -7,10 +7,16 @@ tags:
   - hackathon
   - openui
   - creditos
+  - monid
+  - premio
 status: to_try
 date_added: '2026-12-11'
 created_at: '2026-12-11T04:18:06.300Z'
+updated_at: '2026-12-15T04:24:45.053Z'
 source_tweet: 'https://x.com/openuidev/status/2131078998947958832'
+source_tweets:
+  - 'https://x.com/openuidev/status/2131078998947958832'
+  - 'https://x.com/openuidev/status/2132528544937107874'
 author: OpenUI
 author_handle: openuidev
 entry_type: job_remote

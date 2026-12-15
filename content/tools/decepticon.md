@@ -8,12 +8,18 @@ tags:
   - seguridad
   - agentes-ia
   - hacking
+  - pentesting
+  - langgraph
 status: to_try
 date_added: '2026-12-06'
 created_at: '2026-12-06T04:24:55.008Z'
+updated_at: '2026-12-15T04:24:39.459Z'
 source_tweet: 'https://x.com/RituWithAI/status/2129071291236073538'
-author: Rituraj
-author_handle: RituWithAI
+source_tweets:
+  - 'https://x.com/RituWithAI/status/2129071291236073538'
+  - 'https://x.com/so_ainsight/status/2132312130645090443'
+author: そう@『n8nの教科書』マイナビ出版 10/22発売
+author_handle: so_ainsight
 entry_type: tool
 company: Rituraj
 classified_by: Importado del vault

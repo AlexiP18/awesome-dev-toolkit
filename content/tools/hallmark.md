@@ -14,10 +14,11 @@ tags:
   - cursor
   - diseno-web
   - anti-ai-slop
+  - anti-slop
 status: to_try
 date_added: '2026-11-18'
 created_at: '2026-11-18T04:20:52.199Z'
-updated_at: '2026-12-06T04:24:51.282Z'
+updated_at: '2026-12-15T04:24:45.952Z'
 source_tweet: 'https://x.com/Sujay__Raj/status/2121544344138371119'
 source_tweets:
   - 'https://x.com/Sujay__Raj/status/2121544344138371119'
@@ -26,8 +27,9 @@ source_tweets:
   - 'https://x.com/lucass0x/status/2127880900272652364'
   - 'https://x.com/flxrnc/status/2127508040735957029'
   - 'https://x.com/nikosolenne/status/2128982192051147024'
-author: niko.
-author_handle: nikosolenne
+  - 'https://x.com/BenjaminUIX/status/2131997992727286221'
+author: BenjaminUIX
+author_handle: BenjaminUIX
 entry_type: tool
 company: Sujay.
 classified_by: Importado del vault

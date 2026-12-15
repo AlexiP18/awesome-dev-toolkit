@@ -30,7 +30,7 @@ stars: 102562
 status: to_try
 date_added: '2026-10-26'
 created_at: '2026-10-26T04:07:05.721Z'
-updated_at: '2026-12-06T04:24:51.107Z'
+updated_at: '2026-12-15T04:24:45.701Z'
 source_tweet: 'https://x.com/Fluyeporlaweb/status/1987654321098765432'
 source_tweets:
   - 'https://x.com/Fluyeporlaweb/status/1987654321098765432'
@@ -43,8 +43,9 @@ source_tweets:
   - 'https://x.com/lucass0x/status/2127880900272652364'
   - 'https://x.com/flxrnc/status/2127508040735957029'
   - 'https://x.com/nikosolenne/status/2128982192051147024'
-author: niko.
-author_handle: nikosolenne
+  - 'https://x.com/BenjaminUIX/status/2131997992727286221'
+author: BenjaminUIX
+author_handle: BenjaminUIX
 entry_type: tool
 company: Sujay.
 classified_by: Importado del vault

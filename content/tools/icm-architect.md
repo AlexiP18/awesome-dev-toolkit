@@ -2,18 +2,24 @@
 name: ICM Architect
 url: 'https://github.com/RinDig/icm-architect'
 category: Agentes & Protocolo MCP
-conjunto: recursos
+conjunto: consejos
 tags:
   - agent-skills
   - claude-code
   - arquitectura
   - workspace
+  - estructura-carpetas
+  - python
 status: to_try
 date_added: '2026-12-07'
 created_at: '2026-12-07T04:14:35.597Z'
+updated_at: '2026-12-15T04:24:39.179Z'
 source_tweet: 'https://x.com/trending_repos/status/2129548415017370035'
-author: Trending GitHub Repositories
-author_handle: trending_repos
+source_tweets:
+  - 'https://x.com/trending_repos/status/2129548415017370035'
+  - 'https://x.com/so_ainsight/status/2132312130645090443'
+author: そう@『n8nの教科書』マイナビ出版 10/22発売
+author_handle: so_ainsight
 entry_type: tool
 company: Trending GitHub Repositories
 classified_by: Importado del vault

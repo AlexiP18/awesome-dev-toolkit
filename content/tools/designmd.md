@@ -8,12 +8,19 @@ tags:
   - design-systems
   - agentes
   - especificacion
+  - design-md
+  - design-system
+  - agentes-ia
 status: to_try
 date_added: '2026-11-25'
 created_at: '2026-11-25T04:11:50.446Z'
+updated_at: '2026-12-15T04:24:46.030Z'
 source_tweet: 'https://x.com/seeconvm/status/2124956200450052431'
-author: seeco
-author_handle: seeconvm
+source_tweets:
+  - 'https://x.com/seeconvm/status/2124956200450052431'
+  - 'https://x.com/BenjaminUIX/status/2131997992727286221'
+author: BenjaminUIX
+author_handle: BenjaminUIX
 entry_type: tool
 company: seeco
 classified_by: Importado del vault

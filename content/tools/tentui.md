@@ -8,10 +8,15 @@ tags:
   - shadcn-ui
   - tailwind
   - animacion
+  - componentes
 status: to_try
 date_added: '2026-12-03'
 created_at: '2026-12-03T04:10:55.082Z'
+updated_at: '2026-12-15T04:24:39.997Z'
 source_tweet: 'https://x.com/csaba_kissi/status/2128031986149384582'
+source_tweets:
+  - 'https://x.com/csaba_kissi/status/2128031986149384582'
+  - 'https://x.com/csaba_kissi/status/2132387495719678191'
 author: Csaba Kissi
 author_handle: csaba_kissi
 entry_type: tool

@@ -1,18 +1,23 @@
 ---
 name: Lume
 url: 'https://github.com/lume/lume'
-category: 'Prompts, Art & Video'
+category: Frontend & UI
 conjunto: recursos
 tags:
   - 3d
   - webgl
   - html
+  - web-components
 status: to_try
 date_added: '2026-11-28'
 created_at: '2026-11-28T04:21:17.152Z'
+updated_at: '2026-12-15T04:24:42.266Z'
 source_tweet: 'https://x.com/WasimShips/status/2126356476700610837'
-author: Wasim
-author_handle: WasimShips
+source_tweets:
+  - 'https://x.com/WasimShips/status/2126356476700610837'
+  - 'https://x.com/maxinspo/status/2132094639792423271'
+author: Max
+author_handle: maxinspo
 entry_type: tool
 company: Wasim
 classified_by: Importado del vault

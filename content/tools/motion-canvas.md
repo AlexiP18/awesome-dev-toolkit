@@ -12,19 +12,21 @@ tags:
   - presentation
   - motion-graphics
   - animacion
+  - presentaciones
 stars: 19692
 status: to_try
 date_added: '2026-11-05'
 created_at: '2026-11-05T03:40:13.005Z'
-updated_at: '2026-12-01T04:23:08.295Z'
+updated_at: '2026-12-15T04:24:41.891Z'
 source_tweet: 'https://x.com/Lucy_love_AI/status/2110203192831303920'
 source_tweets:
   - 'https://x.com/Lucy_love_AI/status/2110203192831303920'
   - 'https://x.com/0xnicc0/status/2125567907522379841'
   - 'https://x.com/WasimShips/status/2126356476700610837'
   - 'https://x.com/brunosolenne/status/2127108234292912266'
-author: Bruno.
-author_handle: brunosolenne
+  - 'https://x.com/maxinspo/status/2132094639792423271'
+author: Max
+author_handle: maxinspo
 entry_type: tool
 company: Motion Canvas
 classified_by: Importado del vault

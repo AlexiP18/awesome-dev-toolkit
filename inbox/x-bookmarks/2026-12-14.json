@@ -1,0 +1,2659 @@
+[
+  {
+    "tweet_id": "2132477953078690049",
+    "text": "Here's the repo → https://t.co/FM8Ut3VcN9\n\nBig shoutout to @racem_m3lm for making this free and open-source.\n\nA ★ goes a long way!",
+    "author_name": "Charly Wargnier",
+    "author_handle": "DataChaz",
+    "created_at": "2026-12-14T14:08:58.000Z",
+    "urls": [
+      "https://github.com/BaaRai/ARTEX"
+    ],
+    "note_tweet": null,
+    "items": [
+      {
+        "name": "ARTEX",
+        "url": "https://github.com/BaaRai/ARTEX",
+        "website_url": null,
+        "category": "Agentes & Protocolo MCP",
+        "conjunto": "recursos",
+        "tags": [
+          "pentesting",
+          "agentes-ia",
+          "seguridad",
+          "go",
+          "self-hosted"
+        ],
+        "summary": "Sistema autónomo de pruebas de penetración con IA, autoalojable y agnóstico de modelo; continuación comunitaria de ARTEX escrita en Go.",
+        "highlights": [
+          "Hallazgos respaldados con evidencias",
+          "Self-hosted y compatible con distintos modelos",
+          "Licencia AGPL-3.0"
+        ],
+        "entry_type": "tool"
+      }
+    ]
+  },
+  {
+    "tweet_id": "2132485573973864890",
+    "text": "Google just dropped nano-banana-parallax, an agent skill that builds 4K scroll-driven 2.5D storytelling websites from scratch.\n\nIt splits scenes into 3 depth planes using Nano Banana 3's native RGBA transparency and runs automated Playwright contrast QA.\n\nGrab it here: https://t.co/b3G08vfrqZ",
+    "author_name": "Saadh",
+    "author_handle": "SaadhJawwadh",
+    "created_at": "2026-12-14T14:39:15.000Z",
+    "urls": [
+      "https://github.com/google-gemini/demolab/tree/main/skills/nano-banana-parallax"
+    ],
+    "note_tweet": null,
+    "items": [
+      {
+        "name": "nano-banana-parallax",
+        "url": "https://github.com/google-gemini/demolab/tree/main/skills/nano-banana-parallax",
+        "website_url": null,
+        "category": "Frontend & UI",
+        "conjunto": "recursos",
+        "tags": [
+          "agent-skills",
+          "parallax",
+          "scroll",
+          "nano-banana",
+          "playwright"
+        ],
+        "summary": "Agent skill de Google que construye webs narrativas 2.5D en 4K guiadas por scroll, separando cada escena en planos de profundidad.",
+        "highlights": [
+          "Divide escenas en 3 planos de profundidad con la transparencia RGBA nativa de Nano Banana 3",
+          "QA automático de contraste con Playwright",
+          "Publicada en el repo demolab de google-gemini"
+        ],
+        "entry_type": "tool"
+      }
+    ]
+  },
+  {
+    "tweet_id": "2132348196646945058",
+    "text": "3 WAYS TO GET GPT-6.3 ASTRA FOR FREE 🚨\n\ngo to:\n~ https://t.co/pURw4aJLdi: \n\n1 month ChatGPT Plus for free (eligibility applies)\n\n~ https://t.co/eZagSdGFvO: \n\n6 month ChatGPT Pro for free (OSS devs)\n\n~ https://t.co/yoLqDuJcCC: \n\n1 month ChatGPT Business for free, 5 seats (non-EU)\n\nbookmark and claim it now🔖",
+    "author_name": "Ziggy🗻",
+    "author_handle": "0xZiggy_eth",
+    "created_at": "2026-12-14T05:33:21.000Z",
+    "urls": [
+      "http://chatgpt.com/?promo_campaign=plus-1-month-free#pricing",
+      "http://openai.com/form/codex-for-oss",
+      "http://chatgpt.com/?promo_campaign=team-1-month-free#pricing"
+    ],
+    "note_tweet": null,
+    "items": [
+      {
+        "name": "ChatGPT Plus: 1 mes gratis",
+        "url": "http://chatgpt.com/?promo_campaign=plus-1-month-free#pricing",
+        "website_url": null,
+        "category": "AI & Machine Learning",
+        "conjunto": "producto",
+        "tags": [
+          "chatgpt",
+          "openai",
+          "promo",
+          "llm"
+        ],
+        "summary": "Promoción de OpenAI que da un mes de ChatGPT Plus gratis a cuentas elegibles.",
+        "highlights": [
+          "Campaña plus-1-month-free",
+          "Sujeta a elegibilidad de la cuenta"
+        ],
+        "entry_type": "product_showcase",
+        "company": "OpenAI"
+      },
+      {
+        "name": "Codex for OSS (ChatGPT Pro para mantenedores)",
+        "url": "http://openai.com/form/codex-for-oss",
+        "website_url": null,
+        "category": "Agentes & Protocolo MCP",
+        "conjunto": "producto",
+        "tags": [
+          "codex",
+          "openai",
+          "open-source",
+          "promo"
+        ],
+        "summary": "Formulario de OpenAI para desarrolladores de proyectos open source que da 6 meses de ChatGPT Pro con Codex.",
+        "highlights": [
+          "6 meses de ChatGPT Pro según el tuit",
+          "Dirigido a desarrolladores OSS, se solicita por formulario"
+        ],
+        "entry_type": "product_showcase",
+        "company": "OpenAI"
+      },
+      {
+        "name": "ChatGPT Business: 1 mes gratis (5 asientos)",
+        "url": "http://chatgpt.com/?promo_campaign=team-1-month-free#pricing",
+        "website_url": null,
+        "category": "AI & Machine Learning",
+        "conjunto": "producto",
+        "tags": [
+          "chatgpt",
+          "openai",
+          "promo",
+          "equipos"
+        ],
+        "summary": "Promoción de un mes gratis de ChatGPT Business con hasta 5 asientos.",
+        "highlights": [
+          "Campaña team-1-month-free",
+          "Según el tuit, no disponible en la UE"
+        ],
+        "entry_type": "product_showcase",
+        "company": "OpenAI"
+      }
+    ]
+  },
+  {
+    "tweet_id": "2132312130645090443",
+    "text": "今週GitHubで急上昇したAIリポジトリ10選：\n\n1. orca\n手持ちのClaude CodeやCodexのアカウントで、複数のAIエージェントに作業を振り分けて並行で任せられる。SlackやGitHubから指示でき、結果をまとめて確認できる。\nhttps://t.co/RgSxPjJEFm\n\n2. Strata\n大きなAIモデルを、手元のWindows・Mac・LinuxのPCで動かせる。アカウント登録なしで、グラフィックボードに合わせワンクリックで導入できる。\nhttps://t.co/bsk8UCD1mr\n\n3. icm-architect\nやりたい作業や課題を、AIが迷わず進められるフォルダ構成に設計してくれるスキル（追加機能）。散らかった既存フォルダの組み直しにも使える。\nhttps://t.co/tRgHkPkcoL\n\n4. awesome-design-md\n有名ブランドのデザインを分析した設計メモ集。プロジェクトに置いてAIに指示するだけで、統一感のある画面が仕上がる。\nhttps://t.co/9nnHFlEqXS\n\n5. hindsight\nAIエージェントに、使うほど賢くなる長期記憶を持たせられる。過去のやりとりを覚えるだけでなく、情報を整理し判断の土台を育てる。\nhttps://t.co/Ujkhl8kuZa\n\n6. Decepticon\n攻撃者の視点で自社システムの弱点を洗い出す、自律型のセキュリティ検証ツール（レッドチーム）。許可を得た対象にだけ使う前提で設計。\nhttps://t.co/PlGhykWwfs\n\n7. LangBot\nDiscord・Slack・LINE・TelegramなどのチャットアプリにAIを組み込めるプラットフォーム。ワークフローや社内文書での自動応答、拡張機能にも対応。\nhttps://t.co/aafWfZcVOV\n\n8. Infisical\nAPIキーやパスワードといった秘密情報を一元管理するオープンソースの基盤。証明書やアクセス権も扱え、AIエージェントに鍵を直接渡さず連携できる。\nhttps://t.co/V4Pm1GvP9l\n\n9. sellbird\n自分のClaudeやChatGPTのプランで動く営業ツール。見込み客を探して連絡先を確認し、面識のない相手への営業メール（コールドメール）を下書き。送信は自分が承認してから。\nhttps://t.co/gjpY1LTVgk\n\n10. OpenCLI\nClaude CodeやCursorがどんなサイトも操作できるようにするツール。ログイン済みのChromeを使い、100以上のサイトに専用コマンドを用意。\nhttps://t.co/dsNdTQgs9R\n\n10件の詳細はリプ欄へ👇",
+    "author_name": "そう@『n8nの教科書』マイナビ出版 10/22発売",
+    "author_handle": "so_ainsight",
+    "created_at": "2026-12-14T03:10:03.000Z",
+    "urls": [
+      "https://github.com/stablyai/orca",
+      "https://github.com/Niko1221/Strata",
+      "https://github.com/RinDig/icm-architect",
+      "https://github.com/VoltAgent/awesome-design-md",
+      "https://github.com/hindsightai/hindsight",
+      "https://github.com/BitterSecurity/Decepticon",
+      "https://github.com/langbot-app/LangBot",
+      "https://github.com/Infisical/infisical",
+      "https://github.com/ethanplusai/sellbird",
+      "https://github.com/jackwener/OpenCLI"
+    ],
+    "note_tweet": null,
+    "items": [
+      {
+        "name": "Orca",
+        "url": "https://github.com/stablyai/orca",
+        "website_url": null,
+        "category": "Agentes & Protocolo MCP",
+        "conjunto": "recursos",
+        "tags": [
+          "agentes-ia",
+          "claude-code",
+          "codex",
+          "orquestacion",
+          "typescript"
+        ],
+        "summary": "Orquestador que reparte trabajo entre varios agentes de IA en paralelo usando tus propias cuentas de Claude Code o Codex.",
+        "highlights": [
+          "Recibe tareas desde Slack o GitHub",
+          "Revisión centralizada de los resultados",
+          "Escritorio, móvil y runtime remoto"
+        ],
+        "entry_type": "tool"
+      },
+      {
+        "name": "Strata",
+        "url": "https://github.com/Niko1221/Strata",
+        "website_url": null,
+        "category": "AI & Machine Learning",
+        "conjunto": "recursos",
+        "tags": [
+          "llm-local",
+          "inferencia",
+          "cpp",
+          "gpu"
+        ],
+        "summary": "Motor de inferencia para correr modelos grandes en PCs de consumo con Windows, Mac o Linux, sin registro.",
+        "highlights": [
+          "Instalación en un clic adaptada a la GPU",
+          "Soporta hardware Intel, AMD, Nvidia y Apple"
+        ],
+        "entry_type": "tool"
+      },
+      {
+        "name": "icm-architect",
+        "url": "https://github.com/RinDig/icm-architect",
+        "website_url": null,
+        "category": "Agentes & Protocolo MCP",
+        "conjunto": "consejos",
+        "tags": [
+          "agent-skills",
+          "estructura-carpetas",
+          "workspace",
+          "python"
+        ],
+        "summary": "Skill de agente que diseña una tarea o problema como estructura de carpetas (workspace ICM) que la IA pueda seguir sin perderse.",
+        "highlights": [
+          "Convierte un proceso o idea en una arquitectura de carpetas para agentes",
+          "También reorganiza carpetas existentes desordenadas"
+        ],
+        "entry_type": "tool"
+      },
+      {
+        "name": "awesome-design-md",
+        "url": "https://github.com/VoltAgent/awesome-design-md",
+        "website_url": null,
+        "category": "Frontend & UI",
+        "conjunto": "inspiracion",
+        "tags": [
+          "design-md",
+          "design-system",
+          "agentes-ia",
+          "diseno"
+        ],
+        "summary": "Colección de archivos DESIGN.md que analizan los design systems de marcas conocidas, para que un agente genere UI coherente.",
+        "highlights": [
+          "Se deja el DESIGN.md en el proyecto y se le pide la UI al agente",
+          "Basado en el análisis de marcas populares"
+        ],
+        "entry_type": "tool"
+      },
+      {
+        "name": "Hindsight",
+        "url": "https://github.com/hindsightai/hindsight",
+        "website_url": null,
+        "category": "Agentes & Protocolo MCP",
+        "conjunto": "recursos",
+        "tags": [
+          "memoria",
+          "agentes-ia",
+          "python",
+          "contexto"
+        ],
+        "summary": "Memoria a largo plazo para agentes de IA que mejora con el uso, organizando la información y no solo guardando conversaciones.",
+        "highlights": [
+          "Recuerda interacciones pasadas y las estructura",
+          "Construye una base para que el agente tome decisiones"
+        ],
+        "entry_type": "tool"
+      },
+      {
+        "name": "Decepticon",
+        "url": "https://github.com/BitterSecurity/Decepticon",
+        "website_url": null,
+        "category": "Agentes & Protocolo MCP",
+        "conjunto": "recursos",
+        "tags": [
+          "red-team",
+          "pentesting",
+          "seguridad",
+          "agentes-ia",
+          "langgraph"
+        ],
+        "summary": "Agente autónomo de red team que busca debilidades de un sistema desde la perspectiva del atacante.",
+        "highlights": [
+          "Pensado solo para objetivos con autorización",
+          "Basado en LangChain/LangGraph"
+        ],
+        "entry_type": "tool"
+      },
+      {
+        "name": "LangBot",
+        "url": "https://github.com/langbot-app/LangBot",
+        "website_url": null,
+        "category": "Agentes & Protocolo MCP",
+        "conjunto": "recursos",
+        "tags": [
+          "chatbots",
+          "discord",
+          "slack",
+          "telegram",
+          "python"
+        ],
+        "summary": "Plataforma para integrar IA en apps de chat como Discord, Slack, LINE o Telegram, con flujos, base de conocimiento y plugins.",
+        "highlights": [
+          "Respuestas automáticas con workflows y documentos internos",
+          "Sistema de plugins y múltiples proveedores de LLM"
+        ],
+        "entry_type": "tool"
+      },
+      {
+        "name": "Infisical",
+        "url": "https://github.com/Infisical/infisical",
+        "website_url": null,
+        "category": "DevOps & Cloud",
+        "conjunto": "recursos",
+        "tags": [
+          "secretos",
+          "seguridad",
+          "devsecops",
+          "typescript"
+        ],
+        "summary": "Plataforma open source para gestionar de forma centralizada secretos, API keys, certificados y accesos.",
+        "highlights": [
+          "Gestiona certificados y permisos además de secretos",
+          "Permite conectar agentes de IA sin entregarles las claves directamente"
+        ],
+        "entry_type": "tool"
+      },
+      {
+        "name": "Sellbird",
+        "url": "https://github.com/ethanplusai/sellbird",
+        "website_url": null,
+        "category": "Agentes & Protocolo MCP",
+        "conjunto": "recursos",
+        "tags": [
+          "ventas",
+          "cold-email",
+          "agentes-ia",
+          "claude",
+          "python"
+        ],
+        "summary": "Herramienta de prospección comercial que corre sobre tu plan de Claude o ChatGPT: busca leads, verifica contactos y redacta cold emails.",
+        "highlights": [
+          "Busca empresas y decisores y verifica emails",
+          "El envío requiere tu aprobación"
+        ],
+        "entry_type": "tool"
+      },
+      {
+        "name": "OpenCLI",
+        "url": "https://github.com/jackwener/OpenCLI",
+        "website_url": null,
+        "category": "Agentes & Protocolo MCP",
+        "conjunto": "recursos",
+        "tags": [
+          "automatizacion-navegador",
+          "claude-code",
+          "cursor",
+          "chrome",
+          "mcp"
+        ],
+        "summary": "Herramienta que permite a Claude Code o Cursor operar cualquier sitio web usando tu Chrome con sesión iniciada.",
+        "highlights": [
+          "Más de 100 sitios con comandos dedicados según el tuit",
+          "Reutiliza la sesión de Chrome ya iniciada"
+        ],
+        "entry_type": "tool"
+      }
+    ]
+  },
+  {
+    "tweet_id": "2132134451295482068",
+    "text": "ESTO ES ORO PARA LOS FILMMAKERS DE IA\n\nalguien acaba de subir a GitHub 137 movimientos de cámara cinematográficos para Seedance 2.5.\n\ncada movimiento viene con su referencia visual y un prompt listo para usar.\n\nhay gente que literalmente vendería esto como curso de pago.\n\nson 1.000 $ de contenido tirados en GitHub gratis.\n\ndeja de jugártela con tus créditos de vídeo.\n\nguárdate esto para tu próxima peli con IA.\n\nos dejo el repo abajo.",
+    "author_name": "liam.",
+    "author_handle": "liambraus",
+    "created_at": "2026-12-13T15:24:00.000Z",
+    "urls": [
+      "https://x.com/liambraus/status/2132134451295482068/video/1"
+    ],
+    "note_tweet": null,
+    "items": [
+      {
+        "name": "137 movimientos de cámara para Seedance 2.5",
+        "url": "https://x.com/liambraus/status/2132134451295482068",
+        "website_url": null,
+        "category": "Prompts, Art & Video",
+        "conjunto": "recursos",
+        "tags": [
+          "seedance",
+          "prompts-video",
+          "camara",
+          "video-ia",
+          "revisar"
+        ],
+        "summary": "Requiere revisión manual: el tuit no incluye la URL del repo (dice que lo deja abajo, en la respuesta). Repositorio de GitHub con 137 movimientos de cámara cinematográficos para Seedance 2.5.",
+        "highlights": [
+          "Cada movimiento trae referencia visual y prompt listo para usar",
+          "Pensado para filmmakers que generan video con IA"
+        ],
+        "entry_type": "tool"
+      }
+    ]
+  },
+  {
+    "tweet_id": "2132385142127702051",
+    "text": "free gpt 6.3 astra for a whole month 👀\n\nup to 5 seats, normally ~$125\n\nwhat you get:\n\n> full chatgpt business workspace\n> up to 5 standard seats\n> latest models\n> higher limits than personal plans\n\nhow to claim:\n\n1. use a new or eligible account\n2. https://t.co/diVrSxIXYm\n3. pick business plan, up to 5 seats\n4. make sure checkout shows $0 due today\n5. add a card to activate (no charge now)\n\nheads up:\n> cancel auto-renew before the month ends or you get charged\n> not every account sees the offer\n\nfree business features for a month, go grab it asap and save in.",
+    "author_name": "Vicky",
+    "author_handle": "vicki_ranking",
+    "created_at": "2026-12-14T08:00:10.000Z",
+    "urls": [
+      "https://chatgpt.com/?promo_campaign=team-1-month-free&mweb_fallback=1#pricing"
+    ],
+    "note_tweet": null,
+    "items": [
+      {
+        "name": "ChatGPT Business: 1 mes gratis (5 asientos)",
+        "url": "https://chatgpt.com/?promo_campaign=team-1-month-free&mweb_fallback=1#pricing",
+        "website_url": null,
+        "category": "AI & Machine Learning",
+        "conjunto": "producto",
+        "tags": [
+          "chatgpt",
+          "openai",
+          "promo",
+          "equipos"
+        ],
+        "summary": "Promoción de un mes gratis de ChatGPT Business con hasta 5 asientos estándar (normalmente unos 125 USD).",
+        "highlights": [
+          "Elegir plan Business y comprobar que el checkout marque $0",
+          "Pide tarjeta: cancelar la renovación antes de fin de mes",
+          "No todas las cuentas ven la oferta"
+        ],
+        "entry_type": "product_showcase",
+        "company": "OpenAI"
+      }
+    ]
+  },
+  {
+    "tweet_id": "2132364015145820654",
+    "text": "Source 🔗: github. com/LewisOrton/tailremote",
+    "author_name": "Ram Maheshwari",
+    "author_handle": "rammcodes",
+    "created_at": "2026-12-14T06:36:13.000Z",
+    "urls": [],
+    "note_tweet": null,
+    "items": [
+      {
+        "name": "TailRemote",
+        "url": "https://github.com/LewisOrton/tailremote",
+        "website_url": null,
+        "category": "Productivity & Tools",
+        "conjunto": "recursos",
+        "tags": [
+          "escritorio-remoto",
+          "tailscale",
+          "baja-latencia",
+          "c"
+        ],
+        "summary": "Escritorio remoto de baja latencia con un host nativo de ~0,5 MB para macOS, Windows y Omarchy, sobre Tailscale o LAN.",
+        "highlights": [
+          "Host nativo muy ligero escrito en C",
+          "Funciona sobre Tailscale y red local"
+        ],
+        "entry_type": "tool"
+      }
+    ]
+  },
+  {
+    "tweet_id": "2132387495719678191",
+    "text": "https://t.co/H2Wn9b77nH - 39 free animated React components\n\nhttps://t.co/OrzJYQGUEk - Makes coding agents write less\n\nhttps://t.co/9dRFUpTC2w - Run AI agent teams locally, open-source\n\nhttps://t.co/5g7JXxRgzz - Animation skills for coding agents\n\nhttps://t.co/lpBQVvnTPb - 163 free curated design inspiration sites",
+    "author_name": "Csaba Kissi",
+    "author_handle": "csaba_kissi",
+    "created_at": "2026-12-14T08:09:31.000Z",
+    "urls": [
+      "http://tentui.com",
+      "http://github.com/DietrichGebert/ponytail",
+      "http://openbot.run",
+      "http://github.com/emilkowalski/skills",
+      "http://inspirectory.com"
+    ],
+    "note_tweet": null,
+    "items": [
+      {
+        "name": "TentUI",
+        "url": "http://tentui.com",
+        "website_url": null,
+        "category": "Frontend & UI",
+        "conjunto": "recursos",
+        "tags": [
+          "react",
+          "componentes",
+          "animacion"
+        ],
+        "summary": "Colección de 39 componentes React animados gratuitos.",
+        "highlights": [
+          "39 componentes animados",
+          "Para React"
+        ],
+        "entry_type": "tool"
+      },
+      {
+        "name": "Ponytail",
+        "url": "http://github.com/DietrichGebert/ponytail",
+        "website_url": null,
+        "category": "Agentes & Protocolo MCP",
+        "conjunto": "consejos",
+        "tags": [
+          "agent-skills",
+          "claude-code",
+          "yagni",
+          "codigo-minimo"
+        ],
+        "summary": "Skill para agentes de código que les hace escribir menos código, siguiendo el principio de que el mejor código es el que no se escribe.",
+        "highlights": [
+          "Reduce el código innecesario generado por el agente",
+          "Plugin para Claude Code y reglas para Cursor"
+        ],
+        "entry_type": "tool"
+      },
+      {
+        "name": "OpenBot",
+        "url": "http://openbot.run",
+        "website_url": null,
+        "category": "Agentes & Protocolo MCP",
+        "conjunto": "recursos",
+        "tags": [
+          "agentes-ia",
+          "multiagente",
+          "local",
+          "open-source"
+        ],
+        "summary": "Herramienta open source para ejecutar equipos de agentes de IA en local.",
+        "highlights": [
+          "Equipos de agentes en tu propia máquina",
+          "Open source según el tuit"
+        ],
+        "entry_type": "tool"
+      },
+      {
+        "name": "Emil Kowalski Skills",
+        "url": "http://github.com/emilkowalski/skills",
+        "website_url": null,
+        "category": "Frontend & UI",
+        "conjunto": "recursos",
+        "tags": [
+          "agent-skills",
+          "animacion",
+          "design-engineering",
+          "claude-code"
+        ],
+        "summary": "Skills de animación y design engineering de Emil Kowalski para agentes de código.",
+        "highlights": [
+          "Enseñan a los agentes a animar interfaces",
+          "Para diseñadores e ingenieros"
+        ],
+        "entry_type": "tool"
+      },
+      {
+        "name": "Inspirectory",
+        "url": "http://inspirectory.com",
+        "website_url": null,
+        "category": "Frontend & UI",
+        "conjunto": "inspiracion",
+        "tags": [
+          "diseno",
+          "inspiracion",
+          "directorio"
+        ],
+        "summary": "Directorio curado de 163 sitios gratuitos de inspiración de diseño.",
+        "highlights": [
+          "163 sitios de inspiración",
+          "Curado y gratuito"
+        ],
+        "entry_type": "tool"
+      }
+    ]
+  },
+  {
+    "tweet_id": "2132507502763798946",
+    "text": "9 anti-slop UI libraries (Part 3) ↓\n\n→ Spell UI — https://t.co/xAgjKnCaXo\n→ Craftwork — https://t.co/lHXOT0haBL\n→ Aceternity UI — https://t.co/lyfUdz0lWQ\n→ 8bitcn — https://t.co/4SG253NTt8\n→ Cult UI — https://t.co/5RhSiB0QBH\n→ Smooth UI — https://t.co/ZJz0nSJkYc\n→ Planes — https://t.co/IOpLXRlNXO\n→ Magic UI — https://t.co/Re1q6vw0kx\n→ Park UI — https://t.co/FpC1WyjhmQ\n\nAdvent today: 45% off Pro Lifetime ($247 once, code ADVENTLIFE45)\n↳ https://t.co/bAks6Ifzqh",
+    "author_name": "Craftwork",
+    "author_handle": "craftworkdesign",
+    "created_at": "2026-12-14T16:06:23.000Z",
+    "urls": [
+      "http://spell.sh",
+      "http://craftwork.design/components",
+      "http://ui.aceternity.com",
+      "http://8bitcn.com",
+      "http://cult-ui.com",
+      "http://smoothui.dev",
+      "http://useplanes.com",
+      "http://magicui.design",
+      "http://park-ui.com",
+      "http://craftwork.design/advent"
+    ],
+    "note_tweet": null,
+    "items": [
+      {
+        "name": "Spell UI",
+        "url": "http://spell.sh",
+        "website_url": null,
+        "category": "Frontend & UI",
+        "conjunto": "recursos",
+        "tags": [
+          "ui",
+          "componentes",
+          "anti-slop"
+        ],
+        "summary": "Librería de componentes UI con estética cuidada, alejada del aspecto genérico de la IA.",
+        "highlights": [
+          "Listada entre 9 librerías anti-slop",
+          "Componentes listos para copiar"
+        ],
+        "entry_type": "tool"
+      },
+      {
+        "name": "Craftwork Components",
+        "url": "http://craftwork.design/components",
+        "website_url": null,
+        "category": "Frontend & UI",
+        "conjunto": "producto",
+        "tags": [
+          "ui",
+          "componentes",
+          "diseno"
+        ],
+        "summary": "Catálogo de componentes UI de Craftwork con plan Pro de pago.",
+        "highlights": [
+          "Oferta Advent: 45% en Pro Lifetime (247 USD) con el código ADVENTLIFE45",
+          "Oferta publicada en craftwork.design/advent"
+        ],
+        "entry_type": "product_showcase",
+        "company": "Craftwork"
+      },
+      {
+        "name": "Aceternity UI",
+        "url": "http://ui.aceternity.com",
+        "website_url": null,
+        "category": "Frontend & UI",
+        "conjunto": "recursos",
+        "tags": [
+          "react",
+          "tailwind",
+          "componentes",
+          "animacion"
+        ],
+        "summary": "Componentes React con Tailwind y animaciones para landings y webs de producto.",
+        "highlights": [
+          "Efectos animados para copiar y pegar",
+          "Listada entre 9 librerías anti-slop"
+        ],
+        "entry_type": "tool"
+      },
+      {
+        "name": "8bitcn",
+        "url": "http://8bitcn.com",
+        "website_url": null,
+        "category": "Frontend & UI",
+        "conjunto": "recursos",
+        "tags": [
+          "componentes",
+          "pixel-art",
+          "retro",
+          "ui"
+        ],
+        "summary": "Librería de componentes UI con estética retro de 8 bits.",
+        "highlights": [
+          "Estilo pixel/8-bit",
+          "Listada entre 9 librerías anti-slop"
+        ],
+        "entry_type": "tool"
+      },
+      {
+        "name": "Cult UI",
+        "url": "http://cult-ui.com",
+        "website_url": null,
+        "category": "Frontend & UI",
+        "conjunto": "recursos",
+        "tags": [
+          "react",
+          "componentes",
+          "ui"
+        ],
+        "summary": "Librería de componentes UI para React.",
+        "highlights": [
+          "Componentes listos para copiar",
+          "Listada entre 9 librerías anti-slop"
+        ],
+        "entry_type": "tool"
+      },
+      {
+        "name": "Smooth UI",
+        "url": "http://smoothui.dev",
+        "website_url": null,
+        "category": "Frontend & UI",
+        "conjunto": "recursos",
+        "tags": [
+          "componentes",
+          "animacion",
+          "ui"
+        ],
+        "summary": "Librería de componentes UI con animaciones suaves.",
+        "highlights": [
+          "Énfasis en microinteracciones",
+          "Listada entre 9 librerías anti-slop"
+        ],
+        "entry_type": "tool"
+      },
+      {
+        "name": "Planes",
+        "url": "http://useplanes.com",
+        "website_url": null,
+        "category": "Frontend & UI",
+        "conjunto": "recursos",
+        "tags": [
+          "ui",
+          "componentes"
+        ],
+        "summary": "Librería de componentes UI listada por Craftwork entre las 'anti-slop' (parte 3).",
+        "highlights": [
+          "Listada entre 9 librerías anti-slop",
+          "Sin más detalle en el tuit"
+        ],
+        "entry_type": "tool"
+      },
+      {
+        "name": "Magic UI",
+        "url": "http://magicui.design",
+        "website_url": null,
+        "category": "Frontend & UI",
+        "conjunto": "recursos",
+        "tags": [
+          "react",
+          "tailwind",
+          "componentes",
+          "animacion"
+        ],
+        "summary": "Librería de componentes animados para design engineers, para copiar y pegar.",
+        "highlights": [
+          "Efectos y componentes animados",
+          "Listada entre 9 librerías anti-slop"
+        ],
+        "entry_type": "tool"
+      },
+      {
+        "name": "Park UI",
+        "url": "http://park-ui.com",
+        "website_url": null,
+        "category": "Frontend & UI",
+        "conjunto": "recursos",
+        "tags": [
+          "componentes",
+          "design-system",
+          "ui"
+        ],
+        "summary": "Librería de componentes UI listada entre las 'anti-slop'.",
+        "highlights": [
+          "Componentes con estilo propio",
+          "Listada entre 9 librerías anti-slop"
+        ],
+        "entry_type": "tool"
+      }
+    ]
+  },
+  {
+    "tweet_id": "2132465225320243200",
+    "text": "Se você faz canal dark e ainda paga gerador de vídeo, olha o que subiu no GitHub essa semana.\n\nSão três skills de agente que montam vídeo com CÓDIGO.\n\n> explainer-video: recria o estilo de mais de 100 canais virais de animação (Vox, Kurzgesagt, Fern, 3Blue1Brown) em Three.js e Canvas. O custo de vídeo gerado por IA é zero, segundo o repo.\nhttps://t.co/ZbIwqM33O5\n\n> banana3-25d-parallax: uma imagem plana do Nano Banana 3 vira cena parallax 2.5D a 60fps, sem aquela deformação de vídeo gerado.\nhttps://t.co/3KFc9Wj5jm\n\n> GPT-code-video-skills: junta 662 skills open source de vídeo em código.\nhttps://t.co/6U4BZFH9mo\n\nO pulo do gato tá na terceira: você dá um vídeo de um canal que já funciona e ela devolve o prompt pra recriar.\n\nAs três são MIT, foram criadas entre 6 e 12 de dezembro e juntas ganharam mais de 2 mil estrelas em 7 dias, segundo o Upstar.\n\nQual canal você tentaria recriar primeiro com isso?",
+    "author_name": "Marcelo | Dev & IA",
+    "author_handle": "MarceloDevBR",
+    "created_at": "2026-12-14T13:18:23.000Z",
+    "urls": [
+      "https://github.com/doorlessai/explainer-video",
+      "https://github.com/maobao-ai/banana3-25d-parallax",
+      "https://github.com/zhenbai123/GPT-code-video-skills"
+    ],
+    "note_tweet": null,
+    "items": [
+      {
+        "name": "explainer-video",
+        "url": "https://github.com/doorlessai/explainer-video",
+        "website_url": null,
+        "category": "Prompts, Art & Video",
+        "conjunto": "recursos",
+        "tags": [
+          "agent-skills",
+          "threejs",
+          "canvas",
+          "video",
+          "animacion"
+        ],
+        "summary": "Skill de agente que recrea el estilo de más de 100 canales virales de animación (Vox, Kurzgesagt, 3Blue1Brown) con Three.js y Canvas.",
+        "highlights": [
+          "Video generado por código, sin coste de video IA según el repo",
+          "Licencia MIT"
+        ],
+        "entry_type": "tool"
+      },
+      {
+        "name": "banana3-25d-parallax",
+        "url": "https://github.com/maobao-ai/banana3-25d-parallax",
+        "website_url": null,
+        "category": "Prompts, Art & Video",
+        "conjunto": "recursos",
+        "tags": [
+          "agent-skills",
+          "parallax",
+          "nano-banana",
+          "video"
+        ],
+        "summary": "Skill que convierte una imagen plana de Nano Banana 3 en una escena parallax 2.5D a 60 fps sin deformaciones.",
+        "highlights": [
+          "Descomposición en capas RGBA",
+          "Salida a 60 fps",
+          "Licencia MIT"
+        ],
+        "entry_type": "tool"
+      },
+      {
+        "name": "GPT-code-video-skills",
+        "url": "https://github.com/zhenbai123/GPT-code-video-skills",
+        "website_url": null,
+        "category": "Prompts, Art & Video",
+        "conjunto": "recursos",
+        "tags": [
+          "agent-skills",
+          "video",
+          "prompts-video",
+          "ingenieria-inversa"
+        ],
+        "summary": "Paquete que reúne 662 skills open source de video generado por código y deduce el prompt para recrear un video existente.",
+        "highlights": [
+          "662 skills de video por código",
+          "Reverse-prompt a partir de un video de referencia",
+          "Licencia MIT"
+        ],
+        "entry_type": "tool"
+      }
+    ]
+  },
+  {
+    "tweet_id": "2132488271817241044",
+    "text": "🚨 𝗚𝗢𝗢𝗚𝗟𝗘 𝗣𝗢𝗠𝗘𝗟𝗟𝗜 is now live inside Gemini!\n\nUpload a raw product photo + tag @Google Pomelli for 4 studio shots:\n• Studio Neutral &amp; Lifestyle\n• Model Try-On &amp; Flat Lay\n• 1:1, 4:5, 9:16 &amp; 16:9\n\nAI photoshoot startups are cooked 🔥 https://t.co/WpzS6Mz1Av",
+    "author_name": "Prakhar Aggarwal",
+    "author_handle": "itsprakhar_",
+    "created_at": "2026-12-14T14:49:58.000Z",
+    "urls": [
+      "https://x.com/itsprakhar_/status/2132488271817241044/photo/1"
+    ],
+    "note_tweet": null,
+    "items": [
+      {
+        "name": "Google Pomelli en Gemini",
+        "url": "https://x.com/itsprakhar_/status/2132488271817241044",
+        "website_url": null,
+        "category": "Prompts, Art & Video",
+        "conjunto": "producto",
+        "tags": [
+          "gemini",
+          "fotografia-producto",
+          "generacion-imagenes",
+          "google",
+          "revisar"
+        ],
+        "summary": "Requiere revisión manual: el tuit no trae enlace oficial. Pomelli, dentro de Gemini, genera 4 fotos de estudio a partir de una foto cruda de producto.",
+        "highlights": [
+          "Estilos Studio Neutral, Lifestyle, Model Try-On y Flat Lay",
+          "Formatos 1:1, 4:5, 9:16 y 16:9",
+          "Se usa etiquetando @Google Pomelli en Gemini"
+        ],
+        "entry_type": "product_showcase",
+        "company": "Google"
+      }
+    ]
+  },
+  {
+    "tweet_id": "2132094639792423271",
+    "text": "Static UI is dead. Feed your agent these 14 repos:\n\n1. https://t.co/hf7pgxU6Rn\n2. https://t.co/1338MPPW5D\n3. https://t.co/0l9j13VXUh\n4. https://t.co/3hbrK367aR\n5. https://t.co/jULU58vAun\n6. https://t.co/r15thef4iz\n7. https://t.co/mInqobqpx6\n8. https://t.co/xlaW6Cxwi5\n9. https://t.co/PWEQuyoL8T\n10. https://t.co/TJbrTPmPYh\n11. https://t.co/k1dHydfzCQ\n12. https://t.co/VCCxVg3X6U\n13. https://t.co/qaNvJ4WB82\n14. https://t.co/jXHe1tFrhv",
+    "author_name": "Max",
+    "author_handle": "maxinspo",
+    "created_at": "2026-12-13T12:45:49.000Z",
+    "urls": [
+      "https://github.com/flohoeller/affectui",
+      "https://github.com/motiondivision/motion",
+      "https://github.com/juliangarnier/anime",
+      "https://github.com/remotion-dev/skills",
+      "https://github.com/airbnb/lottie-web",
+      "https://github.com/ManimCommunity/manim",
+      "https://github.com/motion-canvas/motion-canvas",
+      "https://github.com/konvajs/konva",
+      "https://github.com/jonobr1/two.js",
+      "https://github.com/mattdesl/gifenc",
+      "https://github.com/jeremyckahn/shifty",
+      "https://github.com/lume/lume",
+      "https://github.com/CreateJS/TweenJS",
+      "https://github.com/franciscop/ola"
+    ],
+    "note_tweet": null,
+    "items": [
+      {
+        "name": "AffectUI",
+        "url": "https://github.com/flohoeller/affectui",
+        "website_url": null,
+        "category": "Frontend & UI",
+        "conjunto": "recursos",
+        "tags": [
+          "react",
+          "shadcn",
+          "agent-ui",
+          "componentes"
+        ],
+        "summary": "Componentes React para interfaces de agentes (árboles, tool calls, trazas, aprobaciones) instalables con shadcn o vía MCP.",
+        "highlights": [
+          "Un archivo por componente",
+          "Instalación con shadcn o MCP"
+        ],
+        "entry_type": "tool"
+      },
+      {
+        "name": "Motion",
+        "url": "https://github.com/motiondivision/motion",
+        "website_url": null,
+        "category": "Frontend & UI",
+        "conjunto": "recursos",
+        "tags": [
+          "react",
+          "javascript",
+          "animacion"
+        ],
+        "summary": "Librería moderna de animación para React y JavaScript.",
+        "highlights": [
+          "Animaciones con springs",
+          "Soporta React y JS"
+        ],
+        "entry_type": "tool"
+      },
+      {
+        "name": "Anime.js",
+        "url": "https://github.com/juliangarnier/anime",
+        "website_url": null,
+        "category": "Frontend & UI",
+        "conjunto": "recursos",
+        "tags": [
+          "javascript",
+          "animacion",
+          "svg",
+          "css"
+        ],
+        "summary": "Motor de animación en JavaScript para CSS, SVG y Canvas.",
+        "highlights": [
+          "Anima CSS, SVG y objetos JS",
+          "Ligero y sin dependencias"
+        ],
+        "entry_type": "tool"
+      },
+      {
+        "name": "Remotion Agent Skills",
+        "url": "https://github.com/remotion-dev/skills",
+        "website_url": null,
+        "category": "Prompts, Art & Video",
+        "conjunto": "recursos",
+        "tags": [
+          "remotion",
+          "agent-skills",
+          "video",
+          "typescript"
+        ],
+        "summary": "Agent skills oficiales de Remotion para que un agente genere video programático con React.",
+        "highlights": [
+          "Repositorio oficial de remotion-dev",
+          "Escrito en TypeScript"
+        ],
+        "entry_type": "tool"
+      },
+      {
+        "name": "Lottie Web",
+        "url": "https://github.com/airbnb/lottie-web",
+        "website_url": null,
+        "category": "Frontend & UI",
+        "conjunto": "recursos",
+        "tags": [
+          "lottie",
+          "after-effects",
+          "animacion",
+          "javascript"
+        ],
+        "summary": "Renderiza animaciones de After Effects de forma nativa en web, Android, iOS y React Native.",
+        "highlights": [
+          "Exportación desde After Effects",
+          "Mantenido por Airbnb"
+        ],
+        "entry_type": "tool"
+      },
+      {
+        "name": "Manim",
+        "url": "https://github.com/ManimCommunity/manim",
+        "website_url": null,
+        "category": "Prompts, Art & Video",
+        "conjunto": "recursos",
+        "tags": [
+          "python",
+          "animacion",
+          "matematicas",
+          "video"
+        ],
+        "summary": "Framework en Python mantenido por la comunidad para crear animaciones matemáticas.",
+        "highlights": [
+          "Animaciones explicativas por código",
+          "Versión comunitaria"
+        ],
+        "entry_type": "tool"
+      },
+      {
+        "name": "Motion Canvas",
+        "url": "https://github.com/motion-canvas/motion-canvas",
+        "website_url": null,
+        "category": "Prompts, Art & Video",
+        "conjunto": "recursos",
+        "tags": [
+          "typescript",
+          "animacion",
+          "video",
+          "presentaciones"
+        ],
+        "summary": "Herramienta en TypeScript para crear animaciones y videos explicativos con código.",
+        "highlights": [
+          "Visualizaciones definidas en código",
+          "Editor con previsualización"
+        ],
+        "entry_type": "tool"
+      },
+      {
+        "name": "Konva",
+        "url": "https://github.com/konvajs/konva",
+        "website_url": null,
+        "category": "Frontend & UI",
+        "conjunto": "recursos",
+        "tags": [
+          "canvas",
+          "javascript",
+          "graficos",
+          "editor"
+        ],
+        "summary": "Framework HTML5 Canvas para gráficos interactivos, editores de diseño, pizarras y diagramas.",
+        "highlights": [
+          "Scene graph con eventos y drag and drop",
+          "Transformaciones, animaciones y exportación"
+        ],
+        "entry_type": "tool"
+      },
+      {
+        "name": "Two.js",
+        "url": "https://github.com/jonobr1/two.js",
+        "website_url": null,
+        "category": "Frontend & UI",
+        "conjunto": "recursos",
+        "tags": [
+          "javascript",
+          "2d",
+          "svg",
+          "canvas",
+          "webgl"
+        ],
+        "summary": "API de dibujo 2D para la web independiente del renderizador (SVG, Canvas o WebGL).",
+        "highlights": [
+          "Mismo código para varios renderizadores",
+          "Scene graph 2D"
+        ],
+        "entry_type": "tool"
+      },
+      {
+        "name": "gifenc",
+        "url": "https://github.com/mattdesl/gifenc",
+        "website_url": null,
+        "category": "Prompts, Art & Video",
+        "conjunto": "recursos",
+        "tags": [
+          "gif",
+          "javascript",
+          "encoding"
+        ],
+        "summary": "Codificador de GIF rápido en JavaScript.",
+        "highlights": [
+          "Codificación de GIF en el navegador o Node",
+          "Ligero"
+        ],
+        "entry_type": "tool"
+      },
+      {
+        "name": "Shifty",
+        "url": "https://github.com/jeremyckahn/shifty",
+        "website_url": null,
+        "category": "Frontend & UI",
+        "conjunto": "recursos",
+        "tags": [
+          "typescript",
+          "tweening",
+          "animacion"
+        ],
+        "summary": "Motor de tweening en TypeScript enfocado en rendimiento.",
+        "highlights": [
+          "Tweening de valores",
+          "Escrito en TypeScript"
+        ],
+        "entry_type": "tool"
+      },
+      {
+        "name": "Lume",
+        "url": "https://github.com/lume/lume",
+        "website_url": null,
+        "category": "Frontend & UI",
+        "conjunto": "recursos",
+        "tags": [
+          "3d",
+          "web-components",
+          "webgl",
+          "html"
+        ],
+        "summary": "Elementos HTML 3D acelerados por GPU mediante web components.",
+        "highlights": [
+          "Escenas 3D declarativas en HTML",
+          "Basado en WebGL"
+        ],
+        "entry_type": "tool"
+      },
+      {
+        "name": "TweenJS",
+        "url": "https://github.com/CreateJS/TweenJS",
+        "website_url": null,
+        "category": "Frontend & UI",
+        "conjunto": "recursos",
+        "tags": [
+          "javascript",
+          "tweening",
+          "animacion",
+          "createjs"
+        ],
+        "summary": "Librería de tweening y animación en JavaScript de la suite CreateJS.",
+        "highlights": [
+          "API simple de tweens",
+          "Parte de CreateJS"
+        ],
+        "entry_type": "tool"
+      },
+      {
+        "name": "Ola",
+        "url": "https://github.com/franciscop/ola",
+        "website_url": null,
+        "category": "Frontend & UI",
+        "conjunto": "recursos",
+        "tags": [
+          "javascript",
+          "animacion",
+          "interpolacion"
+        ],
+        "summary": "Librería mínima para interpolar números de forma suave.",
+        "highlights": [
+          "Interpolación de valores numéricos",
+          "Muy ligera"
+        ],
+        "entry_type": "tool"
+      }
+    ]
+  },
+  {
+    "tweet_id": "2132561762931360129",
+    "text": "find leads for $0 https://t.co/xbPBekIDYE\nfind emails for $0 https://t.co/xbPBekIDYE\nfind LinkedIn profiles for $0 https://t.co/xbPBekIDYE\nwait, this is actually free???? https://t.co/xbPBekIDYE\nstop paying for lead data https://t.co/xbPBekIDYE\n\nthank me later https://t.co/xbPBekIDYE",
+    "author_name": "Jasper Li",
+    "author_handle": "Jasperli0122",
+    "created_at": "2026-12-14T19:42:00.000Z",
+    "urls": [
+      "http://findpeople.so",
+      "http://findpeople.so",
+      "http://findpeople.so",
+      "http://findpeople.so",
+      "http://findpeople.so",
+      "http://findpeople.so"
+    ],
+    "note_tweet": null,
+    "items": [
+      {
+        "name": "FindPeople",
+        "url": "http://findpeople.so",
+        "website_url": null,
+        "category": "Productivity & Tools",
+        "conjunto": "producto",
+        "tags": [
+          "leads",
+          "emails",
+          "linkedin",
+          "prospeccion"
+        ],
+        "summary": "Servicio gratuito para encontrar leads, emails y perfiles de LinkedIn sin pagar por datos de prospección.",
+        "highlights": [
+          "Búsqueda de leads y emails a coste cero según el tuit",
+          "Incluye perfiles de LinkedIn"
+        ],
+        "entry_type": "product_showcase"
+      }
+    ]
+  },
+  {
+    "tweet_id": "2132475707737661521",
+    "text": "$20 + 200M TOKENS + 150 TOKENS/DAY — TODAY'S FREE AI STACK 😭\n\n1. Exa: $10/month + $10 bonus, no card — https://t.co/Q2MJm7Sxwb\n2. Voyage AI: 200M embedding tokens free — https://t.co/th4kGYkvWd\n3. Suno: 50 music credits/day — https://t.co/Nfg33VtrHC\n4. PixVerse: 60 + 30 video credits/day — https://t.co/hcGMLrzRmJ\n5. ElevenLabs: 10,000 voice credits/month — https://t.co/UUR6Sv7jVp\n6. Leonardo: 150 image tokens/day — https://t.co/vCKWpBb02b\n7. Tavily: 1,000 search credits/month — https://t.co/tGkrXwzKc0\n8. Apify: $5 scraping/month — https://t.co/eBbmnogJ5v\n\nWatch the traps: daily credits expire, free outputs are non-commercial or watermarked, monthly credits do not roll over.\n\nSave this ASAP, tomorrow half of these reset.",
+    "author_name": "Tuong",
+    "author_handle": "Hu14951738",
+    "created_at": "2026-12-14T14:00:02.000Z",
+    "urls": [
+      "https://exa.ai/pricing",
+      "https://docs.voyageai.com/docs/pricing",
+      "https://suno.com/pricing",
+      "https://app.pixverse.ai",
+      "https://elevenlabs.io/pricing",
+      "https://leonardo.ai/pricing",
+      "https://www.tavily.com/pricing",
+      "https://apify.com/pricing"
+    ],
+    "note_tweet": null,
+    "items": [
+      {
+        "name": "Exa (plan gratuito)",
+        "url": "https://exa.ai/pricing",
+        "website_url": null,
+        "category": "Backend & APIs",
+        "conjunto": "producto",
+        "tags": [
+          "busqueda-web",
+          "api",
+          "free-tier"
+        ],
+        "summary": "API de búsqueda web para IA con 10 USD/mes gratis más 10 USD de bonificación, sin tarjeta.",
+        "highlights": [
+          "10 USD/mes + 10 USD de bonus",
+          "Sin tarjeta"
+        ],
+        "entry_type": "product_showcase"
+      },
+      {
+        "name": "Voyage AI (embeddings gratis)",
+        "url": "https://docs.voyageai.com/docs/pricing",
+        "website_url": null,
+        "category": "AI & Machine Learning",
+        "conjunto": "producto",
+        "tags": [
+          "embeddings",
+          "rag",
+          "free-tier"
+        ],
+        "summary": "Proveedor de embeddings con 200 millones de tokens gratis.",
+        "highlights": [
+          "200M tokens de embeddings gratis",
+          "Útil para RAG"
+        ],
+        "entry_type": "product_showcase"
+      },
+      {
+        "name": "Suno (créditos diarios)",
+        "url": "https://suno.com/pricing",
+        "website_url": null,
+        "category": "Prompts, Art & Video",
+        "conjunto": "producto",
+        "tags": [
+          "musica",
+          "audio-ia",
+          "free-tier"
+        ],
+        "summary": "Generador de música con IA con 50 créditos diarios gratis.",
+        "highlights": [
+          "50 créditos/día",
+          "Salidas gratuitas con uso no comercial"
+        ],
+        "entry_type": "product_showcase"
+      },
+      {
+        "name": "PixVerse (créditos diarios)",
+        "url": "https://app.pixverse.ai",
+        "website_url": null,
+        "category": "Prompts, Art & Video",
+        "conjunto": "producto",
+        "tags": [
+          "video-ia",
+          "free-tier",
+          "generacion-video"
+        ],
+        "summary": "Generador de video con IA con 60 + 30 créditos diarios gratis.",
+        "highlights": [
+          "60 + 30 créditos de video al día",
+          "Los créditos diarios caducan"
+        ],
+        "entry_type": "product_showcase"
+      },
+      {
+        "name": "ElevenLabs (plan gratuito)",
+        "url": "https://elevenlabs.io/pricing",
+        "website_url": null,
+        "category": "Prompts, Art & Video",
+        "conjunto": "producto",
+        "tags": [
+          "voz",
+          "tts",
+          "audio-ia",
+          "free-tier"
+        ],
+        "summary": "Síntesis de voz con IA con 10.000 créditos al mes gratis.",
+        "highlights": [
+          "10.000 créditos de voz/mes",
+          "Los créditos mensuales no se acumulan"
+        ],
+        "entry_type": "product_showcase"
+      },
+      {
+        "name": "Leonardo (tokens diarios)",
+        "url": "https://leonardo.ai/pricing",
+        "website_url": null,
+        "category": "Prompts, Art & Video",
+        "conjunto": "producto",
+        "tags": [
+          "generacion-imagenes",
+          "free-tier"
+        ],
+        "summary": "Generador de imágenes con IA con 150 tokens diarios gratis.",
+        "highlights": [
+          "150 tokens de imagen/día",
+          "Salidas gratuitas con marca de agua o uso no comercial"
+        ],
+        "entry_type": "product_showcase"
+      },
+      {
+        "name": "Tavily (créditos de búsqueda)",
+        "url": "https://www.tavily.com/pricing",
+        "website_url": null,
+        "category": "Backend & APIs",
+        "conjunto": "producto",
+        "tags": [
+          "busqueda-web",
+          "api",
+          "agentes",
+          "free-tier"
+        ],
+        "summary": "API de búsqueda para agentes con 1.000 créditos al mes gratis.",
+        "highlights": [
+          "1.000 créditos de búsqueda/mes",
+          "Pensada para agentes de IA"
+        ],
+        "entry_type": "product_showcase"
+      },
+      {
+        "name": "Apify (plan gratuito)",
+        "url": "https://apify.com/pricing",
+        "website_url": null,
+        "category": "Backend & APIs",
+        "conjunto": "producto",
+        "tags": [
+          "scraping",
+          "api",
+          "free-tier"
+        ],
+        "summary": "Plataforma de scraping con 5 USD de uso gratis al mes.",
+        "highlights": [
+          "5 USD/mes de scraping",
+          "Los créditos mensuales no se acumulan"
+        ],
+        "entry_type": "product_showcase"
+      }
+    ]
+  },
+  {
+    "tweet_id": "2132461473037255094",
+    "text": "Un sistema para aprender cualquier tema en menos tiempo.\n\nExplicado en 13 minutos y sin pagar nada.\n\n →NotebookLM \n→ Gemini \n→ Obsidian\n\n🔖 Guárdalo. https://t.co/6UingQXA1U",
+    "author_name": "gelo",
+    "author_handle": "gelorria",
+    "created_at": "2026-12-14T13:03:29.000Z",
+    "urls": [
+      "https://x.com/gelorria/status/2132461473037255094/video/1"
+    ],
+    "note_tweet": null,
+    "items": [
+      {
+        "name": "Sistema de aprendizaje con NotebookLM, Gemini y Obsidian",
+        "url": "https://x.com/gelorria/status/2132461473037255094",
+        "website_url": null,
+        "category": "Flujos de Trabajo",
+        "conjunto": "consejos",
+        "tags": [
+          "aprendizaje",
+          "notebooklm",
+          "gemini",
+          "obsidian"
+        ],
+        "summary": "Método explicado en un video de 13 minutos para aprender cualquier tema más rápido combinando NotebookLM, Gemini y Obsidian sin pagar.",
+        "highlights": [
+          "NotebookLM para procesar las fuentes",
+          "Gemini como apoyo de estudio",
+          "Obsidian para consolidar notas",
+          "El detalle está en el video del tuit"
+        ],
+        "entry_type": "tech_tip"
+      }
+    ]
+  },
+  {
+    "tweet_id": "2132545414050009526",
+    "text": "SE NOTA A KILÓMETROS CUANDO UNA ANIMACIÓN DE UI LA HA HECHO LA IA.\n\nLas mismas transiciones de plantilla. El mismo brillo morado. El mismo movimiento rígido, como de robot.\n\nHay una skill gratuita que le enseña a la IA a animar como un motion designer de verdad:\n\n→ Física de muelles real, no curvas al azar\n→ Transiciones entre estados sin cortes\n→ Cursor que interactúa de forma natural\n→ Exportación limpia a 60/120 FPS, frame a frame\n\nLa puedes descargar entera, gratis, aquí: https://t.co/Ozrq72sA54\n\nGuárdalo para tu próximo proyecto.",
+    "author_name": "Bruno.",
+    "author_handle": "brunosolenne",
+    "created_at": "2026-12-14T18:37:02.000Z",
+    "urls": [
+      "http://heyyashd-skills.pages.dev"
+    ],
+    "note_tweet": null,
+    "items": [
+      {
+        "name": "heyyashd-skills (skill de animación de UI)",
+        "url": "http://heyyashd-skills.pages.dev",
+        "website_url": null,
+        "category": "Frontend & UI",
+        "conjunto": "recursos",
+        "tags": [
+          "agent-skills",
+          "animacion",
+          "motion-design",
+          "ui"
+        ],
+        "summary": "Skill gratuita que enseña a la IA a animar interfaces como un motion designer, evitando transiciones de plantilla.",
+        "highlights": [
+          "Física de muelles real en lugar de curvas al azar",
+          "Transiciones entre estados sin cortes y cursor con interacción natural",
+          "Exportación a 60/120 FPS frame a frame"
+        ],
+        "entry_type": "tool"
+      }
+    ]
+  },
+  {
+    "tweet_id": "2132167225150931135",
+    "text": "FREE WEBSITES THAT WENT VIRAL ON X THIS MONTH\n\n1. TwoStrangers, anonymous text chat with a random stranger\nhttps://t.co/QfiwNxECGJ\n\n2. Jellykit, 550+ free tools for PDFs, images, video and files\nhttps://t.co/QLSbZrnXGn\n\n3. NextStranger, read a letter from a stranger and leave one back\nhttps://t.co/YlYswwNd9l\n\n4. emoji2emoji, chat with a stranger using only emojis\nhttps://t.co/4iDFlysdAo\n\n5. HUMAN.md, a creative manifesto on what humans bring in the AI era\nhttps://t.co/e0UiER3aCy\n\n6. Half and Half, draw half a picture, a stranger draws the rest\nhttps://t.co/T1wfjDhFem\n\n7. Pointer Pointer, photos of people pointing right at your cursor\nhttps://t.co/F544pkvQZt\n\n8. Hold Together, hold a button with a stranger, let go and it's over\nhttps://t.co/NgnPEA4HUL\n\n9. OSIRIS, live flights, satellites and public cameras on a 3D globe\nhttps://t.co/5QXAMN4VFn\n\n10. So Many Strangers, up to 10 strangers in one group chat\nhttps://t.co/hhAZvZqAuh\n\n11. hi-stranger, stranger chat with different modes and topics\nhttps://t.co/sdDjIOxS9X\n\n12. whosaidthat, hear a voice note from a stranger and leave one\nhttps://t.co/lCxKXU7Bzv\n\n13. Stay or Leave, chat 3 minutes with a stranger then decide\nhttps://t.co/WKbg5LmzVk\n\n14. AnonyNotes, leave notes, photos and songs for strangers\nhttps://t.co/RuVmz8j34t\n\n15. Every Christmas Movie, find where to stream any Christmas movie\nhttps://t.co/3f1o2IbuPU\n\n16. soundtwin, find the Spotify audio twin from your Wrapped card\nhttps://t.co/s3Dg7lzJxe\n\n17. let it float, send a thought floating over the earth for strangers\nhttps://t.co/0Ll5zDe1IQ",
+    "author_name": "Peng",
+    "author_handle": "pengsonal",
+    "created_at": "2026-12-13T17:34:14.000Z",
+    "urls": [
+      "http://twostrangers.social",
+      "http://jellykit.site",
+      "http://nextstranger.me",
+      "http://caen.page/emoji2emoji",
+      "http://human-md.ai",
+      "http://halfandhalf.art",
+      "http://pointerpointer.com",
+      "http://hold-together.fun",
+      "http://osirisai.live",
+      "http://somanystrangers.pages.dev",
+      "http://hi-stranger.app",
+      "http://whosaidthat.xyz",
+      "http://blinddate.live",
+      "http://anonynotes.com",
+      "http://everychristmasmovie.com",
+      "http://findsoundtwin.com",
+      "http://letitfloat.me"
+    ],
+    "note_tweet": null,
+    "items": [
+      {
+        "name": "TwoStrangers",
+        "url": "http://twostrangers.social",
+        "website_url": null,
+        "category": "Frontend & UI",
+        "conjunto": "inspiracion",
+        "tags": [
+          "chat-anonimo",
+          "web"
+        ],
+        "summary": "Chat de texto anónimo con un desconocido al azar.",
+        "highlights": [
+          "Web gratuita que se hizo viral en X este mes",
+          "Sitio sin repositorio enlazado en el tuit"
+        ],
+        "entry_type": "product_showcase"
+      },
+      {
+        "name": "Jellykit",
+        "url": "http://jellykit.site",
+        "website_url": null,
+        "category": "Productivity & Tools",
+        "conjunto": "producto",
+        "tags": [
+          "pdf",
+          "imagenes",
+          "utilidades"
+        ],
+        "summary": "Más de 550 herramientas gratuitas para PDFs, imágenes, video y archivos.",
+        "highlights": [
+          "Web gratuita que se hizo viral en X este mes",
+          "Sitio sin repositorio enlazado en el tuit"
+        ],
+        "entry_type": "product_showcase"
+      },
+      {
+        "name": "NextStranger",
+        "url": "http://nextstranger.me",
+        "website_url": null,
+        "category": "Frontend & UI",
+        "conjunto": "inspiracion",
+        "tags": [
+          "cartas",
+          "web"
+        ],
+        "summary": "Leer la carta de un desconocido y dejar una a cambio.",
+        "highlights": [
+          "Web gratuita que se hizo viral en X este mes",
+          "Sitio sin repositorio enlazado en el tuit"
+        ],
+        "entry_type": "product_showcase"
+      },
+      {
+        "name": "emoji2emoji",
+        "url": "http://caen.page/emoji2emoji",
+        "website_url": null,
+        "category": "Frontend & UI",
+        "conjunto": "inspiracion",
+        "tags": [
+          "emoji",
+          "chat-anonimo"
+        ],
+        "summary": "Chat con un desconocido usando solo emojis.",
+        "highlights": [
+          "Web gratuita que se hizo viral en X este mes",
+          "Sitio sin repositorio enlazado en el tuit"
+        ],
+        "entry_type": "product_showcase"
+      },
+      {
+        "name": "HUMAN.md",
+        "url": "http://human-md.ai",
+        "website_url": null,
+        "category": "Documentation & Resources",
+        "conjunto": "inspiracion",
+        "tags": [
+          "manifiesto",
+          "ia"
+        ],
+        "summary": "Manifiesto creativo sobre lo que aportan los humanos en la era de la IA.",
+        "highlights": [
+          "Web gratuita que se hizo viral en X este mes",
+          "Sitio sin repositorio enlazado en el tuit"
+        ],
+        "entry_type": "product_showcase"
+      },
+      {
+        "name": "Half and Half",
+        "url": "http://halfandhalf.art",
+        "website_url": null,
+        "category": "Frontend & UI",
+        "conjunto": "inspiracion",
+        "tags": [
+          "dibujo",
+          "colaborativo"
+        ],
+        "summary": "Dibujas media imagen y un desconocido dibuja el resto.",
+        "highlights": [
+          "Web gratuita que se hizo viral en X este mes",
+          "Sitio sin repositorio enlazado en el tuit"
+        ],
+        "entry_type": "product_showcase"
+      },
+      {
+        "name": "Pointer Pointer",
+        "url": "http://pointerpointer.com",
+        "website_url": null,
+        "category": "Frontend & UI",
+        "conjunto": "inspiracion",
+        "tags": [
+          "cursor",
+          "web-experimental"
+        ],
+        "summary": "Fotos de personas que señalan justo donde está tu cursor.",
+        "highlights": [
+          "Web gratuita que se hizo viral en X este mes",
+          "Sitio sin repositorio enlazado en el tuit"
+        ],
+        "entry_type": "product_showcase"
+      },
+      {
+        "name": "Hold Together",
+        "url": "http://hold-together.fun",
+        "website_url": null,
+        "category": "Frontend & UI",
+        "conjunto": "inspiracion",
+        "tags": [
+          "interaccion",
+          "web-experimental"
+        ],
+        "summary": "Mantener pulsado un botón junto a un desconocido; si sueltas, termina.",
+        "highlights": [
+          "Web gratuita que se hizo viral en X este mes",
+          "Sitio sin repositorio enlazado en el tuit"
+        ],
+        "entry_type": "product_showcase"
+      },
+      {
+        "name": "OSIRIS",
+        "url": "http://osirisai.live",
+        "website_url": null,
+        "category": "Frontend & UI",
+        "conjunto": "inspiracion",
+        "tags": [
+          "globo-3d",
+          "datos-en-vivo",
+          "visualizacion"
+        ],
+        "summary": "Vuelos, satélites y cámaras públicas en directo sobre un globo 3D.",
+        "highlights": [
+          "Web gratuita que se hizo viral en X este mes",
+          "Sitio sin repositorio enlazado en el tuit"
+        ],
+        "entry_type": "product_showcase"
+      },
+      {
+        "name": "So Many Strangers",
+        "url": "http://somanystrangers.pages.dev",
+        "website_url": null,
+        "category": "Frontend & UI",
+        "conjunto": "inspiracion",
+        "tags": [
+          "chat-grupal",
+          "chat-anonimo"
+        ],
+        "summary": "Chat grupal con hasta 10 desconocidos.",
+        "highlights": [
+          "Web gratuita que se hizo viral en X este mes",
+          "Sitio sin repositorio enlazado en el tuit"
+        ],
+        "entry_type": "product_showcase"
+      },
+      {
+        "name": "hi-stranger",
+        "url": "http://hi-stranger.app",
+        "website_url": null,
+        "category": "Frontend & UI",
+        "conjunto": "inspiracion",
+        "tags": [
+          "chat-anonimo",
+          "web"
+        ],
+        "summary": "Chat con desconocidos con distintos modos y temas.",
+        "highlights": [
+          "Web gratuita que se hizo viral en X este mes",
+          "Sitio sin repositorio enlazado en el tuit"
+        ],
+        "entry_type": "product_showcase"
+      },
+      {
+        "name": "whosaidthat",
+        "url": "http://whosaidthat.xyz",
+        "website_url": null,
+        "category": "Frontend & UI",
+        "conjunto": "inspiracion",
+        "tags": [
+          "notas-de-voz",
+          "audio"
+        ],
+        "summary": "Escuchar una nota de voz de un desconocido y dejar otra.",
+        "highlights": [
+          "Web gratuita que se hizo viral en X este mes",
+          "Sitio sin repositorio enlazado en el tuit"
+        ],
+        "entry_type": "product_showcase"
+      },
+      {
+        "name": "Stay or Leave",
+        "url": "http://blinddate.live",
+        "website_url": null,
+        "category": "Frontend & UI",
+        "conjunto": "inspiracion",
+        "tags": [
+          "chat-anonimo",
+          "web"
+        ],
+        "summary": "Requiere revisión manual: el enlace del tuit apunta a blinddate.live, no a un dominio con el nombre del proyecto. Chat de 3 minutos con un desconocido y luego decidir si seguir.",
+        "highlights": [
+          "Web gratuita que se hizo viral en X este mes",
+          "Sitio sin repositorio enlazado en el tuit"
+        ],
+        "entry_type": "product_showcase"
+      },
+      {
+        "name": "AnonyNotes",
+        "url": "http://anonynotes.com",
+        "website_url": null,
+        "category": "Frontend & UI",
+        "conjunto": "inspiracion",
+        "tags": [
+          "notas-anonimas",
+          "web"
+        ],
+        "summary": "Dejar notas, fotos y canciones para desconocidos.",
+        "highlights": [
+          "Web gratuita que se hizo viral en X este mes",
+          "Sitio sin repositorio enlazado en el tuit"
+        ],
+        "entry_type": "product_showcase"
+      },
+      {
+        "name": "Every Christmas Movie",
+        "url": "http://everychristmasmovie.com",
+        "website_url": null,
+        "category": "Frontend & UI",
+        "conjunto": "inspiracion",
+        "tags": [
+          "streaming",
+          "buscador"
+        ],
+        "summary": "Buscador de dónde ver cualquier película navideña en streaming.",
+        "highlights": [
+          "Web gratuita que se hizo viral en X este mes",
+          "Sitio sin repositorio enlazado en el tuit"
+        ],
+        "entry_type": "product_showcase"
+      },
+      {
+        "name": "soundtwin",
+        "url": "http://findsoundtwin.com",
+        "website_url": null,
+        "category": "Frontend & UI",
+        "conjunto": "inspiracion",
+        "tags": [
+          "spotify",
+          "musica"
+        ],
+        "summary": "Encuentra tu gemelo de audio en Spotify a partir de la tarjeta Wrapped.",
+        "highlights": [
+          "Web gratuita que se hizo viral en X este mes",
+          "Sitio sin repositorio enlazado en el tuit"
+        ],
+        "entry_type": "product_showcase"
+      },
+      {
+        "name": "let it float",
+        "url": "http://letitfloat.me",
+        "website_url": null,
+        "category": "Frontend & UI",
+        "conjunto": "inspiracion",
+        "tags": [
+          "web-experimental",
+          "globo"
+        ],
+        "summary": "Enviar un pensamiento que flota sobre la Tierra para desconocidos.",
+        "highlights": [
+          "Web gratuita que se hizo viral en X este mes",
+          "Sitio sin repositorio enlazado en el tuit"
+        ],
+        "entry_type": "product_showcase"
+      }
+    ]
+  },
+  {
+    "tweet_id": "2132302056169832481",
+    "text": "给 Antigravity 装上谷歌官方 Skill，前端审美起飞了 🤯🚀它到底有多好用 🔥\n\n1️⃣ 视觉方向在线：先定整体设计基调和版式层次，告别廉价 AI 模板味\n\n2️⃣ 配色字体克制：自动把控色彩对比度与字体层级，画面看着像真设计师做的\n\n3️⃣ 交互动效自然：把过渡动画和微交互直接揉进组件里，点起来顺手有质感\n\n4️⃣ 交付前全页审查：生成完自动回头检查布局和细节，少踩一大堆返工坑\n\n安装零门槛，直接把这条帖子和下面的链接甩给 Antigravity（或你常用的 Agent），让它照着 SKILL.md 帮你装好就行，一句话的事 👇\nhttps://t.co/C8Ah5GlHWZ",
+    "author_name": "瑟提",
+    "author_handle": "SeTi553191",
+    "created_at": "2026-12-14T02:30:01.000Z",
+    "urls": [
+      "https://github.com/google-gemini/demolab/blob/main/skills/gemini-frontend-design/SKILL.md"
+    ],
+    "note_tweet": null,
+    "items": [
+      {
+        "name": "Gemini Frontend Design Skill",
+        "url": "https://github.com/google-gemini/demolab/blob/main/skills/gemini-frontend-design/SKILL.md",
+        "website_url": null,
+        "category": "Frontend & UI",
+        "conjunto": "recursos",
+        "tags": [
+          "agent-skills",
+          "antigravity",
+          "diseno",
+          "frontend"
+        ],
+        "summary": "Skill oficial de Google (SKILL.md) para que Antigravity u otro agente genere frontends con mejor criterio visual.",
+        "highlights": [
+          "Define primero la dirección visual y la jerarquía de layout",
+          "Controla contraste de color y jerarquía tipográfica",
+          "Integra transiciones y microinteracciones en los componentes",
+          "Revisa la página completa antes de entregar"
+        ],
+        "entry_type": "tool"
+      }
+    ]
+  },
+  {
+    "tweet_id": "2132528544937107874",
+    "text": "More cash on the table for Burn the Chat builders. 🔥\n\nWe're teaming up with @MonidHQ to bring you:\n• $1,500 in cash for the best use of Monid with OpenUI\n• $10 in Monid credits per builder\n\nAlready submitted a project? You can still integrate Monid. Or submit another build, unless competing with yourself scares you. ᵔᴥᵔ\n\nThis prize is open to all three tracks, and you can win it on top of a track prize!\n\nEnter by Dec 20: https://t.co/3F6j42JmZ4",
+    "author_name": "OpenUI",
+    "author_handle": "openuidev",
+    "created_at": "2026-12-14T17:30:00.000Z",
+    "urls": [
+      "http://BurnTheChat.com"
+    ],
+    "note_tweet": null,
+    "items": [
+      {
+        "name": "Burn the Chat: premio Monid + OpenUI",
+        "url": "http://BurnTheChat.com",
+        "website_url": null,
+        "category": "Trabajo & Freelance",
+        "conjunto": null,
+        "tags": [
+          "hackathon",
+          "openui",
+          "monid",
+          "premio"
+        ],
+        "summary": "Premio adicional del hackathon Burn the Chat para el mejor uso de Monid con OpenUI, abierto a los tres tracks.",
+        "highlights": [
+          "1.500 USD en efectivo al mejor uso de Monid con OpenUI",
+          "10 USD en créditos de Monid por participante",
+          "Acumulable con el premio de track; inscripción hasta el 20 de diciembre"
+        ],
+        "entry_type": "job_remote",
+        "company": "OpenUI / Monid"
+      }
+    ]
+  },
+  {
+    "tweet_id": "2132532588774646013",
+    "text": "free domain .tech 1 tahun!\n\nmayan banget untuk yang lagi build project atau untuk website portofolio sendiri.\n\ncaranya:\n1. buka https://t.co/CrGcoKHAvU\n2. ketik nama domain yg kamu mau.\n3. lanjutkan sampe menu pembayaran, di bagian coupon ganti coupan yang ada dengan: NEFeqe0pbs9xr\n4. hapus privacy protection agar harganya $0 atau gratis\n5. tinggal isi form dan selesaikan pembayaran dengan cc atau dc lo\n6. done!\n\nudah gitu doang sih simpel, oh ya gw payment nya pake kartu jago, atau pake kartu apa aja yg penting visa/mastercard keknya bisa juga. gas cobain hehe😁🙏",
+    "author_name": "Skyzee 然",
+    "author_handle": "SkyzeeReal",
+    "created_at": "2026-12-14T17:46:04.000Z",
+    "urls": [
+      "https://get.tech/"
+    ],
+    "note_tweet": null,
+    "items": [
+      {
+        "name": "Dominio .tech gratis por 1 año",
+        "url": "https://get.tech/",
+        "website_url": null,
+        "category": "DevOps & Cloud",
+        "conjunto": "consejos",
+        "tags": [
+          "dominio",
+          "tech",
+          "cupon",
+          "portafolio"
+        ],
+        "summary": "Pasos para conseguir un dominio .tech gratis durante un año con un cupón, útil para proyectos o portafolio.",
+        "highlights": [
+          "Buscar el dominio y avanzar hasta el pago",
+          "Sustituir el cupón por NEFeqe0pbs9xr",
+          "Quitar la privacy protection para que el total quede en $0",
+          "Pide tarjeta Visa o Mastercard"
+        ],
+        "entry_type": "tech_tip"
+      }
+    ]
+  },
+  {
+    "tweet_id": "2132170382761418911",
+    "text": "Source 🔗: github. com/xsser/agx",
+    "author_name": "Ram Maheshwari",
+    "author_handle": "rammcodes",
+    "created_at": "2026-12-13T17:46:47.000Z",
+    "urls": [],
+    "note_tweet": null,
+    "items": [
+      {
+        "name": "agx",
+        "url": "https://github.com/xsser/agx",
+        "website_url": null,
+        "category": "Agentes & Protocolo MCP",
+        "conjunto": "recursos",
+        "tags": [
+          "antigravity",
+          "gemini",
+          "mcp",
+          "subagentes",
+          "python"
+        ],
+        "summary": "Puente que conecta el agente web de Gemini como subagente de Antigravity para ampliar la cuota, con servidor MCP y TUI.",
+        "highlights": [
+          "Subagentes de Antigravity respaldados por Gemini Web",
+          "MCP por HTTPS sobre Tailscale, SDK de Vertex AI y TUI de terminal"
+        ],
+        "entry_type": "tool"
+      }
+    ]
+  },
+  {
+    "tweet_id": "2132138303201919478",
+    "text": "8 AI AGENTS. ONE SHARED BOARD. ZERO MORE BABYSITTING.\n\nGemini 4 Neon inside Antigravity becomes a completely different beast when 8 specialized agents work together instead of operating in separate chats. 🤯\n\nOne researches. One designs. One codes. Another tests. The rest handle deployment, monitoring, reviews, and releases.\n\nAnd the crazy part? They can pass bugs, tasks, and feedback between each other.\n\nHere are 8 open-source tools powering the entire AI development crew, with 381K+ GitHub stars combined.\n\nBUILD YOUR AI TEAM ↓\n\n1. Pico – Researcher\n   Digs through documentation, examples, and technical references before coding begins.\n   → Google Gemini CLI (18.2K ★)\n\n2. Dottie – Designer\n   Builds clean interfaces using Google's Material Design components.\n   → Material Components (11.5K ★)\n\n3. Kite – Developer\n   Writes and executes code directly from the terminal.\n   → Gemini CLI (109.8K ★)\n\n4. Moss – Code Reviewer\n   Reviews pull requests and handles GitHub workflows.\n   → GitHub CLI (47.6K ★)\n\nTEST, DEPLOY & MONITOR ↓\n\n5. Fizz – QA Engineer\n   Tests the application in a real browser before release.\n   → Playwright (102.2K ★)\n\n6. Zeph – Deployment Manager\n   Handles gradual rollouts, starting with canary deployments.\n   → Google Cloud Deploy (15.9K ★)\n\n7. Echo – Monitoring Agent\n   Tracks performance, detects latency spikes, and sends bugs back to the developer.\n   → Prometheus (68.5K ★)\n\n8. Inky – Release Manager\n   Prepares changelogs and manages release tagging.\n   → Release Please (7.9K ★)\n\nHOW TO GET STARTED\n\nDon't launch all 8 agents on day one.\n\nStart with just three:\n\n→ Kite writes the code.\n→ Fizz tests the application.\n→ Echo monitors performance.\n\nThen gradually introduce the remaining agents as your project grows.\n\nThe goal is simple:\n\nOne agent shouldn't have to do everything.\n\nLet specialized agents handle specialized jobs, while Gemini 4 Neon coordinates the workflow inside Antigravity.\n\nPaste this workflow into Antigravity and let your AI team start building.\n\nFull setup, repository links, and instructions are in the article below. ↓\n\nSave this if you're building your own AI development team. 🤖🔥",
+    "author_name": "Jonson",
+    "author_handle": "jonson_coder",
+    "created_at": "2026-12-13T15:39:19.000Z",
+    "urls": [
+      "https://x.com/jonson_coder/status/2132138303201919478/video/1"
+    ],
+    "note_tweet": null,
+    "items": [
+      {
+        "name": "Equipo de 8 agentes en Antigravity",
+        "url": "https://x.com/jonson_coder/status/2132138303201919478",
+        "website_url": null,
+        "category": "Flujos de Trabajo",
+        "conjunto": "consejos",
+        "tags": [
+          "agentes-ia",
+          "antigravity",
+          "multiagente",
+          "flujo-de-trabajo"
+        ],
+        "summary": "Flujo para repartir el desarrollo entre 8 agentes especializados (investigación, diseño, código, revisión, QA, despliegue, monitoreo y releases) coordinados en Antigravity.",
+        "highlights": [
+          "Empezar solo con tres: código, pruebas y monitoreo",
+          "Los agentes se pasan bugs, tareas y feedback",
+          "Añadir el resto a medida que crece el proyecto"
+        ],
+        "entry_type": "tech_tip"
+      },
+      {
+        "name": "Herramienta del agente investigador 'Pico' (sin identificar)",
+        "url": "https://x.com/jonson_coder/status/2132138303201919478",
+        "website_url": null,
+        "category": "Agentes & Protocolo MCP",
+        "conjunto": "recursos",
+        "tags": [
+          "agentes-ia",
+          "investigacion",
+          "revisar"
+        ],
+        "summary": "Requiere revisión manual: el tuit no enlaza el repositorio. El tuit la cita como 'Google Gemini CLI (18.2K ★)', distinta del Gemini CLI de 109.8K ★; no se puede identificar el repo.",
+        "highlights": [
+          "Rol: investigar documentación y ejemplos antes de programar",
+          "Cifra citada: 18.2K estrellas"
+        ],
+        "entry_type": "tool"
+      },
+      {
+        "name": "Material Components",
+        "url": "https://x.com/jonson_coder/status/2132138303201919478",
+        "website_url": null,
+        "category": "Frontend & UI",
+        "conjunto": "recursos",
+        "tags": [
+          "material-design",
+          "componentes",
+          "google",
+          "revisar"
+        ],
+        "summary": "Requiere revisión manual: el tuit no enlaza el repositorio. Componentes de Material Design de Google, usados por el agente diseñador.",
+        "highlights": [
+          "Rol: construir interfaces limpias",
+          "11.5K estrellas según el tuit"
+        ],
+        "entry_type": "tool"
+      },
+      {
+        "name": "Gemini CLI",
+        "url": "https://x.com/jonson_coder/status/2132138303201919478",
+        "website_url": null,
+        "category": "Agentes & Protocolo MCP",
+        "conjunto": "recursos",
+        "tags": [
+          "gemini",
+          "cli",
+          "agente-codigo",
+          "revisar"
+        ],
+        "summary": "Requiere revisión manual: el tuit no enlaza el repositorio. Agente de código de Google en la terminal, usado como desarrollador del equipo.",
+        "highlights": [
+          "Escribe y ejecuta código desde la terminal",
+          "109.8K estrellas según el tuit"
+        ],
+        "entry_type": "tool"
+      },
+      {
+        "name": "GitHub CLI",
+        "url": "https://x.com/jonson_coder/status/2132138303201919478",
+        "website_url": null,
+        "category": "CLI & Terminal",
+        "conjunto": "recursos",
+        "tags": [
+          "github",
+          "cli",
+          "pull-requests",
+          "revisar"
+        ],
+        "summary": "Requiere revisión manual: el tuit no enlaza el repositorio. CLI oficial de GitHub, usada por el agente revisor para PRs y workflows.",
+        "highlights": [
+          "Revisión de pull requests",
+          "47.6K estrellas según el tuit"
+        ],
+        "entry_type": "tool"
+      },
+      {
+        "name": "Playwright",
+        "url": "https://x.com/jonson_coder/status/2132138303201919478",
+        "website_url": null,
+        "category": "DevOps & Cloud",
+        "conjunto": "recursos",
+        "tags": [
+          "testing",
+          "e2e",
+          "navegador",
+          "revisar"
+        ],
+        "summary": "Requiere revisión manual: el tuit no enlaza el repositorio. Framework de pruebas end-to-end en navegador real, usado por el agente de QA.",
+        "highlights": [
+          "Pruebas en navegador real antes de publicar",
+          "102.2K estrellas según el tuit"
+        ],
+        "entry_type": "tool"
+      },
+      {
+        "name": "Google Cloud Deploy",
+        "url": "https://x.com/jonson_coder/status/2132138303201919478",
+        "website_url": null,
+        "category": "DevOps & Cloud",
+        "conjunto": "recursos",
+        "tags": [
+          "despliegue",
+          "canary",
+          "google-cloud",
+          "revisar"
+        ],
+        "summary": "Requiere revisión manual: el tuit no enlaza el repositorio. Servicio de despliegue continuo de Google Cloud, usado para rollouts graduales.",
+        "highlights": [
+          "Despliegues canary progresivos",
+          "15.9K estrellas según el tuit"
+        ],
+        "entry_type": "tool"
+      },
+      {
+        "name": "Prometheus",
+        "url": "https://x.com/jonson_coder/status/2132138303201919478",
+        "website_url": null,
+        "category": "DevOps & Cloud",
+        "conjunto": "recursos",
+        "tags": [
+          "monitoreo",
+          "metricas",
+          "observabilidad",
+          "revisar"
+        ],
+        "summary": "Requiere revisión manual: el tuit no enlaza el repositorio. Sistema de monitoreo y métricas usado por el agente que vigila latencia y rendimiento.",
+        "highlights": [
+          "Detecta picos de latencia y devuelve bugs al desarrollador",
+          "68.5K estrellas según el tuit"
+        ],
+        "entry_type": "tool"
+      },
+      {
+        "name": "Release Please",
+        "url": "https://x.com/jonson_coder/status/2132138303201919478",
+        "website_url": null,
+        "category": "DevOps & Cloud",
+        "conjunto": "recursos",
+        "tags": [
+          "releases",
+          "changelog",
+          "ci",
+          "revisar"
+        ],
+        "summary": "Requiere revisión manual: el tuit no enlaza el repositorio. Herramienta de Google que prepara changelogs y gestiona los tags de release.",
+        "highlights": [
+          "Changelogs automáticos",
+          "7.9K estrellas según el tuit"
+        ],
+        "entry_type": "tool"
+      }
+    ]
+  },
+  {
+    "tweet_id": "2131997992727286221",
+    "text": "Stop shipping purple gradients. 14 repos that give your AI taste 👇\n\n1. https://t.co/6IaNJLe8BM\nUI/UX rules for any stack · 140k ⭐\n\n2. https://t.co/K5iNt8KGpX\nTop brands' design systems as markdown · 124k ⭐\n\n3. https://t.co/Qe9RC0cbzf\nOpen source Claude Design · 104k ⭐\n\n4. https://t.co/IdWUESRMsX\nKills the generic AI look · 103k ⭐\n\n5. https://t.co/S4AspwW0ZE\nBriefs, builds, then reviews itself · 88k ⭐\n\n6. https://t.co/PKpcDiDTTo\nAnimated React components · 50k ⭐\n\n7. https://t.co/vdZC57UisA\nDesign engineering by Emil Kowalski · 50k ⭐\n\n8. https://t.co/r1qvEzoN3R\nPages that don't look AI-made · 35k ⭐\n\n9. https://t.co/18EHpXdVbz\nGoogle's DESIGN.md spec · 29k ⭐\n\n10. https://t.co/hfUzf8bOvU\nLanding page components · 23k ⭐\n\n11. https://t.co/oZKDZFRQ5k\nOfficial GSAP animation skills · 17k ⭐\n\n12. https://t.co/5FyYyAmOmf\nFly-through scroll pages · 11k ⭐\n\n13. [Canvas UI link]\nCanvas UI · 5k ⭐\n\n14. https://t.co/xhkhM4NnP7\nApple-style spec sheets of your UI · 715 ⭐\n\n🔖 Save this before your next build.",
+    "author_name": "BenjaminUIX",
+    "author_handle": "BenjaminUIX",
+    "created_at": "2026-12-13T06:21:46.000Z",
+    "urls": [
+      "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "https://github.com/VoltAgent/awesome-design-md",
+      "https://github.com/nexu-io/open-design",
+      "https://github.com/Leonxlnx/taste-skill",
+      "https://github.com/pbakaus/impeccable",
+      "https://github.com/DavidHDev/react-bits",
+      "https://github.com/emilkowalski/skills",
+      "https://github.com/Nutlope/hallmark",
+      "https://github.com/google-labs-code/design.md",
+      "https://github.com/magicuidesign/magicui",
+      "https://github.com/greensock/gsap-skills",
+      "https://github.com/oso95/scroll-world",
+      "https://github.com/enesozturk/dimensional-drawing"
+    ],
+    "note_tweet": null,
+    "items": [
+      {
+        "name": "UI/UX Pro Max Skill",
+        "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+        "website_url": null,
+        "category": "Frontend & UI",
+        "conjunto": "recursos",
+        "tags": [
+          "agent-skills",
+          "ui-ux",
+          "diseno",
+          "tailwind"
+        ],
+        "summary": "Skill de IA con reglas de UI/UX aplicables a cualquier stack para construir interfaces profesionales.",
+        "highlights": [
+          "Reglas de diseño para varias plataformas",
+          "140k estrellas según el tuit"
+        ],
+        "entry_type": "tool"
+      },
+      {
+        "name": "awesome-design-md",
+        "url": "https://github.com/VoltAgent/awesome-design-md",
+        "website_url": null,
+        "category": "Frontend & UI",
+        "conjunto": "inspiracion",
+        "tags": [
+          "design-md",
+          "design-system",
+          "agentes-ia",
+          "diseno"
+        ],
+        "summary": "Design systems de marcas conocidas descritos en Markdown (DESIGN.md) para que los agentes generen UI coherente.",
+        "highlights": [
+          "Un DESIGN.md por marca",
+          "124k estrellas según el tuit"
+        ],
+        "entry_type": "tool"
+      },
+      {
+        "name": "Open Design",
+        "url": "https://github.com/nexu-io/open-design",
+        "website_url": null,
+        "category": "Frontend & UI",
+        "conjunto": "recursos",
+        "tags": [
+          "diseno",
+          "agentes-ia",
+          "local-first",
+          "prototipado"
+        ],
+        "summary": "Alternativa open source a Claude Design: espacio de diseño local-first y colaborativo con agentes de IA.",
+        "highlights": [
+          "Prototipos, webs, apps y dashboards con agentes",
+          "104k estrellas según el tuit"
+        ],
+        "entry_type": "tool"
+      },
+      {
+        "name": "Taste Skill",
+        "url": "https://github.com/Leonxlnx/taste-skill",
+        "website_url": null,
+        "category": "Frontend & UI",
+        "conjunto": "recursos",
+        "tags": [
+          "agent-skills",
+          "anti-slop",
+          "diseno",
+          "frontend"
+        ],
+        "summary": "Skills que dan criterio visual a los agentes de código para evitar el aspecto genérico de la IA.",
+        "highlights": [
+          "Dirección de arte, imágenes de referencia y chequeo en navegador",
+          "103k estrellas según el tuit"
+        ],
+        "entry_type": "tool"
+      },
+      {
+        "name": "Impeccable",
+        "url": "https://github.com/pbakaus/impeccable",
+        "website_url": null,
+        "category": "Frontend & UI",
+        "conjunto": "recursos",
+        "tags": [
+          "agent-skills",
+          "auditoria",
+          "diseno",
+          "anti-slop"
+        ],
+        "summary": "Vocabulario de diseño para agentes de código que redacta el brief, construye y luego revisa su propio resultado.",
+        "highlights": [
+          "Comandos de pulido, crítica y auditoría",
+          "88k estrellas según el tuit"
+        ],
+        "entry_type": "tool"
+      },
+      {
+        "name": "React Bits",
+        "url": "https://github.com/DavidHDev/react-bits",
+        "website_url": null,
+        "category": "Frontend & UI",
+        "conjunto": "recursos",
+        "tags": [
+          "react",
+          "componentes",
+          "animacion",
+          "tailwind"
+        ],
+        "summary": "Librería open source de componentes React animados e interactivos.",
+        "highlights": [
+          "Componentes para React y Next.js",
+          "50k estrellas según el tuit"
+        ],
+        "entry_type": "tool"
+      },
+      {
+        "name": "Emil Kowalski Skills",
+        "url": "https://github.com/emilkowalski/skills",
+        "website_url": null,
+        "category": "Frontend & UI",
+        "conjunto": "recursos",
+        "tags": [
+          "agent-skills",
+          "design-engineering",
+          "animacion"
+        ],
+        "summary": "Skills de design engineering de Emil Kowalski para agentes de código.",
+        "highlights": [
+          "Enfoque en animación e interacción",
+          "50k estrellas según el tuit"
+        ],
+        "entry_type": "tool"
+      },
+      {
+        "name": "Hallmark",
+        "url": "https://github.com/Nutlope/hallmark",
+        "website_url": null,
+        "category": "Frontend & UI",
+        "conjunto": "recursos",
+        "tags": [
+          "agent-skills",
+          "anti-slop",
+          "diseno",
+          "claude-code"
+        ],
+        "summary": "Skill de diseño anti-slop para Claude Code, Cursor y Codex que genera páginas que no parecen hechas por IA.",
+        "highlights": [
+          "Compatible con Claude Code, Cursor y Codex",
+          "35k estrellas según el tuit"
+        ],
+        "entry_type": "tool"
+      },
+      {
+        "name": "DESIGN.md (Google)",
+        "url": "https://github.com/google-labs-code/design.md",
+        "website_url": null,
+        "category": "Frontend & UI",
+        "conjunto": "recursos",
+        "tags": [
+          "design-md",
+          "especificacion",
+          "design-system",
+          "agentes-ia"
+        ],
+        "summary": "Especificación de Google para describir una identidad visual a los agentes de código.",
+        "highlights": [
+          "Formato persistente y estructurado del design system",
+          "29k estrellas según el tuit"
+        ],
+        "entry_type": "tool"
+      },
+      {
+        "name": "Magic UI",
+        "url": "https://github.com/magicuidesign/magicui",
+        "website_url": null,
+        "category": "Frontend & UI",
+        "conjunto": "recursos",
+        "tags": [
+          "react",
+          "tailwind",
+          "componentes",
+          "landing-page"
+        ],
+        "summary": "Componentes animados para landing pages, listos para copiar y pegar.",
+        "highlights": [
+          "React, Tailwind y Motion",
+          "23k estrellas según el tuit"
+        ],
+        "entry_type": "tool"
+      },
+      {
+        "name": "GSAP Skills",
+        "url": "https://github.com/greensock/gsap-skills",
+        "website_url": null,
+        "category": "Frontend & UI",
+        "conjunto": "recursos",
+        "tags": [
+          "gsap",
+          "agent-skills",
+          "animacion",
+          "javascript"
+        ],
+        "summary": "Skills oficiales de GSAP para que los agentes usen bien la librería de animación.",
+        "highlights": [
+          "Buenas prácticas, patrones y plugins de GSAP",
+          "17k estrellas según el tuit"
+        ],
+        "entry_type": "tool"
+      },
+      {
+        "name": "Scroll World",
+        "url": "https://github.com/oso95/scroll-world",
+        "website_url": null,
+        "category": "Frontend & UI",
+        "conjunto": "recursos",
+        "tags": [
+          "agent-skills",
+          "3d",
+          "scroll",
+          "landing-page"
+        ],
+        "summary": "Skill que convierte una marca en una landing page de mundo 3D recorrible con el scroll.",
+        "highlights": [
+          "Páginas fly-through con scroll",
+          "11k estrellas según el tuit"
+        ],
+        "entry_type": "tool"
+      },
+      {
+        "name": "Canvas UI",
+        "url": "https://x.com/BenjaminUIX/status/2131997992727286221",
+        "website_url": null,
+        "category": "Frontend & UI",
+        "conjunto": "recursos",
+        "tags": [
+          "ui",
+          "canvas",
+          "revisar"
+        ],
+        "summary": "Requiere revisión manual: el tuit deja '[Canvas UI link]' sin enlace real. Recurso listado como Canvas UI.",
+        "highlights": [
+          "5k estrellas según el tuit",
+          "Posición 13 de la lista"
+        ],
+        "entry_type": "tool"
+      },
+      {
+        "name": "Dimensional Drawing",
+        "url": "https://github.com/enesozturk/dimensional-drawing",
+        "website_url": null,
+        "category": "Frontend & UI",
+        "conjunto": "recursos",
+        "tags": [
+          "agent-skills",
+          "ui",
+          "diseno",
+          "especificaciones"
+        ],
+        "summary": "Skill que crea dibujos dimensionales de componentes UI al estilo de las fichas técnicas de Apple.",
+        "highlights": [
+          "Spec sheets estilo Apple de tu UI",
+          "715 estrellas según el tuit"
+        ],
+        "entry_type": "tool"
+      }
+    ]
+  },
+  {
+    "tweet_id": "2132142086342234623",
+    "text": "students, your email still has free AI left\n\n&gt; https://t.co/XklYNA7X5r: iAsk Pro free for 1 year, no card\n\n&gt; https://t.co/wfvEUI552f: $100 in API credits for students\n\n&gt; https://t.co/0O887SuAEm: free Education plan with Notion AI trial\n\nbookmark this before finals https://t.co/sivj0OQ9Dr",
+    "author_name": "ＺＥＦＩ",
+    "author_handle": "zefirium",
+    "created_at": "2026-12-13T15:54:21.000Z",
+    "urls": [
+      "https://iask.ai/students",
+      "https://exa.ai/startups",
+      "https://www.notion.com/help/notion-for-education",
+      "https://twitter.com/i/status/2130003477065503024"
+    ],
+    "note_tweet": null,
+    "items": [
+      {
+        "name": "iAsk Pro para estudiantes",
+        "url": "https://iask.ai/students",
+        "website_url": null,
+        "category": "AI & Machine Learning",
+        "conjunto": "producto",
+        "tags": [
+          "estudiantes",
+          "buscador-ia",
+          "promo"
+        ],
+        "summary": "iAsk Pro gratis durante un año para estudiantes, sin tarjeta.",
+        "highlights": [
+          "1 año gratis",
+          "Sin tarjeta"
+        ],
+        "entry_type": "product_showcase"
+      },
+      {
+        "name": "Exa: créditos de API para estudiantes",
+        "url": "https://exa.ai/startups",
+        "website_url": null,
+        "category": "Backend & APIs",
+        "conjunto": "producto",
+        "tags": [
+          "busqueda-web",
+          "api",
+          "estudiantes",
+          "creditos"
+        ],
+        "summary": "Exa ofrece 100 USD en créditos de API a estudiantes.",
+        "highlights": [
+          "100 USD en créditos de API",
+          "Se solicita con el correo de estudiante"
+        ],
+        "entry_type": "product_showcase"
+      },
+      {
+        "name": "Notion para educación",
+        "url": "https://www.notion.com/help/notion-for-education",
+        "website_url": null,
+        "category": "Productivity & Tools",
+        "conjunto": "producto",
+        "tags": [
+          "notion",
+          "estudiantes",
+          "notas",
+          "promo"
+        ],
+        "summary": "Plan Education gratuito de Notion para estudiantes, con prueba de Notion AI.",
+        "highlights": [
+          "Plan Education gratis",
+          "Incluye prueba de Notion AI"
+        ],
+        "entry_type": "product_showcase"
+      }
+    ]
+  },
+  {
+    "tweet_id": "2132083989863395562",
+    "text": "AI creators & filmmakers, take a look at this deal \n\nKeyframe is offering 10,000 FREE credits through its Creator Partnership Program\n\nwhat u get:\n- 10,000 free credits\n- Early access to new features\n- Private creator Discord\n- Referral rewards\n- Potential creator spotlight\n\nhow to apply:\n1. Visit: https://t.co/IcY1WcY0Y7\n2. Submit ur portfolio\n3. Share ur social links & project idea\n4. Waiting for approval\n\n> no fixed follower minimum\n> credits are for accepted partners\n> no guaranteed cash payout",
+    "author_name": "CS",
+    "author_handle": "CallMeCSZ",
+    "created_at": "2026-12-13T12:03:30.000Z",
+    "urls": [
+      "http://keyframe.art/creator-partnership-program"
+    ],
+    "note_tweet": null,
+    "items": [
+      {
+        "name": "Keyframe Creator Partnership Program",
+        "url": "http://keyframe.art/creator-partnership-program",
+        "website_url": null,
+        "category": "Prompts, Art & Video",
+        "conjunto": "producto",
+        "tags": [
+          "video-ia",
+          "creditos",
+          "creadores",
+          "programa-partners"
+        ],
+        "summary": "Programa de Keyframe para creadores y filmmakers de IA que otorga 10.000 créditos gratis a los partners aceptados.",
+        "highlights": [
+          "Se solicita con portafolio, redes e idea de proyecto",
+          "Acceso anticipado, Discord privado y recompensas por referidos",
+          "Créditos solo para aceptados, sin pago garantizado"
+        ],
+        "entry_type": "product_showcase",
+        "company": "Keyframe"
+      }
+    ]
+  },
+  {
+    "tweet_id": "2132250463198122120",
+    "text": "You can learn how hackers break software for free, right in your browser.\n\n𝗽𝘄𝗻.𝗰𝗼𝗹𝗹𝗲𝗴𝗲 is a free cybersecurity education platform. Each topic starts with a lecture, then moves to hands-on challenges. You break programs built to be broken and capture the flag.\n\n𝗬𝗼𝘂'𝗹𝗹 𝗹𝗲𝗮𝗿𝗻:\n→ Linux and the command line\n→ Assembly, and how programs use memory\n→ Reverse engineering (reading programs with no source code)\n→ Web hacking (SQL injection, XSS)\n→ Network attacks and cryptography\n→ Taking over programs, up to the Linux kernel & more\n\nTerminal, VS Code and a full desktop run in your browser to complete challenges, all free.\n\nIt starts from zero and gets hard fast. That's the point.\n\n👉 https://t.co/MPzux3LiaF",
+    "author_name": "Student Offers",
+    "author_handle": "StudentOffersHQ",
+    "created_at": "2026-12-13T23:05:00.000Z",
+    "urls": [
+      "http://pwn.college"
+    ],
+    "note_tweet": null,
+    "items": [
+      {
+        "name": "pwn.college",
+        "url": "http://pwn.college",
+        "website_url": null,
+        "category": "Documentation & Resources",
+        "conjunto": "producto",
+        "tags": [
+          "ciberseguridad",
+          "ctf",
+          "linux",
+          "reversing",
+          "web-hacking"
+        ],
+        "summary": "Plataforma gratuita de educación en ciberseguridad con lecciones y retos prácticos tipo CTF en el navegador.",
+        "highlights": [
+          "Linux, ensamblador, memoria e ingeniería inversa",
+          "Web hacking (SQLi, XSS), redes y criptografía, hasta explotación del kernel",
+          "Terminal, VS Code y escritorio completo en el navegador"
+        ],
+        "entry_type": "product_showcase"
+      }
+    ]
+  },
+  {
+    "tweet_id": "2132113313953718590",
+    "text": "$100,000+ IN FREE AI DEALS TODAY 🤯🔥\n\n1. Fireworks Buildathon — $100,000, build Dec 14-20, free to enter\nhttps://t.co/eFfWZszu5A\n2. Google Jules — 15 coding tasks/day free, opens the PR\nhttps://t.co/ETwsEBJ1k2\n3. Retell AI — $10 credit, about 100 minutes of AI calls\nhttps://t.co/prwTimyRym\n4. NamesLink — free .xyz domain + 1,000 AI credits, no card\nhttps://t.co/o5GSNw0Sh7\n5. Krea — 100 free compute units/day, no card\nhttps://t.co/RY33mgkzrg\n6. Leonardo — 150 free image tokens/day\nhttps://t.co/vCKWpBascD\n7. Railway — $5 free hosting credits/month, no card\nhttps://t.co/F5qbogVPDx\n8. Runway — 125 free video credits, one-time\n\n⚠️ Traps: Runway credits never refill and videos have watermarks. Leonardo free creations are public. The free .xyz renews at $10-13/year, turn off auto-renew.\n\nSave this ASAP, the buildathon starts tomorrow 📌",
+    "author_name": "Tuong",
+    "author_handle": "Hu14951738",
+    "created_at": "2026-12-13T14:00:01.000Z",
+    "urls": [
+      "https://ultra-fast-buildathon.fireworks.ai",
+      "https://jules.google",
+      "https://www.retellai.com/pricing",
+      "https://www.nameslink.com/hugo/en/posts/ai-website-builder-free-domain-2026/",
+      "https://www.krea.ai/pricing",
+      "https://leonardo.ai/pricing",
+      "https://railway.com/pricing"
+    ],
+    "note_tweet": null,
+    "items": [
+      {
+        "name": "Fireworks Ultra-Fast Buildathon",
+        "url": "https://ultra-fast-buildathon.fireworks.ai",
+        "website_url": null,
+        "category": "Trabajo & Freelance",
+        "conjunto": null,
+        "tags": [
+          "hackathon",
+          "fireworks",
+          "ia",
+          "premios"
+        ],
+        "summary": "Buildathon de Fireworks AI con 100.000 USD en premios y entrada gratuita.",
+        "highlights": [
+          "Construcción del 14 al 20 de diciembre",
+          "Inscripción gratuita"
+        ],
+        "entry_type": "job_remote",
+        "company": "Fireworks AI"
+      },
+      {
+        "name": "Google Jules",
+        "url": "https://jules.google",
+        "website_url": null,
+        "category": "Agentes & Protocolo MCP",
+        "conjunto": "producto",
+        "tags": [
+          "agente-codigo",
+          "google",
+          "pull-requests",
+          "free-tier"
+        ],
+        "summary": "Agente de código de Google que resuelve tareas y abre el PR; 15 tareas al día gratis.",
+        "highlights": [
+          "15 tareas de código/día gratis",
+          "Abre el pull request automáticamente"
+        ],
+        "entry_type": "product_showcase",
+        "company": "Google"
+      },
+      {
+        "name": "Retell AI",
+        "url": "https://www.retellai.com/pricing",
+        "website_url": null,
+        "category": "Agentes & Protocolo MCP",
+        "conjunto": "producto",
+        "tags": [
+          "voice-agents",
+          "llamadas",
+          "creditos"
+        ],
+        "summary": "Plataforma de agentes de voz para llamadas con 10 USD de crédito gratis.",
+        "highlights": [
+          "10 USD de crédito",
+          "Unos 100 minutos de llamadas con IA"
+        ],
+        "entry_type": "product_showcase"
+      },
+      {
+        "name": "NamesLink: dominio .xyz gratis",
+        "url": "https://www.nameslink.com/hugo/en/posts/ai-website-builder-free-domain-2026/",
+        "website_url": null,
+        "category": "DevOps & Cloud",
+        "conjunto": "producto",
+        "tags": [
+          "dominio",
+          "xyz",
+          "creditos",
+          "website-builder"
+        ],
+        "summary": "Dominio .xyz gratis más 1.000 créditos de IA en el constructor de webs de NamesLink, sin tarjeta.",
+        "highlights": [
+          "Sin tarjeta",
+          "Renueva a 10-13 USD/año: desactivar la autorrenovación"
+        ],
+        "entry_type": "product_showcase"
+      },
+      {
+        "name": "Krea (créditos diarios)",
+        "url": "https://www.krea.ai/pricing",
+        "website_url": null,
+        "category": "Prompts, Art & Video",
+        "conjunto": "producto",
+        "tags": [
+          "generacion-imagenes",
+          "video-ia",
+          "free-tier"
+        ],
+        "summary": "Plataforma creativa de IA con 100 unidades de cómputo gratis al día, sin tarjeta.",
+        "highlights": [
+          "100 unidades de cómputo/día",
+          "Sin tarjeta"
+        ],
+        "entry_type": "product_showcase"
+      },
+      {
+        "name": "Leonardo (tokens diarios)",
+        "url": "https://leonardo.ai/pricing",
+        "website_url": null,
+        "category": "Prompts, Art & Video",
+        "conjunto": "producto",
+        "tags": [
+          "generacion-imagenes",
+          "free-tier"
+        ],
+        "summary": "Generador de imágenes con IA con 150 tokens diarios gratis.",
+        "highlights": [
+          "150 tokens/día",
+          "Las creaciones gratuitas son públicas"
+        ],
+        "entry_type": "product_showcase"
+      },
+      {
+        "name": "Railway (créditos de hosting)",
+        "url": "https://railway.com/pricing",
+        "website_url": null,
+        "category": "DevOps & Cloud",
+        "conjunto": "producto",
+        "tags": [
+          "hosting",
+          "paas",
+          "free-tier"
+        ],
+        "summary": "Plataforma de hosting con 5 USD de créditos gratis al mes, sin tarjeta.",
+        "highlights": [
+          "5 USD/mes en créditos",
+          "Sin tarjeta"
+        ],
+        "entry_type": "product_showcase"
+      },
+      {
+        "name": "Runway (créditos de video)",
+        "url": "https://x.com/Hu14951738/status/2132113313953718590",
+        "website_url": null,
+        "category": "Prompts, Art & Video",
+        "conjunto": "producto",
+        "tags": [
+          "video-ia",
+          "generacion-video",
+          "creditos",
+          "revisar"
+        ],
+        "summary": "Requiere revisión manual: el tuit no enlaza Runway. Generador de video con IA con 125 créditos gratis de una sola vez.",
+        "highlights": [
+          "125 créditos únicos que no se recargan",
+          "Los videos gratuitos llevan marca de agua"
+        ],
+        "entry_type": "product_showcase"
+      }
+    ]
+  }
+]

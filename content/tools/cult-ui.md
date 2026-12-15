@@ -7,16 +7,18 @@ tags:
   - shadcn
   - componentes
   - react
+  - ui
 status: to_try
 date_added: '2026-11-20'
 created_at: '2026-11-20T04:21:04.889Z'
-updated_at: '2026-11-20T04:21:05.625Z'
+updated_at: '2026-12-15T04:24:40.741Z'
 source_tweet: 'https://x.com/csaba_kissi/status/2123331796217868570'
 source_tweets:
   - 'https://x.com/csaba_kissi/status/2123331796217868570'
   - 'https://x.com/BenjaminUIX/status/2123340929633550834'
-author: BenjaminUIX
-author_handle: BenjaminUIX
+  - 'https://x.com/craftworkdesign/status/2132507502763798946'
+author: Craftwork
+author_handle: craftworkdesign
 entry_type: tool
 company: Csaba Kissi
 classified_by: Importado del vault

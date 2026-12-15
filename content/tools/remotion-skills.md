@@ -15,7 +15,7 @@ tags:
 status: to_try
 date_added: '2026-11-05'
 created_at: '2026-11-05T03:40:13.003Z'
-updated_at: '2026-12-12T04:17:48.185Z'
+updated_at: '2026-12-15T04:24:41.626Z'
 source_tweet: 'https://x.com/Lucy_love_AI/status/2110203192831303920'
 source_tweets:
   - 'https://x.com/Lucy_love_AI/status/2110203192831303920'
@@ -26,8 +26,9 @@ source_tweets:
   - 'https://x.com/brunosolenne/status/2127108234292912266'
   - 'https://x.com/flxrnc/status/2127508040735957029'
   - 'https://x.com/sentient_agency/status/2130961418883318271'
-author: Sentient
-author_handle: sentient_agency
+  - 'https://x.com/maxinspo/status/2132094639792423271'
+author: Max
+author_handle: maxinspo
 entry_type: tool
 company: Remotion
 classified_by: Importado del vault
