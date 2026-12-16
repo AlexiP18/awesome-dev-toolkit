@@ -13,17 +13,19 @@ tags:
   - voice-agents
   - agentes-ia
   - ejemplos
+  - agentes
 stars: 144026
 status: to_try
 date_added: '2026-11-06'
 created_at: '2026-11-06T18:16:38.632Z'
-updated_at: '2026-12-06T04:24:51.882Z'
+updated_at: '2026-12-16T04:15:02.108Z'
 source_tweet: 'https://x.com/ErickSky/status/2075961044007039060'
 source_tweets:
   - 'https://x.com/ErickSky/status/2075961044007039060'
   - 'https://x.com/WasimShips/status/2129211879440662876'
-author: Wasim
-author_handle: WasimShips
+  - 'https://x.com/RoundtableSpace/status/2132547419904614765'
+author: 0xMarioNawfal
+author_handle: RoundtableSpace
 entry_type: tool
 company: Shubham Saboo
 classified_by: Importado del vault

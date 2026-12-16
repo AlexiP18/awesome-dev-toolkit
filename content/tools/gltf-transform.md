@@ -1,7 +1,8 @@
 ---
 name: glTF Transform
 url: 'https://github.com/donmccurdy/glTF-Transform'
-category: Frontend & UI
+category: 'Prompts, Art & Video'
+conjunto: recursos
 tags:
   - gltf
   - 3d
@@ -11,17 +12,21 @@ tags:
   - node.js
   - mesh-processing
   - scene-graph
+  - optimizacion
 stars: 2058
 status: to_try
 date_added: '2026-11-02'
 created_at: '2026-11-02T17:19:17.277Z'
+updated_at: '2026-12-16T04:15:06.662Z'
 source_tweet: 'https://x.com/e1genqq/status/2114445900131013003'
-author: eigen
-author_handle: e1genqq
+source_tweets:
+  - 'https://x.com/e1genqq/status/2114445900131013003'
+  - 'https://x.com/RoundtableSpace/status/2132366225657205237'
+author: 0xMarioNawfal
+author_handle: RoundtableSpace
 entry_type: tool
 company: donmccurdy
-classified_by: Google Gemini (Flash)
-conjunto: recursos
+classified_by: Importado del vault
 ---
 # glTF Transform
 

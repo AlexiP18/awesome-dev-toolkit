@@ -19,13 +19,14 @@ stars: 111866
 status: to_try
 date_added: '2026-11-03'
 created_at: '2026-11-03T17:59:00.237Z'
-updated_at: '2026-11-22T04:14:33.928Z'
+updated_at: '2026-12-16T04:15:03.289Z'
 source_tweet: 'https://x.com/Marlenuii/status/2111419391271186795'
 source_tweets:
   - 'https://x.com/Marlenuii/status/2111419391271186795'
   - 'https://x.com/JustRepo/status/2124125088098226314'
-author: REPO
-author_handle: JustRepo
+  - 'https://x.com/stopslopai/status/2132502133333242105'
+author: stopslopai
+author_handle: stopslopai
 entry_type: tool
 company: REPO
 classified_by: Importado del vault

@@ -17,7 +17,7 @@ stars: 19692
 status: to_try
 date_added: '2026-11-05'
 created_at: '2026-11-05T03:40:13.005Z'
-updated_at: '2026-12-15T04:24:41.891Z'
+updated_at: '2026-12-16T04:15:07.904Z'
 source_tweet: 'https://x.com/Lucy_love_AI/status/2110203192831303920'
 source_tweets:
   - 'https://x.com/Lucy_love_AI/status/2110203192831303920'
@@ -25,8 +25,9 @@ source_tweets:
   - 'https://x.com/WasimShips/status/2126356476700610837'
   - 'https://x.com/brunosolenne/status/2127108234292912266'
   - 'https://x.com/maxinspo/status/2132094639792423271'
-author: Max
-author_handle: maxinspo
+  - 'https://x.com/nikosolenne/status/2132251194533822661'
+author: niko.
+author_handle: nikosolenne
 entry_type: tool
 company: Motion Canvas
 classified_by: Importado del vault

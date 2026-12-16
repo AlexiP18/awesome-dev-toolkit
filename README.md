@@ -2,8 +2,8 @@
 
 > Colección curada en **3 apartados esenciales** (Herramientas, Consejos Técnicos y Trabajo Remoto/Freelance) y clasificada por **Conjuntos** (📦 Recursos, 💡 Inspiración, 🚀 Producto y 🧠 Consejos) descubiertos en **X/Twitter**, sincronizados automáticamente con notas individuales de **Obsidian** y un catálogo interactivo con IA.
 
-[![Herramientas](https://img.shields.io/badge/🛠️_Herramientas-1269-blue?style=for-the-badge)]()
-[![Consejos](https://img.shields.io/badge/💡_Consejos-46-8E75C2?style=for-the-badge)]()
+[![Herramientas](https://img.shields.io/badge/🛠️_Herramientas-1342-blue?style=for-the-badge)]()
+[![Consejos](https://img.shields.io/badge/💡_Consejos-47-8E75C2?style=for-the-badge)]()
 [![Trabajo Remoto](https://img.shields.io/badge/💼_Trabajo_Remoto-83-0284C7?style=for-the-badge)]()
 [![Obsidian Ready](https://img.shields.io/badge/Obsidian-Segundo_Cerebro-7C3AED?style=for-the-badge&logo=obsidian)]()
 
@@ -11,17 +11,23 @@
 
 ## 📑 Los 3 Apartados del Toolkit
 
-- [🛠️ Apartado 1: Herramientas de Desarrollo](#-apartado-1-herramientas--repositorios-de-software-1269) (1269)
-- [💡 Apartado 2: Consejos Técnicos & Buenas Prácticas](#-apartado-2-consejos-técnicos--buenas-prácticas-46) (46)
+- [🛠️ Apartado 1: Herramientas de Desarrollo](#-apartado-1-herramientas--repositorios-de-software-1342) (1342)
+- [💡 Apartado 2: Consejos Técnicos & Buenas Prácticas](#-apartado-2-consejos-técnicos--buenas-prácticas-47) (47)
 - [💼 Apartado 3: Trabajo Remoto & Freelance](#-apartado-3-trabajo-remoto--oportunidades-freelance-83) (83)
 
 ---
 
-## 🛠️ Apartado 1: Herramientas & Repositorios de Software (1269)
+## 🛠️ Apartado 1: Herramientas & Repositorios de Software (1342)
 
 > Bibliotecas, utilidades CLI, herramientas de desarrollo, devtools, productos técnicos y hardware guardados desde X.
 
-### 🛠️ CLI & Terminal (25)
+### 🛠️ CLI & Terminal (27)
+
+- **[Blackbird](https://github.com/antoniaci/blackbird)** `📦 Recursos` (`🏢 0xMarioNawfal`) [𝕏 Tweet](https://x.com/RoundtableSpace/status/2132577618343956677) `🟡 Por probar`  
+  Herramienta OSINT en Python que busca cuentas asociadas a un usuario o correo en cientos de sitios. [📝 Ver ficha](content/tools/blackbird.md) `#osint` `#python` `#seguridad`
+
+- **[pastel](https://github.com/sharkdp/pastel)** `📦 Recursos` (`🏢 clayo`) [𝕏 Tweet](https://x.com/0xclayo/status/2132607885041426920) `🟡 Por probar`  
+  Herramienta de línea de comandos para generar, analizar, convertir y mezclar colores. [📝 Ver ficha](content/tools/pastel.md) `#cli` `#colores` `#rust`
 
 - **[BBOT](https://github.com/blacklanternsecurity/bbot)** `📦 Recursos` (`🏢 Cabs`) [𝕏 Tweet](https://x.com/ecapridev/status/2131079184491700475) `🟡 Por probar`  
   Escáner OSINT recursivo de Black Lantern Security para reconocimiento y enumeración de superficie de ataque. [📝 Ver ficha](content/tools/bbot.md) `#osint` `#seguridad` `#recon` `#python`
@@ -98,7 +104,64 @@
 - **[Lazygit](https://github.com/jesseduffield/lazygit)** `📦 Recursos` (`👤 Jesse Duffield`) ⭐ **52,000** [𝕏 Tweet](https://x.com/jesseduffield/status/123456789) `🟢 En uso`  
   Una interfaz de usuario de terminal simple y rápida para comandos de git, escrita en Go con gocui. [📝 Ver ficha](content/tools/lazygit.md) `#git` `#terminal` `#go` `#productivity`
 
-### 🎨 Frontend & UI (369)
+### 🎨 Frontend & UI (386)
+
+- **[Creating Oneshot Hero Landing Pages](https://github.com/nroadley/Creating-Oneshot-Hero-Landing-Pages)** `🧠 Consejos` (`🏢 EL KHOMSSI ABDERRAHIM⏳`) [𝕏 Tweet](https://x.com/AKhomssi/status/2132536851114451083) `🟡 Por probar`  
+  Skill de Antigravity para diseñar y construir heros de landing pages con video y parallax desde un solo prompt. [📝 Ver ficha](content/tools/creating-oneshot-hero-landing-pages.md) `#antigravity` `#landing-pages` `#parallax` `#agent-skills`
+
+- **[StyleSeed](https://github.com/bitjaru/styleseed)** `🧠 Consejos` (`🏢 clayo`) [𝕏 Tweet](https://x.com/0xclayo/status/2132607885041426920) `🟡 Por probar`  
+  Motor de método de diseño para Claude Code, Codex y Cursor: una skill de agente con 22 flujos internos para criterios de diseño consistentes. [📝 Ver ficha](content/tools/styleseed.md) `#agent-skills` `#diseno` `#claude-code` `#codex`
+
+- **[SnapDOM](https://github.com/zumerlab/snapdom)** `📦 Recursos` (`🏢 clayo`) [𝕏 Tweet](https://x.com/0xclayo/status/2132607885041426920) `🟡 Por probar`  
+  Motor de alto rendimiento para capturar nodos del DOM y convertirlos en imágenes nítidas u otros formatos. [📝 Ver ficha](content/tools/snapdom.md) `#dom` `#captura` `#javascript`
+
+- **[SVGL](https://github.com/pheralb/svgl)** `📦 Recursos` (`🏢 clayo`) [𝕏 Tweet](https://x.com/0xclayo/status/2132607885041426920) `🟡 Por probar`  
+  Librería de logos SVG de marcas, construida con SvelteKit y Tailwind CSS. [📝 Ver ficha](content/tools/svgl.md) `#svg` `#logos` `#sveltekit`
+
+- **[Lobe Icons](https://github.com/lobehub/lobe-icons)** `📦 Recursos` (`🏢 clayo`) [𝕏 Tweet](https://x.com/0xclayo/status/2132607885041426920) `🟡 Por probar`  
+  Logos de marcas de IA y LLM como componentes para React y React Native, en SVG, PNG y WebP. [📝 Ver ficha](content/tools/lobe-icons.md) `#iconos` `#react` `#logos-ia`
+
+- **[Meteocons](https://github.com/basmilius/meteocons)** `📦 Recursos` (`🏢 clayo`) [𝕏 Tweet](https://x.com/0xclayo/status/2132607885041426920) `🟡 Por probar`  
+  Iconos del clima animados y hechos a mano. [📝 Ver ficha](content/tools/meteocons.md) `#iconos` `#clima` `#animacion`
+
+- **[itshover](https://github.com/itshover/itshover)** `📦 Recursos` (`🏢 clayo`) [𝕏 Tweet](https://x.com/0xclayo/status/2132607885041426920) `🟡 Por probar`  
+  Iconos que se animan al pasar el cursor. [📝 Ver ficha](content/tools/itshover.md) `#iconos` `#animacion` `#hover`
+
+- **[Animated Icons (pqoqubbw)](https://github.com/pqoqubbw/icons)** `📦 Recursos` (`🏢 clayo`) [𝕏 Tweet](https://x.com/0xclayo/status/2132607885041426920) `🟡 Por probar`  
+  Iconos animados con estilo Lucide cuidadosamente diseñados. [📝 Ver ficha](content/tools/animated-icons-pqoqubbw.md) `#iconos` `#animacion` `#lucide`
+
+- **[World Traditional Colors](https://github.com/nevertoday/world-traditional-colors)** `💡 Inspiración` (`🏢 clayo`) [𝕏 Tweet](https://x.com/0xclayo/status/2132607885041426920) `🟡 Por probar`  
+  Colección de colores tradicionales con nombre de todo el mundo y herramienta de paletas; la primera serie son 742 colores tradicionales chinos. [📝 Ver ficha](content/tools/world-traditional-colors.md) `#colores` `#paletas` `#diseno`
+
+- **[Recursive](https://github.com/arrowtype/recursive)** `📦 Recursos` (`🏢 clayo`) [𝕏 Tweet](https://x.com/0xclayo/status/2132607885041426920) `🟡 Por probar`  
+  Familia de fuente variable que va de monoespaciada a sans, pensada para código e interfaces. [📝 Ver ficha](content/tools/recursive.md) `#tipografia` `#variable-font` `#ui`
+
+- **[Motion Anything](https://github.com/nexu-io/motion-anything)** `📦 Recursos` (`🏢 clayo`) [𝕏 Tweet](https://x.com/0xclayo/status/2132607885041426920) `🟡 Por probar`  
+  Motor de animación agéntico y nativo de chat: describes la sensación y tu IA entrega la animación. [📝 Ver ficha](content/tools/motion-anything.md) `#animacion` `#agentes-ia` `#motion`
+
+- **[css-doodle](https://github.com/css-doodle/css-doodle)** `📦 Recursos` (`🏢 clayo`) [𝕏 Tweet](https://x.com/0xclayo/status/2132607885041426920) `🟡 Por probar`  
+  Web component para arte visual y creative coding con patrones generativos en CSS. [📝 Ver ficha](content/tools/css-doodle.md) `#css` `#web-components` `#arte-generativo`
+
+- **[UI Components (starc007)](https://github.com/starc007/ui-components)** `📦 Recursos` (`🏢 clayo`) [𝕏 Tweet](https://x.com/0xclayo/status/2132607885041426920) `🟡 Por probar`  
+  Componentes animados gratuitos para React, Next.js y React Native. [📝 Ver ficha](content/tools/ui-components-starc007.md) `#react` `#nextjs` `#react-native` `#animacion`
+
+- **[Kokonut UI](https://github.com/kokonut-labs/kokonutui)** `📦 Recursos` (`🏢 clayo`) [𝕏 Tweet](https://x.com/0xclayo/status/2132607885041426920) `🟡 Por probar`  
+  Más de 100 componentes React de código abierto para apps de chat y agentes de IA, con Tailwind CSS, Motion y shadcn/ui. [📝 Ver ficha](content/tools/kokonut-ui.md) `#react` `#tailwind` `#shadcn` `#componentes`
+
+- **[Motion Design Skill](https://github.com/LottieFiles/motion-design-skill)** `🧠 Consejos` (`🏢 stopslopai`) [𝕏 Tweet](https://x.com/stopslopai/status/2132502133333242105) `🟡 Por probar`  
+  Skill de LottieFiles con principios universales de motion design para agentes: timing, easing, coreografía y principios de animación Disney adaptados a UI. [📝 Ver ficha](content/tools/motion-design-skill.md) `#motion-design` `#agent-skills` `#animacion` `#lottie`
+
+- **[Landing Gallery](https://landing.gallery/)** `💡 Inspiración` (`🏢 Csaba Kissi`) [𝕏 Tweet](https://x.com/csaba_kissi/status/2132747919640129946) `🟡 Por probar`  
+  Galería con unas 2.000 landing pages de ejemplo para inspirarse. [📝 Ver ficha](content/tools/landing-gallery.md) `#landing-pages` `#galeria` `#diseno-web`
+
+- **[CodeFronts](https://codefronts.com/)** `📦 Recursos` (`🏢 Csaba Kissi`) [𝕏 Tweet](https://x.com/csaba_kissi/status/2132747919640129946) `🟡 Por probar`  
+  Sitio con componentes y animaciones gratuitas hechas con Tailwind CSS. [📝 Ver ficha](content/tools/codefronts.md) `#tailwind` `#componentes` `#animaciones`
+
+- **[Small Bits](https://smallbits.design/)** `📦 Recursos` (`🏢 Csaba Kissi`) [𝕏 Tweet](https://x.com/csaba_kissi/status/2132747919640129946) `🟡 Por probar`  
+  Colección de más de 290 iconos pixel art gratuitos para proyectos web. [📝 Ver ficha](content/tools/small-bits.md) `#iconos` `#pixel-art` `#diseno`
+
+- **[Materia UI](https://github.com/bruceblay/materia-ui)** `📦 Recursos` (`🏢 Csaba Kissi`) [🌐 Web](https://materia-ui.com/) [𝕏 Tweet](https://x.com/csaba_kissi/status/2132747919640129946) `🟡 Por probar`  
+  Librería de 45 componentes React gratuitos con estética de RPG. [📝 Ver ficha](content/tools/materia-ui.md) `#react` `#componentes` `#rpg` `#typescript`
 
 - **[Dimensional Drawing](https://github.com/enesozturk/dimensional-drawing)** `📦 Recursos` (`🏢 BenjaminUIX`) [𝕏 Tweet](https://x.com/BenjaminUIX/status/2131997992727286221) `🟡 Por probar`  
   Skill que crea dibujos dimensionales de componentes UI al estilo de las fichas técnicas de Apple. [📝 Ver ficha](content/tools/dimensional-drawing.md) `#agent-skills` `#ui` `#diseno` `#especificaciones`
@@ -289,6 +352,9 @@
 - **[Frontend Slides](https://github.com/zarazhangrui/frontend-slides)** `📦 Recursos` (`🏢 BenjaminUIX`) [𝕏 Tweet](https://x.com/BenjaminUIX/status/2127296828081357196) `🟡 Por probar`  
   Skill para crear presentaciones de diapositivas en HTML usando las capacidades frontend de un agente de código. [📝 Ver ficha](content/tools/frontend-slides.md) `#presentaciones` `#html` `#agent-skills` `#slides`
 
+- **[Tegaki](https://github.com/gkurt/tegaki)** `📦 Recursos` (`🏢 Yarad`) [𝕏 Tweet](https://x.com/Yarad_ai/status/2126411485404332200) `🟡 Por probar`  
+  Repositorio para generar animaciones de escritura a mano usando fuentes reales. [📝 Ver ficha](content/tools/tegaki.md) `#animacion` `#tipografia` `#video` `#web`
+
 - **[UI Playbook](https://uiplaybook.dev/)** `📦 Recursos` (`🏢 sid 🌱`) [𝕏 Tweet](https://x.com/notcodesid/status/2126712721211269184) `🟡 Por probar`  
   Recurso de componentes de UI recomendado para construir interfaces. [📝 Ver ficha](content/tools/ui-playbook.md) `#componentes-ui` `#ui` `#frontend`
 
@@ -317,16 +383,13 @@
   Más de 900 iconos SVG gratuitos en 5 estilos. [📝 Ver ficha](content/tools/rune-icons.md) `#iconos` `#svg` `#gratis`
 
 - **[Konva](https://github.com/konvajs/konva)** `📦 Recursos` (`🏢 Wasim`) [𝕏 Tweet](https://x.com/WasimShips/status/2126356476700610837) `🟡 Por probar`  
-  Framework de Canvas 2D en JavaScript para apps interactivas. [📝 Ver ficha](content/tools/konva.md) `#canvas` `#javascript` `#2d` `#graficos` `#editor`
-
-- **[Lume](https://github.com/lume/lume)** `📦 Recursos` (`🏢 Wasim`) [𝕏 Tweet](https://x.com/WasimShips/status/2126356476700610837) `🟡 Por probar`  
-  Elementos HTML para crear experiencias 3D en la web. [📝 Ver ficha](content/tools/lume.md) `#3d` `#webgl` `#html` `#web-components`
+  Framework de Canvas 2D en JavaScript para apps interactivas. [📝 Ver ficha](content/tools/konva.md) `#canvas` `#javascript` `#2d` `#graficos` `#editor` `#graficos-2d`
 
 - **[TweenJS](https://github.com/CreateJS/TweenJS)** `📦 Recursos` (`🏢 Wasim`) [𝕏 Tweet](https://x.com/WasimShips/status/2126356476700610837) `🟡 Por probar`  
   Librería de tweening de CreateJS. [📝 Ver ficha](content/tools/tweenjs.md) `#tweening` `#javascript` `#createjs` `#animacion`
 
 - **[Two.js](https://github.com/jonobr1/two.js)** `📦 Recursos` (`🏢 Wasim`) [𝕏 Tweet](https://x.com/WasimShips/status/2126356476700610837) `🟡 Por probar`  
-  API de dibujo 2D en JavaScript para SVG, Canvas y WebGL. [📝 Ver ficha](content/tools/twojs.md) `#2d` `#javascript` `#canvas` `#svg` `#webgl`
+  API de dibujo 2D en JavaScript para SVG, Canvas y WebGL. [📝 Ver ficha](content/tools/twojs.md) `#2d` `#javascript` `#canvas` `#svg` `#webgl` `#graficos-2d`
 
 - **[Shifty](https://github.com/jeremyckahn/shifty)** `📦 Recursos` (`🏢 Wasim`) [𝕏 Tweet](https://x.com/WasimShips/status/2126356476700610837) `🟡 Por probar`  
   Motor de tweening en JavaScript. [📝 Ver ficha](content/tools/shifty.md) `#tweening` `#javascript` `#animacion` `#typescript`
@@ -967,9 +1030,6 @@
 - **[React Three Rapier](https://github.com/pmndrs/react-three-rapier)** `📦 Recursos` (`🏢 Poimandres (pmndrs)`) ⭐ **1,526** [𝕏 Tweet](https://x.com/Lucy_love_AI/status/2110203192831303920) `🟡 Por probar`  
   Integración del motor de físicas Rapier (Rust/WASM) con React Three Fiber para añadir colisiones, cuerpos rígidos y joints a escenas 3D declarativas. [📝 Ver ficha](content/tools/react-three-rapier.md) `#physics` `#3d` `#react-three-fiber` `#rapier` `#wasm`
 
-- **[React Three Fiber](https://github.com/pmndrs/react-three-fiber)** `📦 Recursos` (`🏢 Poimandres (pmndrs)`) [🌐 Web](https://r3f.docs.pmnd.rs/) [𝕏 Tweet](https://x.com/Lucy_love_AI/status/2110203192831303920) `🟡 Por probar`  
-  Renderer declarativo de Three.js para React que permite construir escenas 3D como árbol de componentes con estado, hooks y props reactivos. [📝 Ver ficha](content/tools/react-three-fiber.md) `#react` `#3d` `#threejs` `#webgl` `#renderer`
-
 - **[dotLottie Web](https://github.com/LottieFiles/dotlottie-web)** `📦 Recursos` (`🏢 LottieFiles`) ⭐ **938** [🌐 Web](https://dotlottie.io/) [𝕏 Tweet](https://x.com/Lucy_love_AI/status/2110203192831303920) `🟡 Por probar`  
   Reproductor web de alto rendimiento para Lottie y dotLottie basado en Rust y WASM, con soporte de React, Vue, Svelte, Solid y Web Components. [📝 Ver ficha](content/tools/dotlottie-web.md) `#lottie` `#animation` `#wasm` `#web-components` `#react` `#animacion-vectorial` `#javascript`
 
@@ -1138,9 +1198,6 @@
 - **[AI Design Skills](https://github.com/elayadesign/ai-design-skills)** `💡 Inspiración` (`🏢 elayadesign`) ⭐ **13,629** [𝕏 Tweet](https://x.com/CY160909/status/2114213361982296227) `🟡 Por probar`  
   Colección de habilidades de diseño de UI/UX de código abierto para herramientas de programación impulsadas por IA, centrada en la generación de landing pages con un enfoque estético y funcional. [📝 Ver ficha](content/tools/ai-design-skills.md) `#ai` `#design` `#frontend` `#cursor` `#ui` `#skills` `#landing-page` `#automation` `#github` `#ia` `#coding-assistant`
 
-- **[glTF Transform](https://github.com/donmccurdy/glTF-Transform)** `📦 Recursos` (`🏢 donmccurdy`) ⭐ **2,058** [𝕏 Tweet](https://x.com/e1genqq/status/2114445900131013003) `🟡 Por probar`  
-  Un SDK para JavaScript y TypeScript que permite la optimización, compresión y manipulación de assets 3D en formato glTF 2.0, tanto en el navegador como en Node.js, para mejorar el rendimiento. [📝 Ver ficha](content/tools/gltf-transform.md) `#gltf` `#3d` `#optimization` `#compression` `#typescript` `#node.js` `#mesh-processing` `#scene-graph`
-
 - **[tsParticles](https://github.com/tsparticles/tsparticles)** `📦 Recursos` (`🏢 tsparticles`) ⭐ **9,068** [𝕏 Tweet](https://x.com/e1genqq/status/2114445900131013003) `🟡 Por probar`  
   Una librería TypeScript para crear fácilmente efectos de partículas altamente personalizables, como explosiones de confeti y fuegos artificiales, que se pueden usar como fondos animados para sitios web y aplicaciones. [📝 Ver ficha](content/tools/tsparticles.md) `#particle-effects` `#animations` `#javascript` `#typescript` `#react` `#vue` `#angular` `#web-components` `#animated-backgrounds` `#confetti`
 
@@ -1207,7 +1264,13 @@
 - **[taste-skill](https://github.com/Leonxlnx/taste-skill)** `📦 Recursos` (`🏢 Sujay.`) ⭐ **102,562** [🌐 Web](https://tasteskill.dev/) [𝕏 Tweet](https://x.com/Fluyeporlaweb/status/1987654321098765432) `🟡 Por probar`  
   Herramienta que dota a los agentes de código de habilidades de dirección de arte, permitiéndoles diseñar interfaces web con un estilo más humano y referencias reales, evitando el aspecto genérico generado por la IA. [📝 Ver ficha](content/tools/taste-skill.md) `#agent-skills` `#ai-agents` `#anti-slop` `#claude-code` `#codex` `#cursor` `#design-system` `#frontend` `#landing-page` `#ui-design` `#web-design` `#design` `#code-generation` `#diseno` `#motion` `#estilo` `#agent-skill` `#ui` `#diseno-web` `#anti-ai-slop` `#direccion-de-arte`
 
-### ⚙️ Backend & APIs (55)
+### ⚙️ Backend & APIs (57)
+
+- **[cryptofeed](https://github.com/bmoscon/cryptofeed)** `📦 Recursos` (`🏢 Ethan Lin`) [𝕏 Tweet](https://x.com/EthanLinAI/status/2132692228011413645) `🟡 Por probar`  
+  Framework WebSocket en Python que unifica datos de mercado cripto en tiempo real de varios exchanges con una sola interfaz de callbacks. [📝 Ver ficha](content/tools/cryptofeed.md) `#python` `#websocket` `#crypto` `#market-data`
+
+- **[Takumi](https://github.com/kane50613/takumi)** `📦 Recursos` (`🏢 clayo`) [𝕏 Tweet](https://x.com/0xclayo/status/2132607885041426920) `🟡 Por probar`  
+  Renderiza JSX, HTML y CSS a imágenes, SVG o PDF sin navegador headless; útil para imágenes OG. [📝 Ver ficha](content/tools/takumi.md) `#og-images` `#jsx` `#renderizado`
 
 - **[Exa: créditos de API para estudiantes](https://exa.ai/startups)** `🚀 Producto` (`🏢 ＺＥＦＩ`) [𝕏 Tweet](https://x.com/zefirium/status/2132142086342234623) `🎓 Promo Académica` `🟡 Por probar`  
   Exa ofrece 100 USD en créditos de API a estudiantes. [📝 Ver ficha](content/tools/exa-crditos-de-api-para-estudiantes.md) `#busqueda-web` `#api` `#estudiantes` `#creditos`
@@ -1544,7 +1607,43 @@
 - **[Sevalla.com Hosting](https://sevalla.com/)** `🚀 Producto` (`🏢 Csaba Kissi`) [𝕏 Tweet](https://x.com/csaba_kissi/status/2112068533924626841) `🟡 Por probar`  
   Un servicio de hosting full-stack que soporta múltiples lenguajes de programación como PHP, JavaScript, Go y Python, ideal para desplegar aplicaciones completas. [📝 Ver ficha](content/tools/sevallacom-hosting.md) `#deploy` `#cloud` `#infraestructura` `#hosting` `#full-stack` `#php` `#javascript` `#go` `#python` `#backend` `#paas`
 
-### 🤖 AI & Machine Learning (169)
+### 🤖 AI & Machine Learning (181)
+
+- **[Gladia](https://gladia.io/pricing)** `🚀 Producto` (`🏢 Tuong`) [𝕏 Tweet](https://x.com/Hu14951738/status/2132641798568792288) `🟡 Por probar`  
+  API de transcripción de audio que ofrece un crédito único de 50 € sin tarjeta, válido un año (unas 294 horas en modo asíncrono). [📝 Ver ficha](content/tools/gladia.md) `#transcripcion` `#speech-to-text` `#api`
+
+- **[CARLA](https://github.com/carla-simulator/carla)** `📦 Recursos` (`🏢 Martin`) [🌐 Web](https://carla.org/) [𝕏 Tweet](https://x.com/0x_meden/status/2132918067692789790) `🟡 Por probar`  
+  Simulador de código abierto para investigación en conducción autónoma. [📝 Ver ficha](content/tools/carla.md) `#conduccion-autonoma` `#simulador` `#cpp`
+
+- **[gym-pybullet-drones](https://github.com/learnsyslab/gym-pybullet-drones)** `📦 Recursos` (`🏢 Martin`) [𝕏 Tweet](https://x.com/0x_meden/status/2132918067692789790) `🟡 Por probar`  
+  Entornos Gymnasium sobre PyBullet para aprendizaje por refuerzo del control de cuadricópteros, de uno o varios agentes. [📝 Ver ficha](content/tools/gym-pybullet-drones.md) `#drones` `#reinforcement-learning` `#pybullet` `#gymnasium`
+
+- **[robosuite](https://github.com/ARISE-Initiative/robosuite)** `📦 Recursos` (`🏢 Martin`) [🌐 Web](https://robosuite.ai/) [𝕏 Tweet](https://x.com/0x_meden/status/2132918067692789790) `🟡 Por probar`  
+  Framework modular de simulación y benchmark para aprendizaje de robots. [📝 Ver ficha](content/tools/robosuite.md) `#robotica` `#robot-learning` `#benchmark` `#python`
+
+- **[RoboCasa](https://github.com/robocasa/robocasa)** `📦 Recursos` (`🏢 Martin`) [🌐 Web](https://robocasa.ai/) [𝕏 Tweet](https://x.com/0x_meden/status/2132918067692789790) `🟡 Por probar`  
+  Simulación a gran escala de tareas domésticas cotidianas para entrenar robots generalistas. [📝 Ver ficha](content/tools/robocasa.md) `#robotica` `#simulacion` `#dataset` `#python`
+
+- **[Drake](https://github.com/RobotLocomotion/drake)** `📦 Recursos` (`🏢 Martin`) [🌐 Web](https://drake.mit.edu/) [𝕏 Tweet](https://x.com/0x_meden/status/2132918067692789790) `🟡 Por probar`  
+  Herramientas para diseño basado en modelos y verificación de sistemas robóticos, desarrolladas en el MIT. [📝 Ver ficha](content/tools/drake.md) `#robotica` `#control` `#cpp` `#python`
+
+- **[Gazebo Sim](https://github.com/gazebosim/gz-sim)** `📦 Recursos` (`🏢 Martin`) [🌐 Web](https://gazebosim.org/) [𝕏 Tweet](https://x.com/0x_meden/status/2132918067692789790) `🟡 Por probar`  
+  Última versión del simulador de robótica de código abierto Gazebo. [📝 Ver ficha](content/tools/gazebo-sim.md) `#robotica` `#simulador` `#ros` `#cpp`
+
+- **[Webots](https://github.com/cyberbotics/webots)** `📦 Recursos` (`🏢 Martin`) [🌐 Web](https://cyberbotics.com/) [𝕏 Tweet](https://x.com/0x_meden/status/2132918067692789790) `🟡 Por probar`  
+  Simulador de robots de código abierto de Cyberbotics para modelar, programar y probar robots en 3D. [📝 Ver ficha](content/tools/webots.md) `#robotica` `#simulador` `#cpp`
+
+- **[MuJoCo Playground](https://github.com/google-deepmind/mujoco_playground)** `📦 Recursos` (`🏢 Martin`) [🌐 Web](https://playground.mujoco.org/) [𝕏 Tweet](https://x.com/0x_meden/status/2132918067692789790) `🟡 Por probar`  
+  Librería de demos de robots en simulación y en hardware real curada por el equipo de MuJoCo. [📝 Ver ficha](content/tools/mujoco-playground.md) `#robotica` `#mujoco` `#sim-to-real` `#python`
+
+- **[Newton](https://github.com/newton-physics/newton)** `📦 Recursos` (`🏢 Martin`) [🌐 Web](https://newton-physics.github.io/newton/stable) [𝕏 Tweet](https://x.com/0x_meden/status/2132918067692789790) `🟡 Por probar`  
+  Motor de simulación física de código abierto acelerado por GPU, construido sobre NVIDIA Warp para robótica e investigación. [📝 Ver ficha](content/tools/newton.md) `#fisica` `#gpu` `#nvidia-warp` `#robotica`
+
+- **[Genesis](https://github.com/Genesis-Embodied-AI/genesis-world)** `📦 Recursos` (`🏢 Martin`) [🌐 Web](https://genesis-world.readthedocs.io/) [𝕏 Tweet](https://x.com/0x_meden/status/2132918067692789790) `🟡 Por probar`  
+  Plataforma de simulación en Python para robótica de propósito general y aprendizaje de IA corporizada. [📝 Ver ficha](content/tools/genesis.md) `#robotica` `#simulacion` `#embodied-ai` `#python`
+
+- **[MuJoCo Menagerie](https://github.com/google-deepmind/mujoco_menagerie)** `📦 Recursos` (`🏢 Martin`) [𝕏 Tweet](https://x.com/0x_meden/status/2132918067692789790) `🟡 Por probar`  
+  Colección curada por Google DeepMind de modelos de robots de alta calidad listos para el motor MuJoCo. [📝 Ver ficha](content/tools/mujoco-menagerie.md) `#robotica` `#mujoco` `#modelos-3d` `#python`
 
 - **[iAsk Pro para estudiantes](https://iask.ai/students)** `🚀 Producto` (`🏢 ＺＥＦＩ`) [𝕏 Tweet](https://x.com/zefirium/status/2132142086342234623) `🎓 Promo Académica` `🟡 Por probar`  
   iAsk Pro gratis durante un año para estudiantes, sin tarjeta. [📝 Ver ficha](content/tools/iask-pro-para-estudiantes.md) `#estudiantes` `#buscador-ia` `#promo`
@@ -1669,8 +1768,8 @@
 - **[Gemini Notebook (NotebookLM)](https://notebook.google.com/)** `🚀 Producto` (`🏢 PA13L0`) [𝕏 Tweet](https://x.com/Fluyeporlaweb/status/2127838894070653074) `🎓 Promo Académica` `🟡 Por probar`  
   Herramienta de Google (antes NotebookLM) que resume PDFs subidos, responde preguntas sobre ellos y genera un pódcast. [📝 Ver ficha](content/tools/gemini-notebook-notebooklm.md) `#google` `#notebooklm` `#resumenes` `#pdf` `#estudiantes`
 
-- **[MuJoCo](https://github.com/google-deepmind/mujoco)** `📦 Recursos` (`🏢 divyansh tiwari`) [𝕏 Tweet](https://x.com/DivyanshT91162/status/2127364692062728669) `🟡 Por probar`  
-  Motor de simulación física para robótica e investigación. [📝 Ver ficha](content/tools/mujoco.md) `#fisica` `#simulacion` `#robotica`
+- **[MuJoCo](https://github.com/google-deepmind/mujoco)** `📦 Recursos` (`🏢 divyansh tiwari`) [🌐 Web](https://mujoco.org/) [𝕏 Tweet](https://x.com/DivyanshT91162/status/2127364692062728669) `🟡 Por probar`  
+  Motor de simulación física para robótica e investigación. [📝 Ver ficha](content/tools/mujoco.md) `#fisica` `#simulacion` `#robotica` `#cpp`
 
 - **[ManiSkill](https://github.com/haosulab/ManiSkill)** `📦 Recursos` (`🏢 divyansh tiwari`) [𝕏 Tweet](https://x.com/DivyanshT91162/status/2127364692062728669) `🟡 Por probar`  
   Benchmark de simulación robótica para aprender habilidades de manipulación. [📝 Ver ficha](content/tools/maniskill.md) `#robotica` `#simulacion` `#benchmark`
@@ -1687,8 +1786,8 @@
 - **[Habitat Lab](https://github.com/facebookresearch/habitat-lab)** `📦 Recursos` (`🏢 divyansh tiwari`) [𝕏 Tweet](https://x.com/DivyanshT91162/status/2127364692062728669) `🟡 Por probar`  
   Desarrolla agentes de IA que navegan e interactúan con entornos simulados. [📝 Ver ficha](content/tools/habitat-lab.md) `#robotica` `#simulacion` `#embodied-ai`
 
-- **[Isaac Lab](https://github.com/isaac-sim/IsaacLab)** `📦 Recursos` (`🏢 divyansh tiwari`) [𝕏 Tweet](https://x.com/DivyanshT91162/status/2127364692062728669) `🟡 Por probar`  
-  Framework para aprendizaje y simulación de robots. [📝 Ver ficha](content/tools/isaac-lab.md) `#robotica` `#simulacion` `#nvidia`
+- **[Isaac Lab](https://github.com/isaac-sim/IsaacLab)** `📦 Recursos` (`🏢 divyansh tiwari`) [🌐 Web](https://isaac-sim.github.io/IsaacLab) [𝕏 Tweet](https://x.com/DivyanshT91162/status/2127364692062728669) `🟡 Por probar`  
+  Framework para aprendizaje y simulación de robots. [📝 Ver ficha](content/tools/isaac-lab.md) `#robotica` `#simulacion` `#nvidia` `#robot-learning` `#python`
 
 - **[OpenVLA](https://github.com/openvla/openvla)** `📦 Recursos` (`🏢 divyansh tiwari`) [𝕏 Tweet](https://x.com/DivyanshT91162/status/2127364692062728669) `🟡 Por probar`  
   Modelo open source de visión-lenguaje-acción para robótica. [📝 Ver ficha](content/tools/openvla.md) `#robotica` `#vision-language-action` `#modelos`
@@ -1826,7 +1925,7 @@
   Aplicación de escritorio gratuita y open source que integra un agente de IA, repositorios y despliegues en una sola ventana para desarrollar y publicar desde la máquina local. [📝 Ver ficha](content/tools/ship-studio.md) `#agentes` `#desarrollo` `#desktop` `#open-source`
 
 - **[Awesome LLM Apps](https://github.com/Shubhamsaboo/awesome-llm-apps)** `📦 Recursos` (`🏢 Shubham Saboo`) ⭐ **144,026** [𝕏 Tweet](https://x.com/ErickSky/status/2075961044007039060) `🟡 Por probar`  
-  Repositorio open source en Python con más de 100 aplicaciones de ejemplo listas para ejecutar construidas sobre LLMs, incluyendo agentes avanzados, agentes de voz, equipos multi-agente y pipelines RAG. [📝 Ver ficha](content/tools/awesome-llm-apps.md) `#agents` `#llm` `#rag` `#python` `#open-source` `#multi-agent` `#voice-agents` `#agentes-ia` `#ejemplos`
+  Repositorio open source en Python con más de 100 aplicaciones de ejemplo listas para ejecutar construidas sobre LLMs, incluyendo agentes avanzados, agentes de voz, equipos multi-agente y pipelines RAG. [📝 Ver ficha](content/tools/awesome-llm-apps.md) `#agents` `#llm` `#rag` `#python` `#open-source` `#multi-agent` `#voice-agents` `#agentes-ia` `#ejemplos` `#agentes`
 
 - **[ClearCam](https://github.com/roryclear/clearcam)** `📦 Recursos` (`👤 Nix0n`) ⭐ **2,255** [𝕏 Tweet](https://x.com/UnTalNixon_exe/status/2076313307669991766) `🟡 Por probar`  
   Sistema open source en Python que añade detección de objetos con YOLOv9, tracking y notificaciones push a cualquier cámara RTSP que ya tengas, funcionando de forma totalmente local y privada. [📝 Ver ficha](content/tools/clearcam.md) `#yolov9` `#rtsp` `#selfhosted` `#object-detection` `#cctv` `#notificaciones`
@@ -2053,7 +2152,34 @@
 - **[Cursor Plugins](https://github.com/cursor/plugins)** `🧠 Consejos` (`🏢 Cursor`) (`💰 Gratis`) ⭐ **15,035** [𝕏 Tweet](https://x.com/csaba_kissi/status/2116071103206724053) `🟡 Por probar`  
   Colección de plugins de codificación asistida por IA para la plataforma Cursor, diseñados para mejorar la productividad del desarrollador con funcionalidades inteligentes. [📝 Ver ficha](content/tools/cursor-plugins.md) `#ai` `#coding` `#plugins` `#ia` `#desarrollo` `#typescript` `#gratis`
 
-### 🤖 Agentes & Protocolo MCP (151)
+### 🤖 Agentes & Protocolo MCP (161)
+
+- **[Plumb](https://github.com/Exploit-Garbage/Plumb)** `📦 Recursos` (`🏢 0xMarioNawfal`) [𝕏 Tweet](https://x.com/RoundtableSpace/status/2132570069095899578) `🟡 Por probar`  
+  Sistema multiagente autónomo de investigación de vulnerabilidades 0-day en software autoalojado de código cerrado, con verificación de RCE en vivo. [📝 Ver ficha](content/tools/plumb.md) `#seguridad` `#multiagente` `#python`
+
+- **[ARTEX-Ultra](https://github.com/markmini1234/ARTEX-Ultra)** `📦 Recursos` (`🏢 0xMarioNawfal`) [𝕏 Tweet](https://x.com/RoundtableSpace/status/2132570069095899578) `🟡 Por probar`  
+  Repositorio de seguridad que el tuit lista entre las herramientas autónomas de ciberseguridad en tendencia; el repo no publica descripción. [📝 Ver ficha](content/tools/artex-ultra.md) `#seguridad` `#pentesting`
+
+- **[Antigravity Skills](https://github.com/rominirani/antigravity-skills)** `🧠 Consejos` (`🏢 EL KHOMSSI ABDERRAHIM⏳`) [𝕏 Tweet](https://x.com/AKhomssi/status/2132536851114451083) `🟡 Por probar`  
+  Skills de ejemplo que muestran cómo dar instrucciones, herramientas y flujos reutilizables especializados a Antigravity. [📝 Ver ficha](content/tools/antigravity-skills.md) `#antigravity` `#agent-skills` `#ejemplos`
+
+- **[Ralph (extensión de Gemini CLI)](https://github.com/gemini-cli-extensions/ralph)** `📦 Recursos` (`🏢 EL KHOMSSI ABDERRAHIM⏳`) [𝕏 Tweet](https://x.com/AKhomssi/status/2132536851114451083) `🟡 Por probar`  
+  Extensión de Gemini CLI que mantiene a un agente trabajando en turnos repetidos hasta cumplir una condición de finalización definida. [📝 Ver ficha](content/tools/ralph-extensin-de-gemini-cli.md) `#gemini-cli` `#agentes-ia` `#extension`
+
+- **[OpenAI Apps SDK Examples](https://github.com/openai/openai-apps-sdk-examples)** `📦 Recursos` (`🏢 stopslopai`) [𝕏 Tweet](https://x.com/stopslopai/status/2132502133333242105) `🟡 Por probar`  
+  Apps de ejemplo para el Apps SDK de OpenAI. [📝 Ver ficha](content/tools/openai-apps-sdk-examples.md) `#openai` `#apps-sdk` `#ejemplos`
+
+- **[OpenAI Plugins](https://github.com/openai/plugins)** `📦 Recursos` (`🏢 stopslopai`) [𝕏 Tweet](https://x.com/stopslopai/status/2132502133333242105) `🟡 Por probar`  
+  Repositorio oficial de plugins de OpenAI para ampliar Codex con capacidades como Remotion, Figma o game studio. [📝 Ver ficha](content/tools/openai-plugins.md) `#openai` `#plugins` `#codex`
+
+- **[Codex CLI](https://github.com/openai/codex)** `📦 Recursos` (`🏢 stopslopai`) [𝕏 Tweet](https://x.com/stopslopai/status/2132502133333242105) `🟡 Por probar`  
+  Agente de programación de OpenAI que se ejecuta en la terminal. [📝 Ver ficha](content/tools/codex-cli.md) `#openai` `#agente-de-codigo` `#cli`
+
+- **[Career-Ops](https://github.com/santifer/career-ops)** `📦 Recursos` (`🏢 0xMarioNawfal`) [𝕏 Tweet](https://x.com/RoundtableSpace/status/2132698414307569942) `🟡 Por probar`  
+  Agente de IA de código abierto para buscar empleo: escanea ofertas, puntúa cada una del 1 al 5 contra tu CV y adapta el currículum solo para las que valen la pena. [📝 Ver ficha](content/tools/career-ops.md) `#agente-ia` `#busqueda-empleo` `#cv` `#javascript`
+
+- **[Sculta](https://github.com/wrong-nebula/sculta)** `📦 Recursos` (`🏢 Csaba Kissi`) [𝕏 Tweet](https://x.com/csaba_kissi/status/2132747919640129946) `🟡 Por probar`  
+  Motor de modelado 3D en Rust puro (1.2 MB) para agentes de IA, alternativa a Blender headless con CLI y servidor MCP. [📝 Ver ficha](content/tools/sculta.md) `#mcp` `#3d` `#rust` `#cli`
 
 - **[Retell AI](https://retellai.com/pricing)** `🚀 Producto` (`🏢 Tuong`) [𝕏 Tweet](https://x.com/Hu14951738/status/2132113313953718590) `🟡 Por probar`  
   Plataforma de agentes de voz para llamadas con 10 USD de crédito gratis. [📝 Ver ficha](content/tools/retell-ai.md) `#voice-agents` `#llamadas` `#creditos`
@@ -2484,6 +2610,9 @@
 - **[claude code](http://claude.com/claude-code)** `📦 Recursos` (`👤 Dumble`) [𝕏 Tweet](https://x.com/Y0urDumble/status/2114084322227503206) `🟡 Por probar`  
   This is pure f*cking money [📝 Ver ficha](content/tools/claude-code.md) `#dev` `#tool`
 
+- **[mcp-for-blender](https://github.com/ahujasid/blender-mcp)** `📦 Recursos` (`🏢 0xMarioNawfal`) ⭐ **33,068** [𝕏 Tweet](https://x.com/Y0urDumble/status/2114084322227503206) `🟡 Por probar`  
+  Community plugin to control Blender 3D with any LLM of your choice. Not affiliated with the official Blender Foundation. [📝 Ver ficha](content/tools/mcp-for-blender.md) `#3d-modeling` `#ai` `#blender` `#blender-addon` `#blender-mcp` `#mcp` `#3d`
+
 - **[Cline](https://cline.bot/)** `📦 Recursos` (`👤 Yash`) [𝕏 Tweet](https://x.com/dewyashtwts/status/2114337945427857916) `🟡 Por probar`  
   Cline es un agente de codificación de IA de código abierto que ofrece modos Plan/Act, integración MCP y flujos de trabajo orientados a la terminal, siendo confiado por millones de desarrolladores. [📝 Ver ficha](content/tools/cline.md) `#ai` `#agents` `#coding` `#open-source` `#mcp` `#terminal`
 
@@ -2508,7 +2637,55 @@
 - **[t3code](https://github.com/pingdotgg/t3code)** `📦 Recursos` (`🏢 pingdotgg`) (`💰 Gratis`) ⭐ **38,343** [🌐 Web](https://t3.codes/) [𝕏 Tweet](https://x.com/csaba_kissi/status/2116071103206724053) `🟡 Por probar`  
   Un dashboard de código abierto para gestionar y visualizar agentes de IA, construido con tecnologías modernas para facilitar el desarrollo de aplicaciones basadas en inteligencia artificial. [📝 Ver ficha](content/tools/t3code.md) `#ai` `#agents` `#coding` `#open-source` `#control-plane` `#agentes` `#dashboard` `#ia` `#typescript` `#gratis` `#coding-agents`
 
-### 🎬 Prompts, Art & Video (207)
+### 🎬 Prompts, Art & Video (224)
+
+- **[Visual Skills](https://github.com/smixs/visual-skills)** `📦 Recursos` (`🏢 EL KHOMSSI ABDERRAHIM⏳`) [𝕏 Tweet](https://x.com/AKhomssi/status/2132536851114451083) `🟡 Por probar`  
+  Toolkit creativo para agentes con narrativa cinematográfica, dirección de imagen, storyboards, montaje y prompts de video para modelos como Veo y Kling. [📝 Ver ficha](content/tools/visual-skills.md) `#agent-skills` `#video-ia` `#storyboard`
+
+- **[Awesome NanoBanana Pro](https://github.com/ZeroLu/awesome-nanobanana-pro)** `💡 Inspiración` (`🏢 EL KHOMSSI ABDERRAHIM⏳`) [𝕏 Tweet](https://x.com/AKhomssi/status/2132536851114451083) `🟡 Por probar`  
+  Colección curada de prompts de generación de imágenes con ejemplos visuales. [📝 Ver ficha](content/tools/awesome-nanobanana-pro.md) `#prompts` `#generacion-imagenes` `#awesome-list`
+
+- **[StoryGen Atelier](https://github.com/0xsline/StoryGen-Atelier)** `📦 Recursos` (`🏢 EL KHOMSSI ABDERRAHIM⏳`) [𝕏 Tweet](https://x.com/AKhomssi/status/2132536851114451083) `🟡 Por probar`  
+  Genera storyboards con Gemini, clips de transición con Vertex AI Veo y los une en un video completo. [📝 Ver ficha](content/tools/storygen-atelier.md) `#video` `#gemini` `#veo` `#storyboard`
+
+- **[RedInk](https://github.com/HisMax/RedInk)** `📦 Recursos` (`🏢 EL KHOMSSI ABDERRAHIM⏳`) [𝕏 Tweet](https://x.com/AKhomssi/status/2132536851114451083) `🟡 Por probar`  
+  Convierte una frase en un carrusel completo para redes sociales: esquema, portada, imágenes y textos. [📝 Ver ficha](content/tools/redink.md) `#redes-sociales` `#carruseles` `#generacion-imagenes`
+
+- **[Nano Banana Render](https://github.com/Kovname/nano-banana-render)** `📦 Recursos` (`🏢 EL KHOMSSI ABDERRAHIM⏳`) [𝕏 Tweet](https://x.com/AKhomssi/status/2132536851114451083) `🟡 Por probar`  
+  Add-on de Blender que conecta escenas 3D con flujos de imagen y video con IA, con edición y texturizado vía su motor Nanode. [📝 Ver ficha](content/tools/nano-banana-render.md) `#blender` `#addon` `#video-ia`
+
+- **[Nano Banana 3 Live2D Rig](https://github.com/fanhhh1103/nano-banana-3-live2d-rig)** `📦 Recursos` (`🏢 EL KHOMSSI ABDERRAHIM⏳`) [𝕏 Tweet](https://x.com/AKhomssi/status/2132536851114451083) `🟡 Por probar`  
+  Separa ilustraciones de personajes en capas transparentes y crea un rig WebGL2 con expresiones y movimiento. [📝 Ver ficha](content/tools/nano-banana-3-live2d-rig.md) `#live2d` `#webgl` `#personajes`
+
+- **[TerraBanana](https://github.com/xikhar/terrabanana)** `📦 Recursos` (`🏢 EL KHOMSSI ABDERRAHIM⏳`) [𝕏 Tweet](https://x.com/AKhomssi/status/2132536851114451083) `🟡 Por probar`  
+  Pintas un mapa aproximado y lo convierte en terreno 3D con Nano Banana 3, en el navegador. [📝 Ver ficha](content/tools/terrabanana.md) `#3d` `#terreno` `#nano-banana` `#navegador`
+
+- **[NB3 Pixel Character Craft](https://github.com/cayden970207/nb3-pixel-character-craft)** `📦 Recursos` (`🏢 EL KHOMSSI ABDERRAHIM⏳`) [𝕏 Tweet](https://x.com/AKhomssi/status/2132536851114451083) `🟡 Por probar`  
+  Skill de agente para generar personajes pixel art 2D, sprite sheets y frames de animación a partir de Nano Banana 3. [📝 Ver ficha](content/tools/nb3-pixel-character-craft.md) `#pixel-art` `#videojuegos` `#agent-skills` `#nano-banana`
+
+- **[Rapier.js](https://github.com/dimforge/rapier.js)** `📦 Recursos` (`🏢 0xMarioNawfal`) [𝕏 Tweet](https://x.com/RoundtableSpace/status/2132366225657205237) `🟡 Por probar`  
+  Bindings oficiales de JavaScript del motor de física Rapier, para saltos y colisiones en juegos. [📝 Ver ficha](content/tools/rapierjs.md) `#fisica` `#javascript` `#videojuegos`
+
+- **[MapToPoster](https://github.com/originalankur/maptoposter)** `📦 Recursos` (`🏢 clayo`) [𝕏 Tweet](https://x.com/0xclayo/status/2132607885041426920) `🟡 Por probar`  
+  Convierte cualquier ciudad en un póster de mapa minimalista exportable con código. [📝 Ver ficha](content/tools/maptoposter.md) `#mapas` `#posters` `#python`
+
+- **[Map3D](https://github.com/cartesiancs/map3d)** `📦 Recursos` (`🏢 clayo`) [𝕏 Tweet](https://x.com/0xclayo/status/2132607885041426920) `🟡 Por probar`  
+  Genera mapas 3D de ciudades con React Three Fiber, incluyendo edificios y calles. [📝 Ver ficha](content/tools/map3d.md) `#3d` `#react-three-fiber` `#mapas`
+
+- **[Matcaps](https://github.com/nidorx/matcaps)** `📦 Recursos` (`🏢 clayo`) [𝕏 Tweet](https://x.com/0xclayo/status/2132607885041426920) `🟡 Por probar`  
+  Gran librería de texturas matcap en PNG organizadas por color para dar acabados 3D al instante. [📝 Ver ficha](content/tools/matcaps.md) `#3d` `#texturas` `#matcap`
+
+- **[OpenAI.fm](https://github.com/openai/openai-fm)** `📦 Recursos` (`🏢 stopslopai`) [𝕏 Tweet](https://x.com/stopslopai/status/2132502133333242105) `🟡 Por probar`  
+  Código de openai.fm, la demo de la Speech API de OpenAI. [📝 Ver ficha](content/tools/openaifm.md) `#openai` `#text-to-speech` `#demo`
+
+- **[Shap-E](https://github.com/openai/shap-e)** `📦 Recursos` (`🏢 stopslopai`) [𝕏 Tweet](https://x.com/stopslopai/status/2132502133333242105) `🟡 Por probar`  
+  Modelo de OpenAI para generar objetos 3D a partir de texto o imágenes. [📝 Ver ficha](content/tools/shap-e.md) `#3d` `#generacion` `#openai` `#python`
+
+- **[OpenAI Sora Sample App](https://github.com/openai/openai-sora-sample-app)** `📦 Recursos` (`🏢 stopslopai`) [𝕏 Tweet](https://x.com/stopslopai/status/2132502133333242105) `🟡 Por probar`  
+  App de ejemplo para empezar a usar la Video API de OpenAI con Sora. [📝 Ver ficha](content/tools/openai-sora-sample-app.md) `#sora` `#video` `#api` `#openai`
+
+- **[Skill imagegen de OpenAI](https://github.com/openai/skills)** `📦 Recursos` (`🏢 stopslopai`) [𝕏 Tweet](https://x.com/stopslopai/status/2132502133333242105) `🟡 Por probar`  
+  Skill de sistema del catálogo de skills de Codex para generar imágenes. [📝 Ver ficha](content/tools/skill-imagegen-de-openai.md) `#openai` `#agent-skills` `#generacion-imagenes`
 
 - **[Krea (créditos diarios)](https://krea.ai/pricing)** `🚀 Producto` (`🏢 Tuong`) [𝕏 Tweet](https://x.com/Hu14951738/status/2132113313953718590) `🟡 Por probar`  
   Plataforma creativa de IA con 100 unidades de cómputo gratis al día, sin tarjeta. [📝 Ver ficha](content/tools/krea-crditos-diarios.md) `#generacion-imagenes` `#video-ia` `#free-tier`
@@ -2529,10 +2706,10 @@
   Generador de música con IA con 50 créditos diarios gratis. [📝 Ver ficha](content/tools/suno-crditos-diarios.md) `#musica` `#audio-ia` `#free-tier`
 
 - **[GPT-code-video-skills](https://github.com/zhenbai123/GPT-code-video-skills)** `📦 Recursos` (`🏢 Marcelo | Dev & IA`) [𝕏 Tweet](https://x.com/MarceloDevBR/status/2132465225320243200) `🟡 Por probar`  
-  Paquete que reúne 662 skills open source de video generado por código y deduce el prompt para recrear un video existente. [📝 Ver ficha](content/tools/gpt-code-video-skills.md) `#agent-skills` `#video` `#prompts-video` `#ingenieria-inversa`
+  Paquete que reúne 662 skills open source de video generado por código y deduce el prompt para recrear un video existente. [📝 Ver ficha](content/tools/gpt-code-video-skills.md) `#agent-skills` `#video` `#prompts-video` `#ingenieria-inversa` `#prompts` `#python`
 
 - **[banana3-25d-parallax](https://github.com/maobao-ai/banana3-25d-parallax)** `📦 Recursos` (`🏢 Marcelo | Dev & IA`) [𝕏 Tweet](https://x.com/MarceloDevBR/status/2132465225320243200) `🟡 Por probar`  
-  Skill que convierte una imagen plana de Nano Banana 3 en una escena parallax 2.5D a 60 fps sin deformaciones. [📝 Ver ficha](content/tools/banana3-25d-parallax.md) `#agent-skills` `#parallax` `#nano-banana` `#video`
+  Skill que convierte una imagen plana de Nano Banana 3 en una escena parallax 2.5D a 60 fps sin deformaciones. [📝 Ver ficha](content/tools/banana3-25d-parallax.md) `#agent-skills` `#parallax` `#nano-banana` `#video` `#python`
 
 - **[explainer-video](https://github.com/doorlessai/explainer-video)** `📦 Recursos` (`🏢 Marcelo | Dev & IA`) [𝕏 Tweet](https://x.com/MarceloDevBR/status/2132465225320243200) `🟡 Por probar`  
   Skill de agente que recrea el estilo de más de 100 canales virales de animación (Vox, Kurzgesagt, 3Blue1Brown) con Three.js y Canvas. [📝 Ver ficha](content/tools/explainer-video.md) `#agent-skills` `#threejs` `#canvas` `#video` `#animacion`
@@ -2556,10 +2733,10 @@
   App de escritorio open source escrita en Rust para escalar, mejorar y restaurar imágenes con IA. [📝 Ver ficha](content/tools/repixel.md) `#rust` `#upscaling` `#restauracion-imagen` `#escritorio`
 
 - **[NanoBanana PPT Skills](https://github.com/op7418/NanoBanana-PPT-Skills)** `📦 Recursos` (`🏢 anstap`) [𝕏 Tweet](https://x.com/anstapnever/status/2130772189129662635) `🟡 Por probar`  
-  Skills para generar diapositivas con transiciones de video usando Nano Banana. [📝 Ver ficha](content/tools/nanobanana-ppt-skills.md) `#skill` `#presentaciones` `#video`
+  Skills para generar diapositivas con transiciones de video usando Nano Banana. [📝 Ver ficha](content/tools/nanobanana-ppt-skills.md) `#skill` `#presentaciones` `#video` `#agent-skills` `#nano-banana`
 
 - **[Awesome Nano Banana Pro Prompts](https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts)** `💡 Inspiración` (`🏢 anstap`) [𝕏 Tweet](https://x.com/anstapnever/status/2130772189129662635) `🟡 Por probar`  
-  Más de 10.000 prompts para Nano Banana Pro con vistas previas. [📝 Ver ficha](content/tools/awesome-nano-banana-pro-prompts.md) `#prompts` `#nano-banana` `#awesome-list`
+  Más de 10.000 prompts para Nano Banana Pro con vistas previas. [📝 Ver ficha](content/tools/awesome-nano-banana-pro-prompts.md) `#prompts` `#nano-banana` `#awesome-list` `#generacion-imagenes`
 
 - **[Awesome Nano Banana Images](https://github.com/PicoTrex/Awesome-Nano-Banana-images)** `💡 Inspiración` (`🏢 anstap`) [𝕏 Tweet](https://x.com/anstapnever/status/2130772189129662635) `🟡 Por probar`  
   Colección de ideas creativas con Nano Banana, cada una con su prompt. [📝 Ver ficha](content/tools/awesome-nano-banana-images.md) `#awesome-list` `#prompts` `#nano-banana`
@@ -2735,9 +2912,6 @@
 - **[Animated Diagrams Skill](https://github.com/omkamal/animated-diagrams-skill)** `📦 Recursos` (`🏢 Yarad`) [𝕏 Tweet](https://x.com/Yarad_ai/status/2126411485404332200) `🟡 Por probar`  
   Skill para generar diagramas que se dibujan de forma animada en videos de HyperFrames. [📝 Ver ficha](content/tools/animated-diagrams-skill.md) `#diagramas` `#animacion` `#agent-skills`
 
-- **[Tegaki](https://github.com/gkurt/tegaki)** `📦 Recursos` (`🏢 Yarad`) [𝕏 Tweet](https://x.com/Yarad_ai/status/2126411485404332200) `🟡 Por probar`  
-  Repositorio para generar animaciones de escritura a mano usando fuentes reales. [📝 Ver ficha](content/tools/tegaki.md) `#animacion` `#tipografia` `#video`
-
 - **[ReelForge](https://github.com/gongnyang/reelforge)** `📦 Recursos` (`🏢 Yarad`) [𝕏 Tweet](https://x.com/Yarad_ai/status/2126411485404332200) `🟡 Por probar`  
   Repositorio para crear piezas de motion graphics con HyperFrames y probar su render. [📝 Ver ficha](content/tools/reelforge.md) `#hyperframes` `#motion-graphics` `#video`
 
@@ -2757,7 +2931,10 @@
   Motor de juegos open source 2D y 3D. [📝 Ver ficha](content/tools/godot.md) `#game-engine` `#2d` `#3d`
 
 - **[gifenc](https://github.com/mattdesl/gifenc)** `📦 Recursos` (`🏢 Wasim`) [𝕏 Tweet](https://x.com/WasimShips/status/2126356476700610837) `🟡 Por probar`  
-  Codificador de GIF rápido en JavaScript. [📝 Ver ficha](content/tools/gifenc.md) `#gif` `#javascript` `#encoder` `#encoding`
+  Codificador de GIF rápido en JavaScript. [📝 Ver ficha](content/tools/gifenc.md) `#gif` `#javascript` `#encoder` `#encoding` `#codificacion`
+
+- **[Lume](https://github.com/lume/lume)** `📦 Recursos` (`🏢 Wasim`) [𝕏 Tweet](https://x.com/WasimShips/status/2126356476700610837) `🟡 Por probar`  
+  Elementos HTML para crear experiencias 3D en la web. [📝 Ver ficha](content/tools/lume.md) `#3d` `#webgl` `#html` `#web-components`
 
 - **[Gather (be-of-dao)](https://gather.be-of-dao.com/)** `🚀 Producto` (`🏢 Basit A. Khan`) [𝕏 Tweet](https://x.com/basit_designs/status/2126350942396411955) `🟡 Por probar`  
   Herramienta para generar animaciones de dithering y partículas. [📝 Ver ficha](content/tools/gather-be-of-dao.md) `#dither` `#particulas` `#animacion`
@@ -2772,7 +2949,7 @@
   Librería para componer shaders WebGL como componentes de React. [📝 Ver ficha](content/tools/gl-react.md) `#react` `#webgl` `#shaders`
 
 - **[three-mesh-bvh](https://github.com/gkjohnson/three-mesh-bvh)** `📦 Recursos` (`🏢 nicco`) [𝕏 Tweet](https://x.com/0xnicc0/status/2125567907522379841) `🟡 Por probar`  
-  Extensión de three.js con BVH para acelerar raycasts y consultas espaciales. [📝 Ver ficha](content/tools/three-mesh-bvh.md) `#threejs` `#3d` `#raycasting`
+  Extensión de three.js con BVH para acelerar raycasts y consultas espaciales. [📝 Ver ficha](content/tools/three-mesh-bvh.md) `#threejs` `#3d` `#raycasting` `#rendimiento`
 
 - **[Bullet Physics](https://github.com/bulletphysics/bullet3)** `📦 Recursos` (`🏢 nicco`) [𝕏 Tweet](https://x.com/0xnicc0/status/2125567907522379841) `🟡 Por probar`  
   Motor de física para cuerpos rígidos y colisiones. [📝 Ver ficha](content/tools/bullet-physics.md) `#cpp` `#fisica` `#3d`
@@ -2957,6 +3134,9 @@
 - **[React Postprocessing](https://github.com/pmndrs/react-postprocessing)** `📦 Recursos` (`🏢 Poimandres (pmndrs)`) ⭐ **1,501** [𝕏 Tweet](https://x.com/Lucy_love_AI/status/2110203192831303920) `🟡 Por probar`  
   Envoltorio declarativo del pipeline de postprocesado de Three.js para React Three Fiber, con efectos como bloom, profundidad de campo, viñeta y antialiasing. [📝 Ver ficha](content/tools/react-postprocessing.md) `#3d` `#postprocessing` `#react-three-fiber` `#webgl` `#effects` `#react` `#threejs` `#postprocesado`
 
+- **[React Three Fiber](https://github.com/pmndrs/react-three-fiber)** `📦 Recursos` (`🏢 Poimandres (pmndrs)`) [🌐 Web](https://r3f.docs.pmnd.rs/) [𝕏 Tweet](https://x.com/Lucy_love_AI/status/2110203192831303920) `🟡 Por probar`  
+  Renderer declarativo de Three.js para React que permite construir escenas 3D como árbol de componentes con estado, hooks y props reactivos. [📝 Ver ficha](content/tools/react-three-fiber.md) `#react` `#3d` `#threejs` `#webgl` `#renderer`
+
 - **[Three.js](https://github.com/mrdoob/three.js)** `📦 Recursos` (`🏢 Three.js`) [🌐 Web](https://threejs.org/) [𝕏 Tweet](https://x.com/Lucy_love_AI/status/2110203192831303920) `🟡 Por probar`  
   Librería JavaScript de referencia para crear escenas 3D en el navegador con WebGL/WebGPU: cámaras, luces, materiales, geometrías y animación por frame. [📝 Ver ficha](content/tools/threejs.md) `#3d` `#webgl` `#javascript` `#scenes` `#rendering`
 
@@ -2967,7 +3147,7 @@
   Paquete de skills oficiales que enseña a agentes de código como Claude Code el flujo correcto para estructurar, animar y renderizar proyectos de vídeo con Remotion. [📝 Ver ficha](content/tools/remotion-skills.md) `#agent-skills` `#claude-code` `#video` `#workflow` `#ai` `#remotion` `#agent-skill` `#typescript`
 
 - **[Remotion](https://github.com/remotion-dev/remotion)** `📦 Recursos` (`🏢 Remotion`) [🌐 Web](https://remotion.dev/) [𝕏 Tweet](https://x.com/Lucy_love_AI/status/2110203192831303920) `🟡 Por probar`  
-  Framework que permite crear vídeos de forma programática con React y TypeScript, componiendo cada escena como componentes y renderizándola a MP4 desde código o desde la nube. [📝 Ver ficha](content/tools/remotion.md) `#video` `#react` `#typescript` `#render` `#programmatic` `#programmatic-video`
+  Framework que permite crear vídeos de forma programática con React y TypeScript, componiendo cada escena como componentes y renderizándola a MP4 desde código o desde la nube. [📝 Ver ficha](content/tools/remotion.md) `#video` `#react` `#typescript` `#render` `#programmatic` `#programmatic-video` `#remotion`
 
 - **[AI YouTube Shorts Generator](https://github.com/Anil-matcha/AI-Youtube-Shorts-Generator)** `📦 Recursos` (`🏢 S 🫧`) [𝕏 Tweet](https://x.com/heyrimsha/status/2110687947423088920) `🟡 Por probar`  
   Generador que transforma videos largos de YouTube en Shorts verticales con highlights elegidos por IA, transcripción y recorte automático. [📝 Ver ficha](content/tools/ai-youtube-shorts-generator.md) `#youtube-shorts` `#video` `#transcripcion` `#recorte-automatico` `#python`
@@ -3074,9 +3254,6 @@
 - **[polyhaven.com](http://polyhaven.com/)** `📦 Recursos` (`👤 Dumble`) [𝕏 Tweet](https://x.com/Y0urDumble/status/2114084322227503206) `🟡 Por probar`  
   This is pure f*cking money [📝 Ver ficha](content/tools/polyhavencom.md) `#dev` `#tool`
 
-- **[mcp-for-blender](https://github.com/ahujasid/blender-mcp)** `🚀 Producto` (`👤 Dumble`) ⭐ **33,068** [𝕏 Tweet](https://x.com/Y0urDumble/status/2114084322227503206) `🟡 Por probar`  
-  Community plugin to control Blender 3D with any LLM of your choice. Not affiliated with the official Blender Foundation. [📝 Ver ficha](content/tools/mcp-for-blender.md) `#3d-modeling` `#ai` `#blender` `#blender-addon` `#blender-mcp`
-
 - **[Tone.js](https://github.com/Tonejs/Tone.js)** `📦 Recursos` (`🏢 Tonejs`) ⭐ **14,873** [𝕏 Tweet](https://x.com/e1genqq/status/2114445900131013003) `🟡 Por probar`  
   Un framework de audio web para crear música interactiva y efectos de sonido directamente en el navegador, ofreciendo sintetizadores, samplers y herramientas de programación de audio avanzadas. [📝 Ver ficha](content/tools/tonejs.md) `#web-audio` `#music` `#synthesis` `#sound-effects` `#javascript` `#typescript` `#interactive-audio` `#midi` `#audio` `#sintetizadores`
 
@@ -3085,6 +3262,9 @@
 
 - **[OBS Studio](https://github.com/obsproject/obs-studio)** `📦 Recursos` (`🏢 obsproject`) [𝕏 Tweet](https://x.com/e1genqq/status/2114445900131013003) `🟡 Por probar`  
   Un software libre y de código abierto para la grabación de video y transmisión en vivo, ampliamente utilizado para capturar la pantalla, cámaras web y audio, creando producciones de video profesionales. [📝 Ver ficha](content/tools/obs-studio.md) `#screen-capture` `#streaming` `#video-recording` `#broadcasting` `#open-source` `#multimedia`
+
+- **[glTF Transform](https://github.com/donmccurdy/glTF-Transform)** `📦 Recursos` (`🏢 donmccurdy`) ⭐ **2,058** [𝕏 Tweet](https://x.com/e1genqq/status/2114445900131013003) `🟡 Por probar`  
+  Un SDK para JavaScript y TypeScript que permite la optimización, compresión y manipulación de assets 3D en formato glTF 2.0, tanto en el navegador como en Node.js, para mejorar el rendimiento. [📝 Ver ficha](content/tools/gltf-transform.md) `#gltf` `#3d` `#optimization` `#compression` `#typescript` `#node.js` `#mesh-processing` `#scene-graph` `#optimizacion`
 
 - **[OGL](https://github.com/oframe/ogl)** `📦 Recursos` (`🏢 oframe`) ⭐ **4,745** [𝕏 Tweet](https://x.com/e1genqq/status/2114445900131013003) `🟡 Por probar`  
   Una librería WebGL minimalista que ofrece un control directo y de bajo nivel sobre el pipeline de gráficos, perfecta para desarrolladores que desean escribir shaders personalizados y optimizar el rendimiento visual. [📝 Ver ficha](content/tools/ogl.md) `#webgl` `#graphics` `#shaders` `#javascript` `#minimal` `#low-level`
@@ -3139,7 +3319,28 @@
 - **[Qdrant](https://github.com/qdrant/qdrant)** `📦 Recursos` (`🏢 Qdrant`) [🌐 Web](https://qdrant.tech/) [𝕏 Tweet](https://x.com/mdancho84/status/2086054601556410832) `🟡 Por probar`  
   Base de datos vectorial de alto rendimiento escrita en Rust para búsqueda por similitud y recuperación semántica a escala. [📝 Ver ficha](content/tools/qdrant.md) `#vector-database` `#rust` `#search` `#embeddings`
 
-### ⚡ Productivity & Tools (137)
+### ⚡ Productivity & Tools (144)
+
+- **[Operation Phantom32](https://github.com/MehaanM/Operation-Phantom32)** `📦 Recursos` (`🏢 0xMarioNawfal`) [𝕏 Tweet](https://x.com/RoundtableSpace/status/2132570069095899578) `🟡 Por probar`  
+  Firmware todo en uno para ESP32 de seguridad inalámbrica: deauth WiFi, ataques BLE, escaneo de AirTags y detección de skimmers. [📝 Ver ficha](content/tools/operation-phantom32.md) `#esp32` `#seguridad-inalambrica` `#firmware`
+
+- **[Myna](https://github.com/swole/myna)** `📦 Recursos` (`🏢 Ram Maheshwari`) [𝕏 Tweet](https://x.com/rammcodes/status/2132436632565596552) `🟡 Por probar`  
+  Alternativa gratuita a Wispr Flow para Windows: dictado por voz en cualquier app, manteniendo Ctrl + Win. [📝 Ver ficha](content/tools/myna.md) `#dictado` `#voz` `#windows`
+
+- **[Argus](https://github.com/Ray-lea/Argus)** `📦 Recursos` (`🏢 0xMarioNawfal`) [𝕏 Tweet](https://x.com/RoundtableSpace/status/2132554969123635299) `🟡 Por probar`  
+  Administrador de tareas moderno para Windows hecho en Rust con GPUI Kit. [📝 Ver ficha](content/tools/argus.md) `#windows` `#rust` `#gpui`
+
+- **[JustDeleteMe](https://justdeleteme.xyz/)** `📦 Recursos` (`🏢 PA13L0`) [𝕏 Tweet](https://x.com/Fluyeporlaweb/status/2132509670745297321) `🟡 Por probar`  
+  Directorio que te lleva directo a la página para borrar tu cuenta en miles de webs. [📝 Ver ficha](content/tools/justdeleteme.md) `#privacidad` `#cuentas` `#directorio`
+
+- **[Wormhole](https://wormhole.app/)** `🚀 Producto` (`🏢 PA13L0`) [𝕏 Tweet](https://x.com/Fluyeporlaweb/status/2132509670745297321) `🟡 Por probar`  
+  Servicio para enviar hasta 10 GB cifrados con un enlace que caduca solo. [📝 Ver ficha](content/tools/wormhole.md) `#transferencia-archivos` `#cifrado` `#privacidad`
+
+- **[Ansys Student (herramientas gratuitas para estudiantes)](https://x.com/StudentOffersHQ/status/2132983039957602351)** `🚀 Producto` (`🏢 Student Offers`) [𝕏 Tweet](https://x.com/StudentOffersHQ/status/2132983039957602351) `🎓 Promo Académica` `🟡 Por probar`  
+  Paquete de software de simulación de ingeniería de Ansys gratis para estudiantes: estructuras, fluidos, óptica, choques y electrónica. [📝 Ver ficha](content/tools/ansys-student-herramientas-gratuitas-para-estudiantes.md) `#simulacion` `#ingenieria` `#estudiantes` `#cae`
+
+- **[VODKA](https://github.com/skuza-oss/vodka)** `📦 Recursos` (`🏢 0xMarioNawfal`) [𝕏 Tweet](https://x.com/RoundtableSpace/status/2132924906807734515) `🟡 Por probar`  
+  Capa de compatibilidad de alto rendimiento para ejecutar juegos de Xbox Series en Windows sobre D3D12, con lanzador de escritorio. [📝 Ver ficha](content/tools/vodka.md) `#emulacion` `#xbox` `#d3d12` `#windows`
 
 - **[Notion para educación](https://notion.com/help/notion-for-education)** `🚀 Producto` (`🏢 ＺＥＦＩ`) [𝕏 Tweet](https://x.com/zefirium/status/2132142086342234623) `🎓 Promo Académica` `🟡 Por probar`  
   Plan Education gratuito de Notion para estudiantes, con prueba de Notion AI. [📝 Ver ficha](content/tools/notion-para-educacin.md) `#notion` `#estudiantes` `#notas` `#promo`
@@ -3423,8 +3624,8 @@
 - **[OpenCut](https://github.com/OpenCut-app/OpenCut)** `🚀 Producto` (`🏢 OpenCut-app`) [𝕏 Tweet](https://x.com/Fluyeporlaweb/status/2079943003964096621) `🟡 Por probar`  
   Editor de video open source que corre en el navegador como alternativa a CapCut, sin cuenta, sin telemetría y sin suscripción de pago. [📝 Ver ficha](content/tools/opencut.md) `#video` `#editor` `#open-source` `#browser` `#privacy`
 
-- **[LocalSend](https://github.com/localsend/localsend)** `📦 Recursos` (`🏢 Jafar Najafov`) [𝕏 Tweet](https://x.com/csaba_kissi/status/2080187283043393738) `🟡 Por probar`  
-  Herramienta open source y multiplataforma para compartir archivos entre dispositivos cercanos vía red local, sin nube ni configuración de servidores. [📝 Ver ficha](content/tools/localsend.md) `#file-sharing` `#open-source` `#cross-platform` `#p2p` `#local-network` `#multiplataforma`
+- **[LocalSend](https://github.com/localsend/localsend)** `📦 Recursos` (`🏢 Jafar Najafov`) [🌐 Web](https://localsend.org/) [𝕏 Tweet](https://x.com/csaba_kissi/status/2080187283043393738) `🟡 Por probar`  
+  Herramienta open source y multiplataforma para compartir archivos entre dispositivos cercanos vía red local, sin nube ni configuración de servidores. [📝 Ver ficha](content/tools/localsend.md) `#file-sharing` `#open-source` `#cross-platform` `#p2p` `#local-network` `#multiplataforma` `#transferencia-archivos` `#wifi`
 
 - **[IsReadyForLaunch](https://isreadyforlaunch.com/)** `📦 Recursos` (`👤 Csaba Kissi`) [𝕏 Tweet](https://x.com/csaba_kissi/status/2080187283043393738) `🟡 Por probar`  
   Verificador gratuito de preparación de páginas web que audita rendimiento, SEO y buenas prácticas antes de publicar un sitio en producción. [📝 Ver ficha](content/tools/isreadyforlaunch.md) `#web` `#auditoria` `#performance` `#seo` `#pre-lanzamiento`
@@ -3611,7 +3812,16 @@
 - **[Summarize.tech](https://summarize.tech/)** `📦 Recursos` (`👤 Alejo`) [𝕏 Tweet](https://x.com/ecommartinez/status/2093765893381595627) `🟡 Por probar`  
   Herramienta basada en IA que genera resúmenes con marcas de tiempo de cualquier vídeo largo de YouTube a partir de su transcripción. [📝 Ver ficha](content/tools/summarizetech.md) `#youtube` `#resumen` `#llm`
 
-### 📚 Documentation & Resources (64)
+### 📚 Documentation & Resources (67)
+
+- **[ML YouTube Courses](https://github.com/dair-ai/ML-YouTube-Courses)** `🧠 Consejos` (`🏢 0xMarioNawfal`) [𝕏 Tweet](https://x.com/RoundtableSpace/status/2132547419904614765) `🟡 Por probar`  
+  Lista curada por DAIR.AI de los cursos de machine learning e IA más recientes en YouTube. [📝 Ver ficha](content/tools/ml-youtube-courses.md) `#machine-learning` `#cursos` `#youtube`
+
+- **[Hands-On Large Language Models](https://github.com/HandsOnLLM/Hands-On-Large-Language-Models)** `🧠 Consejos` (`🏢 0xMarioNawfal`) [𝕏 Tweet](https://x.com/RoundtableSpace/status/2132547419904614765) `🟡 Por probar`  
+  Repositorio con el código del libro Hands-On Large Language Models para aprender LLMs paso a paso. [📝 Ver ficha](content/tools/hands-on-large-language-models.md) `#llm` `#libro` `#notebooks`
+
+- **[Practical Deep Learning for Coders (fastbook)](https://github.com/fastai/fastbook)** `🧠 Consejos` (`🏢 0xMarioNawfal`) [𝕏 Tweet](https://x.com/RoundtableSpace/status/2132547419904614765) `🟡 Por probar`  
+  El libro de fast.ai publicado como notebooks de Jupyter para aprender deep learning de forma práctica. [📝 Ver ficha](content/tools/practical-deep-learning-for-coders-fastbook.md) `#deep-learning` `#libro` `#jupyter` `#fastai`
 
 - **[pwn.college](https://pwn.college/)** `🚀 Producto` (`🏢 Student Offers`) [𝕏 Tweet](https://x.com/StudentOffersHQ/status/2132250463198122120) `🟡 Por probar`  
   Plataforma gratuita de educación en ciberseguridad con lecciones y retos prácticos tipo CTF en el navegador. [📝 Ver ficha](content/tools/pwncollege.md) `#ciberseguridad` `#ctf` `#linux` `#reversing` `#web-hacking`
@@ -3803,7 +4013,7 @@
   Curso gratuito y open source de AI Engineering desde primeros principios, con 542 lecciones que van desde las matemáticas base y los modelos hasta agentes, evaluación y despliegue en producción. [📝 Ver ficha](content/tools/ai-engineering-from-scratch.md) `#ai-engineering` `#rag` `#mcp` `#agentes` `#open-source` `#educacion` `#curso` `#ingenieria-ia` `#llm` `#agentes-ia` `#ia` `#deep-learning`
 
 - **[llm-course](https://github.com/mlabonne/llm-course)** `🧠 Consejos` (`🏢 mlabonne`) ⭐ **84,923** [𝕏 Tweet](https://x.com/precisox/status/2108699884891037743) `🎓 Promo Académica` `🟡 Por probar`  
-  Curso y roadmap de autoestudio para aprender LLMs con notebooks de Colab, desde fundamentos hasta técnicas aplicadas. [📝 Ver ficha](content/tools/llm-course.md) `#llm` `#course` `#roadmap` `#jupyter` `#education` `#notebooks` `#curso`
+  Curso y roadmap de autoestudio para aprender LLMs con notebooks de Colab, desde fundamentos hasta técnicas aplicadas. [📝 Ver ficha](content/tools/llm-course.md) `#llm` `#course` `#roadmap` `#jupyter` `#education` `#notebooks` `#curso` `#colab`
 
 ### 🏢 Empresas & Productos (4)
 
@@ -3827,7 +4037,16 @@
 - **[Raspberry Pi 5](https://www.raspberrypi.com/products/raspberry-pi-5/)** `🚀 Producto` (`🏢 Raspberry Pi`) (`💰 $60 - $80 USD`) [𝕏 Tweet](https://x.com/Raspberry_Pi/status/1707300000000000000) `🟡 Por probar`  
   Computadora monoplaca (SBC) de nueva generación con procesador Arm Cortex-A76 quad-core de 2.4GHz, PCIe 2.0 y rendimiento 2-3x superior para servidores caseros y proyectos de hardware. [📝 Ver ficha](content/tools/raspberry-pi-5.md) `#hardware` `#sbc` `#raspberrypi` `#iot` `#linux`
 
-### 📦 Other (9)
+### 📦 Other (12)
+
+- **[0xProto](https://github.com/0xType/0xProto)** `📦 Recursos` (`🏢 clayo`) [𝕏 Tweet](https://x.com/0xclayo/status/2132607885041426920) `🟡 Por probar`  
+  Fuente de programación de alta legibilidad diseñada para reducir la carga cognitiva. [📝 Ver ficha](content/tools/0xproto.md) `#tipografia` `#fuente-programacion` `#editor`
+
+- **[wasmdroid](https://github.com/Aditya1404Sal/wasmdroid)** `📦 Recursos` (`🏢 0xMarioNawfal`) [𝕏 Tweet](https://x.com/RoundtableSpace/status/2132924906807734515) `🟡 Por probar`  
+  Android 15, 16 y 17 (LineageOS) corriendo dentro de una pestaña del navegador sobre un kernel Linux compilado a WebAssembly. [📝 Ver ficha](content/tools/wasmdroid.md) `#android` `#webassembly` `#emulacion` `#navegador`
+
+- **[iDroid](https://github.com/tiann/iDroid)** `📦 Recursos` (`🏢 0xMarioNawfal`) [🌐 Web](https://idroid.run/) [𝕏 Tweet](https://x.com/RoundtableSpace/status/2132924906807734515) `🟡 Por probar`  
+  Proyecto en C++ que, según el tuit, permite correr iOS sobre Android; su lema es “Open an app. You're in iOS”. [📝 Ver ficha](content/tools/idroid.md) `#emulacion` `#ios` `#android` `#cpp`
 
 - **[APK Installer](https://github.com/Paving-Base/APK-Installer)** `📦 Recursos` (`🏢 Don Quijote de la IA`) [𝕏 Tweet](https://x.com/IA_Quijote/status/2128860405271302155) `🟡 Por probar`  
   Instalador de aplicaciones Android para Windows que busca que instalar un APK se sienta nativo. [📝 Ver ficha](content/tools/apk-installer.md) `#android` `#windows` `#csharp`
@@ -3858,7 +4077,7 @@
 
 ---
 
-## 💡 Apartado 2: Consejos Técnicos & Buenas Prácticas (46)
+## 💡 Apartado 2: Consejos Técnicos & Buenas Prácticas (47)
 
 > Trucos prácticos, comandos, snippets de código y lecciones de arquitectura e ingeniería de software.
 
@@ -3912,7 +4131,10 @@
 - **[Colección de Prompts para Claude Opus 5.5 (y más)](https://note.com/okapi_fukugyo/n/n10efb0c51723?sub_rt=share_pw)** `🧠 Consejos` (`👤 おかぴ｜@AI副業40代会社員`) [𝕏 Tweet](https://x.com/okapi_fukugyo/status/2111262269887971459) `🟡 Por probar`  
   Guía completa y actualizada con 60 prompts avanzados para Claude Opus 5.5, Sonnet 5.5 y Haiku 5.5, diseñados para generar contenido, incluyendo videos, posts de redes sociales y material de marketing. [📝 Ver ficha](content/tips/coleccin-de-prompts-para-claude-opus-55-y-ms.md) `#ai` `#llm` `#prompts` `#claude` `#prompt_engineering` `#content_generation` `#marketing` `#video`
 
-### 🤖 Agentes & Protocolo MCP (5)
+### 🤖 Agentes & Protocolo MCP (6)
+
+- **[50 directorios para conseguir backlinks](https://x.com/Rdbuilds7/status/2132547652080320731)** `🧠 Consejos` (`🏢 Rashka`) [𝕏 Tweet](https://x.com/Rdbuilds7/status/2132547652080320731) `🟡 Por probar`  
+  Lista de 50 directorios y comunidades donde publicar un producto para ganar backlinks y visibilidad en Google, Bing y buscadores de IA. [📝 Ver ficha](content/tips/50-directorios-para-conseguir-backlinks.md) `#seo` `#backlinks` `#lanzamiento` `#saas`
 
 - **[Equipo de 8 agentes en Antigravity](https://x.com/jonson_coder/status/2132138303201919478)** `🧠 Consejos` (`🏢 Jonson`) [𝕏 Tweet](https://x.com/jonson_coder/status/2132138303201919478) `🟡 Por probar`  
   Flujo para repartir el desarrollo entre 8 agentes especializados (investigación, diseño, código, revisión, QA, despliegue, monitoreo y releases) coordinados en Antigravity. [📝 Ver ficha](content/tips/equipo-de-8-agentes-en-antigravity.md) `#agentes-ia` `#antigravity` `#multiagente` `#flujo-de-trabajo`

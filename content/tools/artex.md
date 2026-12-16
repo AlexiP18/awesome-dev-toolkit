@@ -12,13 +12,14 @@ tags:
 status: to_try
 date_added: '2026-12-06'
 created_at: '2026-12-06T04:24:54.473Z'
-updated_at: '2026-12-15T04:24:38.664Z'
+updated_at: '2026-12-16T04:15:10.144Z'
 source_tweet: 'https://x.com/RoundtableSpace/status/2129308578519601428'
 source_tweets:
   - 'https://x.com/RoundtableSpace/status/2129308578519601428'
   - 'https://x.com/DataChaz/status/2132477953078690049'
-author: Charly Wargnier
-author_handle: DataChaz
+  - 'https://x.com/RoundtableSpace/status/2132570069095899578'
+author: 0xMarioNawfal
+author_handle: RoundtableSpace
 entry_type: tool
 company: 0xMarioNawfal
 classified_by: Importado del vault

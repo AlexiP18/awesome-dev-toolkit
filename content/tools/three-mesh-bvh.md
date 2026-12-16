@@ -7,12 +7,17 @@ tags:
   - threejs
   - 3d
   - raycasting
+  - rendimiento
 status: to_try
 date_added: '2026-11-26'
 created_at: '2026-11-26T04:17:16.545Z'
+updated_at: '2026-12-16T04:15:06.559Z'
 source_tweet: 'https://x.com/0xnicc0/status/2125567907522379841'
-author: nicco
-author_handle: 0xnicc0
+source_tweets:
+  - 'https://x.com/0xnicc0/status/2125567907522379841'
+  - 'https://x.com/RoundtableSpace/status/2132366225657205237'
+author: 0xMarioNawfal
+author_handle: RoundtableSpace
 entry_type: tool
 company: nicco
 classified_by: Importado del vault

@@ -11,17 +11,19 @@ tags:
   - education
   - notebooks
   - curso
+  - colab
 stars: 84923
 status: to_try
 date_added: '2026-11-05'
 created_at: '2026-11-05T20:08:00.502Z'
-updated_at: '2026-12-06T04:24:52.297Z'
+updated_at: '2026-12-16T04:15:01.908Z'
 source_tweet: 'https://x.com/precisox/status/2108699884891037743'
 source_tweets:
   - 'https://x.com/precisox/status/2108699884891037743'
   - 'https://x.com/WasimShips/status/2129211879440662876'
-author: Wasim
-author_handle: WasimShips
+  - 'https://x.com/RoundtableSpace/status/2132547419904614765'
+author: 0xMarioNawfal
+author_handle: RoundtableSpace
 entry_type: tool
 company: mlabonne
 classified_by: Importado del vault

@@ -9,16 +9,18 @@ tags:
   - canvas
   - svg
   - webgl
+  - graficos-2d
 status: to_try
 date_added: '2026-11-28'
 created_at: '2026-11-28T04:21:17.005Z'
-updated_at: '2026-12-15T04:24:42.042Z'
+updated_at: '2026-12-16T04:15:08.090Z'
 source_tweet: 'https://x.com/WasimShips/status/2126356476700610837'
 source_tweets:
   - 'https://x.com/WasimShips/status/2126356476700610837'
   - 'https://x.com/maxinspo/status/2132094639792423271'
-author: Max
-author_handle: maxinspo
+  - 'https://x.com/nikosolenne/status/2132251194533822661'
+author: niko.
+author_handle: nikosolenne
 entry_type: tool
 company: Wasim
 classified_by: Importado del vault

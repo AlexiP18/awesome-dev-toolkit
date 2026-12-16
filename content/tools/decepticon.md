@@ -13,13 +13,14 @@ tags:
 status: to_try
 date_added: '2026-12-06'
 created_at: '2026-12-06T04:24:55.008Z'
-updated_at: '2026-12-15T04:24:39.459Z'
+updated_at: '2026-12-16T04:15:10.237Z'
 source_tweet: 'https://x.com/RituWithAI/status/2129071291236073538'
 source_tweets:
   - 'https://x.com/RituWithAI/status/2129071291236073538'
   - 'https://x.com/so_ainsight/status/2132312130645090443'
-author: そう@『n8nの教科書』マイナビ出版 10/22発売
-author_handle: so_ainsight
+  - 'https://x.com/RoundtableSpace/status/2132570069095899578'
+author: 0xMarioNawfal
+author_handle: RoundtableSpace
 entry_type: tool
 company: Rituraj
 classified_by: Importado del vault

@@ -15,14 +15,15 @@ tags:
 status: to_try
 date_added: '2026-12-06'
 created_at: '2026-12-06T04:24:57.772Z'
-updated_at: '2026-12-15T04:24:39.089Z'
+updated_at: '2026-12-16T04:15:06.973Z'
 source_tweet: 'https://x.com/mikenevermiss/status/2129279747007894005'
 source_tweets:
   - 'https://x.com/mikenevermiss/status/2129279747007894005'
   - 'https://x.com/trending_repos/status/2129925895544565941'
   - 'https://x.com/so_ainsight/status/2132312130645090443'
-author: そう@『n8nの教科書』マイナビ出版 10/22発売
-author_handle: so_ainsight
+  - 'https://x.com/RoundtableSpace/status/2132554969123635299'
+author: 0xMarioNawfal
+author_handle: RoundtableSpace
 entry_type: tool
 company: MIKE
 classified_by: Importado del vault

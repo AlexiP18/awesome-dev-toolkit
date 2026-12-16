@@ -19,15 +19,17 @@ stars: 34846
 status: to_try
 date_added: '2026-11-03'
 created_at: '2026-11-03T17:59:00.155Z'
-updated_at: '2026-12-15T04:24:41.442Z'
+updated_at: '2026-12-16T04:15:07.376Z'
 source_tweet: 'https://x.com/Marlenuii/status/2111419391271186795'
 source_tweets:
   - 'https://x.com/Marlenuii/status/2111419391271186795'
   - 'https://x.com/Lucy_love_AI/status/2110203192831303920'
   - 'https://x.com/WasimShips/status/2126356476700610837'
   - 'https://x.com/maxinspo/status/2132094639792423271'
-author: Max
-author_handle: maxinspo
+  - 'https://x.com/stopslopai/status/2132502133333242105'
+  - 'https://x.com/nikosolenne/status/2132251194533822661'
+author: niko.
+author_handle: nikosolenne
 entry_type: tool
 company: Wasim
 classified_by: Importado del vault

@@ -13,7 +13,7 @@ tags:
 status: to_try
 date_added: '2026-11-05'
 created_at: '2026-11-05T03:40:13.038Z'
-updated_at: '2026-12-02T04:20:48.945Z'
+updated_at: '2026-12-16T04:15:02.754Z'
 source_tweet: 'https://x.com/Lucy_love_AI/status/2110203192831303920'
 source_tweets:
   - 'https://x.com/Lucy_love_AI/status/2110203192831303920'
@@ -23,8 +23,9 @@ source_tweets:
   - 'https://x.com/WasimShips/status/2126356476700610837'
   - 'https://x.com/brunosolenne/status/2127108234292912266'
   - 'https://x.com/flxrnc/status/2127508040735957029'
-author: Florence
-author_handle: flxrnc
+  - 'https://x.com/stopslopai/status/2132502133333242105'
+author: stopslopai
+author_handle: stopslopai
 entry_type: tool
 company: Three.js
 classified_by: Importado del vault

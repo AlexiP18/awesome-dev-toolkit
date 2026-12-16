@@ -1,18 +1,24 @@
 ---
 name: MuJoCo
 url: 'https://github.com/google-deepmind/mujoco'
+website_url: 'https://mujoco.org/'
 category: AI & Machine Learning
 conjunto: recursos
 tags:
   - fisica
   - simulacion
   - robotica
+  - cpp
 status: to_try
 date_added: '2026-12-01'
 created_at: '2026-12-01T04:23:07.611Z'
+updated_at: '2026-12-16T04:14:58.569Z'
 source_tweet: 'https://x.com/DivyanshT91162/status/2127364692062728669'
-author: divyansh tiwari
-author_handle: DivyanshT91162
+source_tweets:
+  - 'https://x.com/DivyanshT91162/status/2127364692062728669'
+  - 'https://x.com/0x_meden/status/2132918067692789790'
+author: Martin
+author_handle: 0x_meden
 entry_type: tool
 company: divyansh tiwari
 classified_by: Importado del vault

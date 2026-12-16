@@ -1,18 +1,23 @@
 ---
 name: Tegaki
 url: 'https://github.com/gkurt/tegaki'
-category: 'Prompts, Art & Video'
+category: Frontend & UI
 conjunto: recursos
 tags:
   - animacion
   - tipografia
   - video
+  - web
 status: to_try
 date_added: '2026-11-29'
 created_at: '2026-11-29T04:16:31.271Z'
+updated_at: '2026-12-16T04:15:04.651Z'
 source_tweet: 'https://x.com/Yarad_ai/status/2126411485404332200'
-author: Yarad
-author_handle: Yarad_ai
+source_tweets:
+  - 'https://x.com/Yarad_ai/status/2126411485404332200'
+  - 'https://x.com/0xclayo/status/2132607885041426920'
+author: clayo
+author_handle: 0xclayo
 entry_type: tool
 company: Yarad
 classified_by: Importado del vault

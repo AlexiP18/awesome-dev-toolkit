@@ -11,9 +11,13 @@ tags:
 status: to_try
 date_added: '2026-12-06'
 created_at: '2026-12-06T04:24:53.250Z'
+updated_at: '2026-12-16T04:15:10.051Z'
 source_tweet: 'https://x.com/BoboLinNotes/status/2129346578293141954'
-author: Bobo Lin | AI notes
-author_handle: BoboLinNotes
+source_tweets:
+  - 'https://x.com/BoboLinNotes/status/2129346578293141954'
+  - 'https://x.com/ggboy16888/status/2132456823579943165'
+author: 搬砖灿
+author_handle: ggboy16888
 entry_type: tool
 company: Bobo Lin | AI notes
 classified_by: Importado del vault

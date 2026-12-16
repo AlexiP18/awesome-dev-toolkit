@@ -7,12 +7,18 @@ tags:
   - skill
   - presentaciones
   - video
+  - agent-skills
+  - nano-banana
 status: to_try
 date_added: '2026-12-11'
 created_at: '2026-12-11T04:18:04.578Z'
+updated_at: '2026-12-16T04:15:09.312Z'
 source_tweet: 'https://x.com/anstapnever/status/2130772189129662635'
-author: anstap
-author_handle: anstapnever
+source_tweets:
+  - 'https://x.com/anstapnever/status/2130772189129662635'
+  - 'https://x.com/AKhomssi/status/2132536851114451083'
+author: EL KHOMSSI ABDERRAHIM⏳
+author_handle: AKhomssi
 entry_type: tool
 company: anstap
 classified_by: Importado del vault

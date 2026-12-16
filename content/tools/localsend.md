@@ -1,6 +1,7 @@
 ---
 name: LocalSend
 url: 'https://github.com/localsend/localsend'
+website_url: 'https://localsend.org/'
 category: Productivity & Tools
 conjunto: recursos
 tags:
@@ -10,16 +11,19 @@ tags:
   - p2p
   - local-network
   - multiplataforma
+  - transferencia-archivos
+  - wifi
 status: to_try
 date_added: '2026-11-06'
 created_at: '2026-11-06T16:05:29.339Z'
-updated_at: '2026-12-05T04:22:04.969Z'
+updated_at: '2026-12-16T04:15:03.599Z'
 source_tweet: 'https://x.com/csaba_kissi/status/2080187283043393738'
 source_tweets:
   - 'https://x.com/csaba_kissi/status/2080187283043393738'
   - 'https://x.com/JafarNajafov/status/2128796529909797204'
-author: Jafar Najafov
-author_handle: JafarNajafov
+  - 'https://x.com/Fluyeporlaweb/status/2132509670745297321'
+author: PA13L0
+author_handle: Fluyeporlaweb
 entry_type: tool
 company: Jafar Najafov
 classified_by: Importado del vault
