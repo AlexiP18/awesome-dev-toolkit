@@ -3,23 +3,29 @@ name: dotLottie Web
 url: 'https://github.com/LottieFiles/dotlottie-web'
 website_url: 'https://dotlottie.io/'
 category: Frontend & UI
+conjunto: recursos
 tags:
   - lottie
   - animation
   - wasm
   - web-components
   - react
+  - animacion-vectorial
+  - javascript
 stars: 938
 status: to_try
 date_added: '2026-11-05'
 created_at: '2026-11-05T03:40:13.033Z'
+updated_at: '2026-12-06T04:24:53.618Z'
 source_tweet: 'https://x.com/Lucy_love_AI/status/2110203192831303920'
-author: 露西的百宝箱
-author_handle: Lucy_love_AI
+source_tweets:
+  - 'https://x.com/Lucy_love_AI/status/2110203192831303920'
+  - 'https://x.com/AKhomssi/status/2129097940476256397'
+author: EL KHOMSSI ABDERRAHIM⏳
+author_handle: AKhomssi
 entry_type: tool
 company: LottieFiles
-classified_by: DeepSeek Directo (deepseek-flash)
-conjunto: recursos
+classified_by: Importado del vault
 ---
 # dotLottie Web
 

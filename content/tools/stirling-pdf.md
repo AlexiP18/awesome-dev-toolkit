@@ -2,6 +2,7 @@
 name: Stirling PDF
 url: 'https://github.com/Stirling-Tools/Stirling-PDF'
 category: Productivity & Tools
+conjunto: recursos
 tags:
   - pdf
   - self-hosted
@@ -12,13 +13,16 @@ stars: 95861
 status: to_try
 date_added: '2026-11-06'
 created_at: '2026-11-06T16:14:15.681Z'
+updated_at: '2026-12-16T04:15:03.698Z'
 source_tweet: 'https://x.com/DivyanshT91162/status/2079497566660821060'
-author: divyansh tiwari
-author_handle: DivyanshT91162
+source_tweets:
+  - 'https://x.com/DivyanshT91162/status/2079497566660821060'
+  - 'https://x.com/Fluyeporlaweb/status/2132509670745297321'
+author: PA13L0
+author_handle: Fluyeporlaweb
 entry_type: tool
 company: Stirling-Tools
-classified_by: DeepSeek Directo (deepseek-flash)
-conjunto: recursos
+classified_by: Importado del vault
 ---
 # Stirling PDF
 

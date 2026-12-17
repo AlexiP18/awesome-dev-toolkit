@@ -1,7 +1,8 @@
 ---
 name: BoardUI
-url: 'https://www.boardui.com/'
+url: 'https://boardui.com/'
 category: Frontend & UI
+conjunto: recursos
 tags:
   - react
   - ui components
@@ -11,15 +12,22 @@ tags:
   - templates
   - data-rich
   - agentic products
+  - componentes
+  - ui
+  - saas
 status: to_try
 date_added: '2026-11-03'
 created_at: '2026-11-03T17:04:42.098Z'
+updated_at: '2026-12-10T04:16:43.641Z'
 source_tweet: 'https://x.com/HoudayfaDesign/status/2112166735826579845'
-author: Houdayfa
-author_handle: HoudayfaDesign
+source_tweets:
+  - 'https://x.com/HoudayfaDesign/status/2112166735826579845'
+  - 'https://x.com/neropursue/status/2130677305538171032'
+author: Nero
+author_handle: neropursue
 entry_type: tool
-classified_by: Google Gemini (Flash)
-conjunto: recursos
+company: Nero
+classified_by: Importado del vault
 ---
 # BoardUI
 

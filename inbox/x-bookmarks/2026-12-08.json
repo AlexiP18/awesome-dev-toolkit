@@ -1,0 +1,100 @@
+[
+  {
+    "tweet_id": "2130089978336260120",
+    "text": "If you're paying for Google AI Ultra, don't let those Colab GPU credits go to waste!\n\nSomeone deployed Qwen4-35B-A3B using the included compute, and the reported single-GPU benchmarks are insane:\n\n• Single-stream decoding: 432.7 tok/s\n• Prefill: 39,941 tok/s\n• 8 concurrent",
+    "author_name": "Ethan",
+    "author_handle": "ethan11O1",
+    "created_at": "2026-12-08T00:00:00.000Z",
+    "urls": [
+      "https://colab.research.google.com",
+      "https://github.com/Neroued/ninfer",
+      "https://github.com/fatedier/frp",
+      "https://github.com/caddyserver/caddy"
+    ],
+    "note_tweet": "If you're paying for Google AI Ultra, don't let those Colab GPU credits go to waste!\n\nSomeone deployed Qwen4-35B-A3B using the included compute, and the reported single-GPU benchmarks are insane:\n\n• Single-stream decoding: 432.7 tok/s\n• Prefill: 39,941 tok/s\n• 8 concurrent requests: 1,339 tok/s combined\n• Max concurrency: 12\n• Context window: 512K\n• KV cache capacity: 9.78M tokens\n\nThe best part? You can let a coding agent handle most of the deployment.\n\nHere's the workflow:\n\n1. Set up Google Colab\n\nSelect a G4 GPU (RTX PRO 6000 Blackwell, 96GB VRAM).\n\nhttps://t.co/AjMUqgPnH4\n\n2. Let Pi, Claude Code or Codex manage the GPU environment through Google's Colab CLI.\n\n3. Give your agent the required projects:\n\nInference engine:\nhttps://t.co/TuyZTyEtMV\n\nModel: Qwen4-35B-A3B\nDraft model: DFlash2\n\n4. Apply these optimizations:\n\n• CUDA 13.0 + liburing 2.7\n• NInfer rtx5090-release build\n• V3 AllowA4 mixed-precision weights\n• Keep PLE weights in VRAM\n• DFlash2 speculative decoding\n• Hierarchical KV cache quantization\n\nCore config:\n\nmax_context = 524288\nmax_concurrency = 12\ncontext_capacity = \"auto\"\nkv_dtype = \"nvfp4\"\nswa_kv_dtype = \"fp8\"\nlinear_state_dtype = \"fp32\"\nple_placement = \"auto\"\ndraft_tokens = 7\nproposal_head = \"optimized\"\nprefix_reuse = true\nvision = true\n\n5. Let your agent install dependencies, compile the engine, download weights, launch the server and run benchmarks.\n\n6. For remote API access on a dedicated GPU server, use FRP + Caddy.\n\nLocal Agent → Caddy → Encrypted FRP Tunnel → NInfer\n\nhttps://t.co/fZJaNhVbxl\nhttps://t.co/OUF02v0Ge7\n\nUse HTTPS, Bearer token authentication, restrict internal endpoints and expose an OpenAI-compatible API.\n\nReported end-to-end latency:\n\n• Tool calling: 0.613s\n• Image understanding: 0.499s\n\nColab is great for experimentation and benchmarking. Use a dedicated GPU server for persistent API hosting.\n\nImagine paying Google for Gemini Ultra just to make Qwen run faster. 🤣",
+    "items": [
+      {
+        "name": "NInfer",
+        "url": "https://github.com/Neroued/ninfer",
+        "website_url": null,
+        "category": "AI & Machine Learning",
+        "conjunto": "recursos",
+        "tags": [
+          "inferencia",
+          "llm",
+          "cuda",
+          "qwen",
+          "decodificacion-especulativa"
+        ],
+        "summary": "Motor de inferencia de LLM optimizado para GPU NVIDIA, usado para servir Qwen4-35B-A3B en una sola GPU con decodificación especulativa y caché KV cuantizada.",
+        "highlights": [
+          "Build rtx5090-release con CUDA 13.0 y liburing 2.7",
+          "Decodificación especulativa con modelo borrador DFlash2 (draft_tokens = 7)",
+          "Caché KV jerárquica cuantizada (kv_dtype nvfp4, swa_kv_dtype fp8) y contexto de 512K",
+          "Benchmarks reportados: 432.7 tok/s single-stream y 1,339 tok/s con 8 peticiones"
+        ],
+        "entry_type": "tool"
+      },
+      {
+        "name": "FRP",
+        "url": "https://github.com/fatedier/frp",
+        "website_url": null,
+        "category": "DevOps & Cloud",
+        "conjunto": "recursos",
+        "tags": [
+          "reverse-proxy",
+          "tunel",
+          "networking",
+          "self-hosting"
+        ],
+        "summary": "Reverse proxy rápido para exponer servicios locales detrás de NAT o firewall mediante un túnel; en el hilo se usa para dar acceso remoto a un servidor de inferencia.",
+        "highlights": [
+          "Túnel cifrado entre el servidor GPU y el punto de entrada público",
+          "Encadenado con Caddy: Agente local → Caddy → túnel FRP → NInfer"
+        ],
+        "entry_type": "tool"
+      },
+      {
+        "name": "Caddy",
+        "url": "https://github.com/caddyserver/caddy",
+        "website_url": null,
+        "category": "DevOps & Cloud",
+        "conjunto": "recursos",
+        "tags": [
+          "servidor-web",
+          "reverse-proxy",
+          "https",
+          "go"
+        ],
+        "summary": "Servidor web y reverse proxy con HTTPS automático, usado en el hilo como puerta de entrada segura a una API compatible con OpenAI.",
+        "highlights": [
+          "Termina HTTPS delante del túnel FRP",
+          "Se combina con autenticación Bearer y restricción de endpoints internos"
+        ],
+        "entry_type": "tool"
+      },
+      {
+        "name": "Desplegar Qwen4-35B-A3B en Google Colab con NInfer",
+        "url": "https://x.com/ethan11O1/status/2130089978336260120",
+        "website_url": "https://colab.research.google.com",
+        "category": "AI & Machine Learning",
+        "conjunto": "consejos",
+        "tags": [
+          "colab",
+          "gpu",
+          "qwen",
+          "inferencia",
+          "agentes"
+        ],
+        "summary": "Hilo de pasos para aprovechar los créditos de GPU de Colab incluidos en Google AI Ultra y servir Qwen4-35B-A3B con NInfer, dejando que un agente de código (Pi, Claude Code o Codex) haga el despliegue vía Colab CLI.",
+        "highlights": [
+          "Elegir GPU G4 (RTX PRO 6000 Blackwell, 96GB VRAM) en Colab",
+          "Que el agente instale dependencias, compile NInfer, baje pesos y corra benchmarks",
+          "Config clave: max_context 524288, max_concurrency 12, prefix_reuse y vision activados",
+          "Para API persistente usar un servidor GPU dedicado con FRP + Caddy, HTTPS y token Bearer"
+        ],
+        "entry_type": "tech_tip"
+      }
+    ]
+  }
+]

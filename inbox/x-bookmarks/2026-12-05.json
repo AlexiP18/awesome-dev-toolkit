@@ -1,0 +1,3894 @@
+[
+ {
+  "tweet_id": "2129148466722943196",
+  "text": "GITHUB IS ACTUALLY INSANE RIGHT NOW.\n\nYou can build an entire AI-powered content factory without hiring a team.\n\nHere are 10 FREE open-source repos worth checking out:\n\n1. OpenCreator\n\nGive Codex a complete creator workspace for writing scripts, generating images, creating https://t.co/bsRkU2FBpR",
+  "author_name": "S 🫧",
+  "author_handle": "dyfwsammy",
+  "created_at": "2026-12-05T09:38:46.000Z",
+  "urls": [
+   "http://github.com/krillinai/Open",
+   "http://github.com/ScrapeCreators",
+   "http://github.com/LearningCircui",
+   "http://github.com/black-forest-l",
+   "http://github.com/hexgrad/kokoro",
+   "http://github.com/ace-step/ACE-S",
+   "http://github.com/YILS-LIN/short",
+   "http://github.com/Anil-matcha/AI",
+   "http://github.com/souzatharsis/p",
+   "http://github.com/langchain-ai/s"
+  ],
+  "note_tweet": "GITHUB IS ACTUALLY INSANE RIGHT NOW.\n\nYou can build an entire AI-powered content factory without hiring a team.\n\nHere are 10 FREE open-source repos worth checking out:\n\n1. OpenCreator\n\nGive Codex a complete creator workspace for writing scripts, generating images, creating voiceovers, translating videos, and editing content.\n\nhttps://t.co/QUtzazS1lz…\n\n2. Social Media Research Skills\n\nUse Claude Code or Codex to research viral posts, analyze competitors, mine comments, and pull hooks from video transcripts.\n\nhttps://t.co/sbcZ1z82QB…\n\n3. Local Deep Research\n\nTurn any topic into a detailed research report using web searches, your documents, and local or cloud AI models.\n\nhttps://t.co/QgYLxYd8Wm…\n\n4. FLUX.2\n\nGenerate and edit images for thumbnails, social posts, and marketing campaigns. The Klein 4B models come with Apache-licensed weights.\n\nhttps://t.co/XBaxQkKVxo…\n\n5. Kokoro\n\nTurn written scripts into AI voiceovers using a compact, open-weight text-to-speech model.\n\nhttps://t.co/1u27thIt8X\n\n6. ACE-Step 1.5\n\nGenerate music from text prompts, create instrumentals, and regenerate specific audio sections. It can also run locally on supported hardware.\n\nhttps://t.co/y415X5ayhq…\n\n7. Short Video Factory\n\nCreate batches of short videos from prompts and your own footage, with AI-generated scripts, voiceovers, editing, and subtitles.\n\nhttps://t.co/hOg2cGNSDq…\n\n8. AI YouTube Shorts Generator\n\nTurn long YouTube videos into vertical Shorts using AI-selected highlights, transcripts, and automatic cropping.\n\nhttps://t.co/iIdkDj3ggO…\n\n9. Podcastfy\n\nConvert source material into AI-generated podcast conversations, customize the dialogue, and create audio in multiple languages.\n\nhttps://t.co/jBXDv64AwE…\n\n10. Social Media Agent\n\nTurn any URL into X and LinkedIn posts, review and edit the drafts, then schedule them through an AI agent workflow.\n\nhttps://t.co/F21h0cjw7N…\n\nResearch. Writing. Visuals. Voiceovers. Music. Video editing. Distribution.\n\nWith the right tools, you can automate almost every stage of content creation.\n\nWhich part of your workflow would you automate first?",
+  "items": [
+   {
+    "name": "OpenCreator",
+    "url": "https://github.com/krillinai/OpenCreator",
+    "category": "Prompts, Art & Video",
+    "conjunto": "recursos",
+    "tags": [
+     "video",
+     "codex",
+     "doblaje",
+     "creadores",
+     "agentes-ia"
+    ],
+    "summary": "Espacio de trabajo open source para creadores impulsado por Codex: guiones, imágenes, voces, traducción y edición de video desde un solo lugar.",
+    "highlights": [
+     "Antes se llamaba KrillinAI, herramienta de traducción y doblaje de video a más de 120 idiomas",
+     "Descarga, traduce y edita videos con agentes",
+     "Pensado para YouTube, TikTok e Instagram"
+    ],
+    "entry_type": "tool"
+   },
+   {
+    "name": "Social Media Research Skills",
+    "url": "https://github.com/ScrapeCreators/social-media-research-skills",
+    "category": "Agentes & Protocolo MCP",
+    "conjunto": "recursos",
+    "tags": [
+     "agent-skills",
+     "claude-code",
+     "redes-sociales",
+     "investigacion"
+    ],
+    "summary": "Agent skills para Claude Code, Codex, Cursor o Gemini CLI que investigan posts virales, competidores y comentarios en redes sociales.",
+    "highlights": [
+     "Detecta posts atípicos y extrae hooks de transcripciones",
+     "Cubre TikTok, Instagram, YouTube, Reddit, X y LinkedIn",
+     "Se apoya en la API de ScrapeCreators"
+    ],
+    "entry_type": "tool",
+    "company": "ScrapeCreators"
+   },
+   {
+    "name": "Local Deep Research",
+    "url": "https://github.com/LearningCircuit/local-deep-research",
+    "category": "AI & Machine Learning",
+    "conjunto": "recursos",
+    "tags": [
+     "deep-research",
+     "llm-local",
+     "rag",
+     "python"
+    ],
+    "summary": "Herramienta que convierte cualquier tema en un informe detallado combinando búsquedas web, tus documentos y modelos locales o en la nube.",
+    "highlights": [
+     "Usa modelos locales o de proveedores cloud",
+     "Combina búsqueda web con documentos propios",
+     "Genera informes de investigación completos"
+    ],
+    "entry_type": "tool"
+   },
+   {
+    "name": "FLUX.2",
+    "url": "https://github.com/black-forest-labs/flux2",
+    "category": "Prompts, Art & Video",
+    "conjunto": "recursos",
+    "tags": [
+     "generacion-imagenes",
+     "flux",
+     "modelos-abiertos",
+     "python"
+    ],
+    "summary": "Repositorio oficial de inferencia de los modelos FLUX.2 para generar y editar imágenes de miniaturas, posts y campañas.",
+    "highlights": [
+     "Genera y edita imágenes",
+     "Los modelos Klein 4B tienen pesos con licencia Apache",
+     "Repo oficial de Black Forest Labs"
+    ],
+    "entry_type": "tool",
+    "company": "Black Forest Labs"
+   },
+   {
+    "name": "Kokoro",
+    "url": "https://github.com/hexgrad/kokoro",
+    "category": "Prompts, Art & Video",
+    "conjunto": "recursos",
+    "tags": [
+     "text-to-speech",
+     "voz",
+     "modelos-abiertos",
+     "python"
+    ],
+    "summary": "Modelo compacto de texto a voz con pesos abiertos para convertir guiones en locuciones con IA.",
+    "highlights": [
+     "Modelo TTS ligero de pesos abiertos",
+     "Útil para generar voiceovers a partir de guiones"
+    ],
+    "entry_type": "tool"
+   },
+   {
+    "name": "ACE-Step 1.5",
+    "url": "https://github.com/ace-step/ACE-Step-1.5",
+    "category": "Prompts, Art & Video",
+    "conjunto": "recursos",
+    "tags": [
+     "generacion-musica",
+     "audio",
+     "modelos-abiertos"
+    ],
+    "summary": "Modelo open source que genera música a partir de prompts de texto, crea instrumentales y regenera secciones concretas de audio.",
+    "highlights": [
+     "Texto a música e instrumentales",
+     "Regenera partes específicas de una pista",
+     "Puede ejecutarse en local en hardware compatible"
+    ],
+    "entry_type": "tool"
+   },
+   {
+    "name": "Short Video Factory",
+    "url": "https://github.com/YILS-LIN/short-video-factory",
+    "category": "Prompts, Art & Video",
+    "conjunto": "recursos",
+    "tags": [
+     "video-corto",
+     "automatizacion",
+     "subtitulos",
+     "generacion-video"
+    ],
+    "summary": "Herramienta para crear lotes de videos cortos a partir de prompts y metraje propio, con guion, voz, edición y subtítulos generados por IA.",
+    "highlights": [
+     "Producción por lotes de shorts",
+     "Guion y voz en off generados por IA",
+     "Edición y subtítulos automáticos"
+    ],
+    "entry_type": "tool"
+   },
+   {
+    "name": "AI YouTube Shorts Generator",
+    "url": "https://github.com/Anil-matcha/AI-Youtube-Shorts-Generator",
+    "category": "Prompts, Art & Video",
+    "conjunto": "recursos",
+    "tags": [
+     "youtube-shorts",
+     "video",
+     "transcripcion",
+     "python"
+    ],
+    "summary": "Convierte videos largos de YouTube en Shorts verticales eligiendo los mejores momentos con IA.",
+    "highlights": [
+     "Selección de highlights con IA a partir de transcripciones",
+     "Recorte automático a formato vertical"
+    ],
+    "entry_type": "tool"
+   },
+   {
+    "name": "Podcastfy",
+    "url": "https://github.com/souzatharsis/podcastfy",
+    "category": "Prompts, Art & Video",
+    "conjunto": "recursos",
+    "tags": [
+     "podcast",
+     "text-to-speech",
+     "audio",
+     "python"
+    ],
+    "summary": "Convierte material fuente en conversaciones de podcast generadas por IA, con diálogo personalizable y audio en varios idiomas.",
+    "highlights": [
+     "Transforma textos y fuentes en diálogos de podcast",
+     "Permite personalizar la conversación",
+     "Genera audio multilingüe"
+    ],
+    "entry_type": "tool"
+   },
+   {
+    "name": "Social Media Agent",
+    "url": "https://github.com/langchain-ai/social-media-agent",
+    "category": "Agentes & Protocolo MCP",
+    "conjunto": "recursos",
+    "tags": [
+     "agentes-ia",
+     "langgraph",
+     "redes-sociales",
+     "automatizacion"
+    ],
+    "summary": "Agente de LangChain que convierte cualquier URL en posts para X y LinkedIn, permite revisarlos y los programa.",
+    "highlights": [
+     "Genera borradores de posts a partir de una URL",
+     "Revisión humana antes de publicar",
+     "Programación de publicaciones dentro del flujo del agente"
+    ],
+    "entry_type": "tool",
+    "company": "LangChain"
+   }
+  ]
+ },
+ {
+  "tweet_id": "2129140722226143545",
+  "text": "🚨 8 OPEN-SOURCE PROJECTS THAT GIVE YOU MORE CONTROL OVER THE INTERNET.\n\nBig tech doesn’t have to own your files, photos, passwords, or media.\n\nThese GitHub projects let you build your own alternatives:\n\nFreeTube → A privacy-focused desktop YouTube client.",
+  "author_name": "EL KHOMSSI ABDERRAHIM⏳",
+  "author_handle": "AKhomssi",
+  "created_at": "2026-12-05T09:08:00.000Z",
+  "urls": [
+   "https://github.com/FreeTubeApp/FreeTube",
+   "https://github.com/dani-garcia/vaultwarden",
+   "https://github.com/syncthing/syncthing",
+   "https://github.com/everywall/ladder",
+   "https://github.com/AdguardTeam/AdGuardHome",
+   "https://github.com/jellyfin/jellyfin",
+   "https://github.com/danny-avila/LibreChat",
+   "https://github.com/louislam/uptime-kuma"
+  ],
+  "note_tweet": "🚨 8 OPEN-SOURCE PROJECTS THAT GIVE YOU MORE CONTROL OVER THE INTERNET.\n\nBig tech doesn’t have to own your files, photos, passwords, or media.\n\nThese GitHub projects let you build your own alternatives:\n\nFreeTube → A privacy-focused desktop YouTube client.\n    https://t.co/QkMchf2rO0\nVaultwarden → A lightweight, self-hosted Bitwarden-compatible server.\n    https://t.co/iDYSwA7Fdu\nSyncthing → Sync files directly between your devices.\n    https://t.co/1SQAKQU4Bw\nLadder → A self-hosted proxy project for accessing web content.\n    https://t.co/oMCNJTZ9Qn\nAdGuard Home → Block ads and trackers across your entire network.\n    https://t.co/RFWOXZnYwx\nJellyfin → Build your own media streaming server.\n    https://t.co/rM5y79B3f4\nLibreChat → Bring multiple AI providers into one chat interface.\n    https://t.co/vIVIGlVRak\nUptime Kuma → Monitor websites, servers, and services with a self-hosted dashboard.\n    https://t.co/qhioavxmNx\n\nNo subscription is required for the open-source software itself, but hosting, hardware, and some external services may still cost money.\n\nYour data. Your infrastructure. Your control.\n\n#OpenSource #SelfHosted #Privacy #GitHub #IndieHacker",
+  "items": [
+   {
+    "name": "FreeTube",
+    "url": "https://github.com/FreeTubeApp/FreeTube",
+    "category": "Productivity & Tools",
+    "conjunto": "recursos",
+    "tags": [
+     "youtube",
+     "privacidad",
+     "escritorio",
+     "open-source"
+    ],
+    "summary": "Cliente de escritorio de YouTube centrado en la privacidad.",
+    "highlights": [
+     "Ve YouTube sin depender de la app oficial",
+     "Enfocado en no rastrear al usuario"
+    ],
+    "entry_type": "tool"
+   },
+   {
+    "name": "Vaultwarden",
+    "url": "https://github.com/dani-garcia/vaultwarden",
+    "category": "DevOps & Cloud",
+    "conjunto": "recursos",
+    "tags": [
+     "self-hosted",
+     "contrasenas",
+     "bitwarden",
+     "rust"
+    ],
+    "summary": "Servidor ligero y autoalojado compatible con los clientes de Bitwarden para gestionar contraseñas.",
+    "highlights": [
+     "Compatible con las apps de Bitwarden",
+     "Ligero para autoalojar en servidores pequeños"
+    ],
+    "entry_type": "tool"
+   },
+   {
+    "name": "Syncthing",
+    "url": "https://github.com/syncthing/syncthing",
+    "category": "Productivity & Tools",
+    "conjunto": "recursos",
+    "tags": [
+     "sincronizacion",
+     "p2p",
+     "self-hosted",
+     "go"
+    ],
+    "summary": "Sincroniza archivos directamente entre tus dispositivos sin pasar por una nube de terceros.",
+    "highlights": [
+     "Sincronización punto a punto",
+     "Tus archivos no dependen de un proveedor externo"
+    ],
+    "entry_type": "tool"
+   },
+   {
+    "name": "Ladder",
+    "url": "https://github.com/everywall/ladder",
+    "category": "DevOps & Cloud",
+    "conjunto": "recursos",
+    "tags": [
+     "proxy",
+     "self-hosted",
+     "go",
+     "privacidad"
+    ],
+    "summary": "Proxy autoalojado para acceder a contenido web, alternativa a 12ft.io y 1ft.io.",
+    "highlights": [
+     "Elimina cabeceras CORS y modifica el HTML",
+     "Se despliega en tu propia infraestructura"
+    ],
+    "entry_type": "tool"
+   },
+   {
+    "name": "AdGuard Home",
+    "url": "https://github.com/AdguardTeam/AdGuardHome",
+    "category": "DevOps & Cloud",
+    "conjunto": "recursos",
+    "tags": [
+     "dns",
+     "bloqueo-anuncios",
+     "self-hosted",
+     "redes"
+    ],
+    "summary": "Servidor DNS que bloquea anuncios y rastreadores en toda tu red.",
+    "highlights": [
+     "Bloqueo a nivel de red para todos los dispositivos",
+     "Autoalojado"
+    ],
+    "entry_type": "tool",
+    "company": "AdGuard"
+   },
+   {
+    "name": "Jellyfin",
+    "url": "https://github.com/jellyfin/jellyfin",
+    "category": "DevOps & Cloud",
+    "conjunto": "recursos",
+    "tags": [
+     "streaming",
+     "media-server",
+     "self-hosted",
+     "dotnet"
+    ],
+    "summary": "Servidor multimedia open source para montar tu propio servicio de streaming.",
+    "highlights": [
+     "Alternativa autoalojada a plataformas de streaming",
+     "Sirve tu biblioteca de películas y música"
+    ],
+    "entry_type": "tool"
+   },
+   {
+    "name": "LibreChat",
+    "url": "https://github.com/danny-avila/LibreChat",
+    "category": "AI & Machine Learning",
+    "conjunto": "recursos",
+    "tags": [
+     "chat-ia",
+     "multi-proveedor",
+     "self-hosted",
+     "llm"
+    ],
+    "summary": "Interfaz de chat que reúne varios proveedores de IA en un solo lugar.",
+    "highlights": [
+     "Un solo chat para múltiples modelos y proveedores",
+     "Autoalojable"
+    ],
+    "entry_type": "tool"
+   },
+   {
+    "name": "Uptime Kuma",
+    "url": "https://github.com/louislam/uptime-kuma",
+    "category": "DevOps & Cloud",
+    "conjunto": "recursos",
+    "tags": [
+     "monitoreo",
+     "observabilidad",
+     "self-hosted",
+     "nodejs"
+    ],
+    "summary": "Panel autoalojado para monitorear webs, servidores y servicios.",
+    "highlights": [
+     "Monitoreo de disponibilidad con dashboard propio",
+     "Alternativa self-hosted a servicios de uptime de pago"
+    ],
+    "entry_type": "tool"
+   }
+  ]
+ },
+ {
+  "tweet_id": "2129106782236950619",
+  "text": "Aspiring devops engineers, thank me later.\n\nhttps://t.co/yc8GOzX88L",
+  "author_name": "Uday👨‍💻",
+  "author_handle": "AIVerseUday",
+  "created_at": "2026-12-05T06:53:08.000Z",
+  "urls": [
+   "https://edufly.dev"
+  ],
+  "note_tweet": null,
+  "items": [
+   {
+    "name": "Edufly",
+    "url": "https://edufly.dev",
+    "category": "Documentation & Resources",
+    "conjunto": "consejos",
+    "tags": [
+     "devops",
+     "cloud",
+     "roadmap",
+     "entrevistas"
+    ],
+    "summary": "Roadmap estructurado y gratuito para aprender DevOps y Cloud, con proyectos prácticos y preguntas de entrevista.",
+    "highlights": [
+     "Temas ordenados como ruta de aprendizaje",
+     "Proyectos prácticos y preguntas de entrevista",
+     "Seguimiento de progreso"
+    ],
+    "entry_type": "tool"
+   }
+  ]
+ },
+ {
+  "tweet_id": "2129166483859362105",
+  "text": "TOP 10 UNCENSORED AI MODELS WITH FREE &amp; PAID APIs 🤯\n\nNo local setup. No expensive GPU. No downloads.\n\nJust connect through an API and start using these models.\n\n1. Qwen4 35B A3B Uncensored\nFree + Paid APIs\nhttps://t.co/jSV6mhTfyL\n\n2. GLM-5.3 Uncensored\nFree + Paid APIs",
+  "author_name": "awful",
+  "author_handle": "itsawful911",
+  "created_at": "2026-12-05T10:50:22.000Z",
+  "urls": [
+   "https://uncensoredapi.pages.dev/qwen4-35b/",
+   "https://uncensoredapi.pages.dev/qwen4-35b",
+   "https://uncensoredapi.pages.dev/glm-5.3",
+   "https://uncensoredapi.pages.dev/deepseek-v4.1-flash",
+   "https://uncensoredapi.pages.dev/qwen3.8-27b",
+   "https://uncensoredapi.pages.dev/glm-5.3-flash",
+   "https://uncensoredapi.pages.dev/mimo-v2.6-flash",
+   "https://uncensoredapi.pages.dev/gemma-4-26b",
+   "https://uncensoredapi.pages.dev/kimi-k3.1-pro",
+   "https://uncensoredapi.pages.dev/venice",
+   "https://uncensoredapi.pages.dev/inkling-2-mini",
+   "https://uncensoredapi.pages.dev"
+  ],
+  "note_tweet": "TOP 10 UNCENSORED AI MODELS WITH FREE & PAID APIs 🤯\n\nNo local setup. No expensive GPU. No downloads.\n\nJust connect through an API and start using these models.\n\n1. Qwen4 35B A3B Uncensored\nFree + Paid APIs\nhttps://t.co/5r7hqiREKQ\n\n2. GLM-5.3 Uncensored\nFree + Paid APIs\nhttps://t.co/sx4999iKOO\n\n3. DeepSeek V4.1 Flash Uncensored\nFree + Paid APIs\nhttps://t.co/W2ap18sJWF\n\n4. Qwen3.8 27B Uncensored\nFree + Paid APIs\nhttps://t.co/5PI3P6WzkL\n\n5. GLM-5.3 Flash Uncensored\nFree + Paid APIs\nhttps://t.co/O4d5Ix4H4X\n\n6. MiMo V2.6 Flash Uncensored\nFree + Paid APIs\nhttps://t.co/uQFjc9mVwT\n\n7. Gemma 4 26B A4B Uncensored\nFree + Paid APIs\nhttps://t.co/7iyNk31Ihn\n\n8. Kimi K3.1 Pro Uncensored\nPaid APIs\nhttps://t.co/pcGmGtbJUo\n\n9. Venice Uncensored 1.2\nPaid APIs\nhttps://t.co/KWqgNmdI31\n\n10. Inkling 2 Mini Uncensored\nPaid APIs\nhttps://t.co/NTsqAXhOLL\n\n🔥 Explore all 55 text, image & video models:\nhttps://t.co/HUfi6zLxvV\n\nBookmark this. You might need it.",
+  "items": [
+   {
+    "name": "Qwen4 35B A3B Uncensored",
+    "url": "https://uncensoredapi.pages.dev/qwen4-35b/",
+    "category": "AI & Machine Learning",
+    "conjunto": "producto",
+    "tags": [
+     "llm",
+     "sin-censura",
+     "api",
+     "modelos"
+    ],
+    "summary": "Variante sin censura del modelo Qwen4 35B A3B accesible por API, listada en el directorio Uncensored API.",
+    "highlights": [
+     "Acceso por API sin instalación local ni GPU",
+     "APIs gratuitas y de pago",
+     "Ficha con hosts verificados y precio por millón de tokens según el directorio"
+    ],
+    "entry_type": "tool"
+   },
+   {
+    "name": "GLM-5.3 Uncensored",
+    "url": "https://uncensoredapi.pages.dev/glm-5.3",
+    "category": "AI & Machine Learning",
+    "conjunto": "producto",
+    "tags": [
+     "llm",
+     "sin-censura",
+     "api",
+     "modelos"
+    ],
+    "summary": "Variante sin censura del modelo GLM-5.3 accesible por API, listada en el directorio Uncensored API.",
+    "highlights": [
+     "Acceso por API sin instalación local ni GPU",
+     "APIs gratuitas y de pago",
+     "Ficha con hosts verificados y precio por millón de tokens según el directorio"
+    ],
+    "entry_type": "tool"
+   },
+   {
+    "name": "DeepSeek V4.1 Flash Uncensored",
+    "url": "https://uncensoredapi.pages.dev/deepseek-v4.1-flash",
+    "category": "AI & Machine Learning",
+    "conjunto": "producto",
+    "tags": [
+     "llm",
+     "sin-censura",
+     "api",
+     "modelos"
+    ],
+    "summary": "Variante sin censura del modelo DeepSeek V4.1 Flash accesible por API, listada en el directorio Uncensored API.",
+    "highlights": [
+     "Acceso por API sin instalación local ni GPU",
+     "APIs gratuitas y de pago",
+     "Ficha con hosts verificados y precio por millón de tokens según el directorio"
+    ],
+    "entry_type": "tool"
+   },
+   {
+    "name": "Qwen3.8 27B Uncensored",
+    "url": "https://uncensoredapi.pages.dev/qwen3.8-27b",
+    "category": "AI & Machine Learning",
+    "conjunto": "producto",
+    "tags": [
+     "llm",
+     "sin-censura",
+     "api",
+     "modelos"
+    ],
+    "summary": "Variante sin censura del modelo Qwen3.8 27B accesible por API, listada en el directorio Uncensored API.",
+    "highlights": [
+     "Acceso por API sin instalación local ni GPU",
+     "APIs gratuitas y de pago",
+     "Ficha con hosts verificados y precio por millón de tokens según el directorio"
+    ],
+    "entry_type": "tool"
+   },
+   {
+    "name": "GLM-5.3 Flash Uncensored",
+    "url": "https://uncensoredapi.pages.dev/glm-5.3-flash",
+    "category": "AI & Machine Learning",
+    "conjunto": "producto",
+    "tags": [
+     "llm",
+     "sin-censura",
+     "api",
+     "modelos"
+    ],
+    "summary": "Variante sin censura del modelo GLM-5.3 Flash accesible por API, listada en el directorio Uncensored API.",
+    "highlights": [
+     "Acceso por API sin instalación local ni GPU",
+     "APIs gratuitas y de pago",
+     "Ficha con hosts verificados y precio por millón de tokens según el directorio"
+    ],
+    "entry_type": "tool"
+   },
+   {
+    "name": "MiMo V2.6 Flash Uncensored",
+    "url": "https://uncensoredapi.pages.dev/mimo-v2.6-flash",
+    "category": "AI & Machine Learning",
+    "conjunto": "producto",
+    "tags": [
+     "llm",
+     "sin-censura",
+     "api",
+     "modelos"
+    ],
+    "summary": "Variante sin censura del modelo MiMo V2.6 Flash accesible por API, listada en el directorio Uncensored API.",
+    "highlights": [
+     "Acceso por API sin instalación local ni GPU",
+     "APIs gratuitas y de pago",
+     "Ficha con hosts verificados y precio por millón de tokens según el directorio"
+    ],
+    "entry_type": "tool"
+   },
+   {
+    "name": "Gemma 4 26B A4B Uncensored",
+    "url": "https://uncensoredapi.pages.dev/gemma-4-26b",
+    "category": "AI & Machine Learning",
+    "conjunto": "producto",
+    "tags": [
+     "llm",
+     "sin-censura",
+     "api",
+     "modelos"
+    ],
+    "summary": "Variante sin censura del modelo Gemma 4 26B A4B accesible por API, listada en el directorio Uncensored API.",
+    "highlights": [
+     "Acceso por API sin instalación local ni GPU",
+     "APIs gratuitas y de pago",
+     "Ficha con hosts verificados y precio por millón de tokens según el directorio"
+    ],
+    "entry_type": "tool"
+   },
+   {
+    "name": "Kimi K3.1 Pro Uncensored",
+    "url": "https://uncensoredapi.pages.dev/kimi-k3.1-pro",
+    "category": "AI & Machine Learning",
+    "conjunto": "producto",
+    "tags": [
+     "llm",
+     "sin-censura",
+     "api",
+     "modelos"
+    ],
+    "summary": "Variante sin censura del modelo Kimi K3.1 Pro accesible por API, listada en el directorio Uncensored API.",
+    "highlights": [
+     "Acceso por API sin instalación local ni GPU",
+     "Solo APIs de pago",
+     "Ficha con hosts verificados y precio por millón de tokens según el directorio"
+    ],
+    "entry_type": "tool"
+   },
+   {
+    "name": "Venice Uncensored 1.2",
+    "url": "https://uncensoredapi.pages.dev/venice",
+    "category": "AI & Machine Learning",
+    "conjunto": "producto",
+    "tags": [
+     "llm",
+     "sin-censura",
+     "api",
+     "modelos"
+    ],
+    "summary": "Variante sin censura del modelo Venice 1.2 accesible por API, listada en el directorio Uncensored API.",
+    "highlights": [
+     "Acceso por API sin instalación local ni GPU",
+     "Solo APIs de pago",
+     "Ficha con hosts verificados y precio por millón de tokens según el directorio"
+    ],
+    "entry_type": "tool"
+   },
+   {
+    "name": "Inkling 2 Mini Uncensored",
+    "url": "https://uncensoredapi.pages.dev/inkling-2-mini",
+    "category": "AI & Machine Learning",
+    "conjunto": "producto",
+    "tags": [
+     "llm",
+     "sin-censura",
+     "api",
+     "modelos"
+    ],
+    "summary": "Variante sin censura del modelo Inkling 2 Mini accesible por API, listada en el directorio Uncensored API.",
+    "highlights": [
+     "Acceso por API sin instalación local ni GPU",
+     "Solo APIs de pago",
+     "Ficha con hosts verificados y precio por millón de tokens según el directorio"
+    ],
+    "entry_type": "tool"
+   }
+  ]
+ },
+ {
+  "tweet_id": "2129060881883648438",
+  "text": "Mozilla made an LLM you can email to someone as a single file. Wild \n\nllamafile bundles model weights and llama.cpp into one executable that runs on Mac, Windows, Linux and BSD with no install at all.\n\nDownload it, chmod +x, double click, and you get a local chat UI plus an",
+  "author_name": "Ethan Lin",
+  "author_handle": "EthanLinAI",
+  "created_at": "2026-12-05T03:50:44.000Z",
+  "urls": [
+   "http://github.com/Mozilla-Ocho/llamafile"
+  ],
+  "note_tweet": "Mozilla made an LLM you can email to someone as a single file. Wild \n\nllamafile bundles model weights and llama.cpp into one executable that runs on Mac, Windows, Linux and BSD with no install at all.\n\nDownload it, chmod +x, double click, and you get a local chat UI plus an OpenAI-compatible API.\n\n26K stars and still one of the least painful ways to share a local model with non-technical friends.\n\nhttps://t.co/upKLOG9QPJ\n\n#llamafile #LocalAI #Mozilla #LLM #OpenSource",
+  "items": [
+   {
+    "name": "llamafile",
+    "url": "https://github.com/Mozilla-Ocho/llamafile",
+    "category": "AI & Machine Learning",
+    "conjunto": "recursos",
+    "tags": [
+     "llm-local",
+     "llama-cpp",
+     "ejecutable",
+     "openai-api"
+    ],
+    "summary": "Proyecto de Mozilla que empaqueta los pesos de un modelo y llama.cpp en un único ejecutable que corre en Mac, Windows, Linux y BSD sin instalación.",
+    "highlights": [
+     "Un solo archivo con modelo y runtime",
+     "chmod +x y doble clic: abre un chat local",
+     "Expone una API compatible con OpenAI",
+     "El tuit menciona 26K estrellas"
+    ],
+    "entry_type": "tool",
+    "company": "Mozilla"
+   }
+  ]
+ },
+ {
+  "tweet_id": "2129363902999802272",
+  "text": "🚨 37K+ GitHub stars. One self-hosted AI image &amp; video studio.\n\nMeet Open-Generative-AI by Anil Matcha.\n\nThink of it as an open-source creative studio that brings hundreds of generative models into one interface.\n\nHere’s what you get ↓\n\n→ 800+ listed models across image, video",
+  "author_name": "EL KHOMSSI ABDERRAHIM⏳",
+  "author_handle": "AKhomssi",
+  "created_at": "2026-12-05T23:54:50.000Z",
+  "urls": [
+   "https://github.com/Anil-matcha/Open-Generative-AI"
+  ],
+  "note_tweet": "🚨 37K+ GitHub stars. One self-hosted AI image & video studio.\n\nMeet Open-Generative-AI by Anil Matcha.\n\nThink of it as an open-source creative studio that brings hundreds of generative models into one interface.\n\nHere’s what you get ↓\n\n→ 800+ listed models across image, video and audio workflows\n→ Flux, Kling, Sora, Veo and more\n→ Text-to-image and image-to-image\n→ Text-to-video and image-to-video\n→ Lip sync, AI clipping and cinematic tools\n→ Visual workflow builder to chain models together\n→ Self-hostable with an MIT license\n\nAnd here’s the interesting part:\n\nYou can run the studio yourself instead of depending on a closed SaaS interface.\n\nOne important catch:\nThe software is free and open source, but cloud model generation may require paid API access. Self-hosting the app doesn’t make every model free or locally runnable.\n\nIf you’re building your own AI creative platform, this repo is worth studying.\n\nGitHub:\nhttps://t.co/rF7ukC3Opy\n\n#AI #OpenSource #GitHub #GenerativeAI #AIVideo #AIArt",
+  "items": [
+   {
+    "name": "Open-Generative-AI",
+    "url": "https://github.com/Anil-matcha/Open-Generative-AI",
+    "category": "Prompts, Art & Video",
+    "conjunto": "recursos",
+    "tags": [
+     "generacion-video",
+     "generacion-imagenes",
+     "self-hosted",
+     "flujos-visuales"
+    ],
+    "summary": "Estudio creativo open source y autoalojable que reúne cientos de modelos generativos de imagen, video y audio en una sola interfaz.",
+    "highlights": [
+     "Más de 800 modelos listados, incluidos Flux, Kling, Sora y Veo",
+     "Texto/imagen a imagen y a video, lip sync y clipping",
+     "Constructor visual para encadenar modelos; licencia MIT",
+     "Los modelos en la nube pueden requerir API de pago"
+    ],
+    "entry_type": "tool",
+    "company": "Anil Matcha"
+   }
+  ]
+ },
+ {
+  "tweet_id": "2128982192051147024",
+  "text": "Top 10 skills de diseño para Claude, ordenadas por estrellas en GitHub 👇\n\n⭐ 158k · Guía de UI/UX para cualquier stack\nhttps://t.co/roWAWqPKIu\n\n⭐ 118k · Hace el brief, construye y luego revisa sus propias capturas\nhttps://t.co/JS0mO5bIdp\n\n⭐ 117k · Diseño web que no parece https://t.co/Bw6IJ9p8ne",
+  "author_name": "niko.",
+  "author_handle": "nikosolenne",
+  "created_at": "2026-12-04T22:38:03.000Z",
+  "urls": [
+   "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+   "https://github.com/pbakaus/impeccable",
+   "http://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+   "http://github.com/pbakaus/impeccable",
+   "http://github.com/Leonxlnx/taste-skill",
+   "http://github.com/nexu-io/open-design",
+   "http://github.com/tt-a1i/archify",
+   "http://github.com/Nutlope/hallmark",
+   "http://github.com/cathrynlavery/diagram-design",
+   "http://github.com/emilkowalski/skills",
+   "http://github.com/JCodesMore/ai-website-cloner-template",
+   "http://github.com/zarazhangrui/frontend-slides"
+  ],
+  "note_tweet": "Top 10 skills de diseño para Claude, ordenadas por estrellas en GitHub 👇\n\n⭐ 158k · Guía de UI/UX para cualquier stack\nhttps://t.co/y2vK0Hs7Zk\n\n⭐ 118k · Hace el brief, construye y luego revisa sus propias capturas\nhttps://t.co/htWFzSRLdx\n\n⭐ 117k · Diseño web que no parece genérico\nhttps://t.co/Xy1ZaPSqPL\n\n⭐ 103k · Alternativa open source a Claude Design\nhttps://t.co/bNGp35hwHH\n\n⭐ 102k · Convierte ideas en diagramas\nhttps://t.co/7RXcXrii25\n\n⭐ 66k · Páginas que no parecen hechas con IA\nhttps://t.co/RBfImNjj0J\n\n⭐ 61k · 45 estilos editoriales de diagramas\nhttps://t.co/7h5KKmLWIG\n\n⭐ 58k · Ingeniería de diseño de Emil Kowalski\nhttps://t.co/EWBk7ZXaln\n\n⭐ 37k · Clona cualquier web a partir de una URL\nhttps://t.co/EmmUUqiqRz\n\n⭐ 32k · Presentaciones en HTML\nhttps://t.co/B1qaXGGXXU\n\n🔖 Guárdate esto antes de tu próximo proyecto con Claude.",
+  "items": [
+   {
+    "name": "UI UX Pro Max Skill",
+    "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+    "category": "Frontend & UI",
+    "conjunto": "recursos",
+    "tags": [
+     "agent-skills",
+     "ui-ux",
+     "claude-code",
+     "diseno"
+    ],
+    "summary": "Skill para Claude con una guía de UI/UX aplicable a cualquier stack.",
+    "highlights": [
+     "La más popular de la lista con 158k estrellas según el tuit",
+     "Guía de diseño independiente del framework"
+    ],
+    "entry_type": "tool"
+   },
+   {
+    "name": "Impeccable",
+    "url": "https://github.com/pbakaus/impeccable",
+    "category": "Frontend & UI",
+    "conjunto": "recursos",
+    "tags": [
+     "agent-skills",
+     "diseno",
+     "claude-code",
+     "revision-visual"
+    ],
+    "summary": "Skill de diseño para Claude que redacta el brief, construye la interfaz y luego revisa sus propias capturas.",
+    "highlights": [
+     "Flujo brief, construcción y autorrevisión",
+     "Revisa capturas de pantalla del resultado",
+     "118k estrellas según el tuit"
+    ],
+    "entry_type": "tool"
+   },
+   {
+    "name": "Taste Skill",
+    "url": "https://github.com/Leonxlnx/taste-skill",
+    "category": "Frontend & UI",
+    "conjunto": "recursos",
+    "tags": [
+     "agent-skills",
+     "diseno-web",
+     "direccion-de-arte",
+     "claude-code"
+    ],
+    "summary": "Agent skills que dan criterio estético a los agentes de código para que el diseño web no parezca genérico.",
+    "highlights": [
+     "Dirección de arte e imágenes de referencia",
+     "Comprobación en navegador del resultado",
+     "117k estrellas según el tuit"
+    ],
+    "entry_type": "tool"
+   },
+   {
+    "name": "Open Design",
+    "url": "https://github.com/nexu-io/open-design",
+    "category": "Frontend & UI",
+    "conjunto": "recursos",
+    "tags": [
+     "diseno",
+     "agentes-ia",
+     "local-first",
+     "prototipos"
+    ],
+    "summary": "Espacio de trabajo colaborativo, local-first y open source para diseñar con agentes de IA; se presenta como alternativa a Claude Design.",
+    "highlights": [
+     "Crea prototipos, webs, apps, dashboards y presentaciones",
+     "Colaboración en equipo con agentes",
+     "103k estrellas según el tuit"
+    ],
+    "entry_type": "tool"
+   },
+   {
+    "name": "Archify",
+    "url": "https://github.com/tt-a1i/archify",
+    "category": "Agentes & Protocolo MCP",
+    "conjunto": "recursos",
+    "tags": [
+     "agent-skills",
+     "diagramas",
+     "arquitectura",
+     "claude-code"
+    ],
+    "summary": "Agent skill para Claude Code, Codex y Cursor que convierte ideas, planes o codebases en diagramas interactivos.",
+    "highlights": [
+     "10 tipos de diagramas",
+     "Diagnóstico de arquitectura y recorridos de PR",
+     "102k estrellas según el tuit"
+    ],
+    "entry_type": "tool"
+   },
+   {
+    "name": "Hallmark",
+    "url": "https://github.com/Nutlope/hallmark",
+    "category": "Frontend & UI",
+    "conjunto": "recursos",
+    "tags": [
+     "agent-skills",
+     "diseno",
+     "claude-code",
+     "cursor"
+    ],
+    "summary": "Skill de diseño anti 'AI slop' para Claude Code, Cursor y Codex que genera páginas que no parecen hechas con IA.",
+    "highlights": [
+     "Evita la estética genérica de IA",
+     "66k estrellas según el tuit"
+    ],
+    "entry_type": "tool"
+   },
+   {
+    "name": "Diagram Design",
+    "url": "https://github.com/cathrynlavery/diagram-design",
+    "category": "Frontend & UI",
+    "conjunto": "recursos",
+    "tags": [
+     "agent-skills",
+     "diagramas",
+     "svg",
+     "html"
+    ],
+    "summary": "Skill de diseño editorial de diagramas para Claude Code, Codex, Copilot, Cursor y otros agentes.",
+    "highlights": [
+     "El tuit menciona 45 estilos editoriales; el repo habla de 54 tipos de diagrama",
+     "Genera HTML + SVG autocontenido, sin Mermaid"
+    ],
+    "entry_type": "tool"
+   },
+   {
+    "name": "Skills de Emil Kowalski",
+    "url": "https://github.com/emilkowalski/skills",
+    "category": "Frontend & UI",
+    "conjunto": "recursos",
+    "tags": [
+     "agent-skills",
+     "design-engineering",
+     "animacion",
+     "claude-code"
+    ],
+    "summary": "Skills de ingeniería de diseño de Emil Kowalski para agentes de código.",
+    "highlights": [
+     "Enfoque en design engineering e interacciones",
+     "58k estrellas según el tuit"
+    ],
+    "entry_type": "tool",
+    "company": "Emil Kowalski"
+   },
+   {
+    "name": "AI Website Cloner Template",
+    "url": "https://github.com/JCodesMore/ai-website-cloner-template",
+    "category": "Frontend & UI",
+    "conjunto": "recursos",
+    "tags": [
+     "clonar-web",
+     "agentes-ia",
+     "plantilla",
+     "frontend"
+    ],
+    "summary": "Plantilla para que un agente de IA clone cualquier sitio web a partir de su URL.",
+    "highlights": [
+     "Clona una web partiendo solo de la URL",
+     "37k estrellas según el tuit"
+    ],
+    "entry_type": "tool"
+   },
+   {
+    "name": "Frontend Slides",
+    "url": "https://github.com/zarazhangrui/frontend-slides",
+    "category": "Frontend & UI",
+    "conjunto": "recursos",
+    "tags": [
+     "presentaciones",
+     "html",
+     "agent-skills"
+    ],
+    "summary": "Skill para crear presentaciones en HTML con agentes de código.",
+    "highlights": [
+     "Diapositivas como páginas HTML",
+     "32k estrellas según el tuit"
+    ],
+    "entry_type": "tool"
+   }
+  ]
+ },
+ {
+  "tweet_id": "2129041260866666707",
+  "text": "101movies - 轻量级的纯前端开源影视网站，无需安装客户端，打开浏览器即可使用。\n\n👉 https://t.co/2cbvdB9aDW\n\n界面参考 Netflix 风格，免登录且无网页广告，适合在电脑、手机、平板和智能电视浏览器上直接观看。 https://t.co/uZZkuoYlsB",
+  "author_name": "小弟调调",
+  "author_handle": "jaywcjlove",
+  "created_at": "2026-12-05T02:32:46.000Z",
+  "urls": [
+   "https://github.com/dexterchock/101movies"
+  ],
+  "note_tweet": null,
+  "items": [
+   {
+    "name": "101movies",
+    "url": "https://github.com/dexterchock/101movies",
+    "category": "Frontend & UI",
+    "conjunto": "recursos",
+    "tags": [
+     "frontend",
+     "streaming",
+     "cloudflare-pages",
+     "tmdb"
+    ],
+    "summary": "Web de películas y series open source, ligera y puramente frontend, con interfaz estilo Netflix que funciona desde el navegador.",
+    "highlights": [
+     "Sin login ni anuncios, sin instalar cliente",
+     "Navegación con mando para smart TV",
+     "Metadatos de TMDB y Cloudflare Pages Functions"
+    ],
+    "entry_type": "tool"
+   }
+  ]
+ },
+ {
+  "tweet_id": "2129169411470758182",
+  "text": "photoshop is dead 💀\n\nhttps://t.co/ptDmCf74jW\n\nfree photo editing + real psd files.\n\nbookmark this",
+  "author_name": "Alex V.",
+  "author_handle": "alex_verem",
+  "created_at": "2026-12-05T11:02:00.000Z",
+  "urls": [
+   "https://github.com/storytold/photocraft"
+  ],
+  "note_tweet": null,
+  "items": [
+   {
+    "name": "PhotoCraft",
+    "url": "https://github.com/storytold/photocraft",
+    "category": "Prompts, Art & Video",
+    "conjunto": "recursos",
+    "tags": [
+     "edicion-fotos",
+     "rust",
+     "psd",
+     "open-source"
+    ],
+    "summary": "Editor de fotos open source escrito desde cero en Rust puro, presentado como alternativa gratuita a Photoshop.",
+    "highlights": [
+     "Escrito íntegramente en Rust",
+     "Según el tuit trabaja con archivos PSD reales"
+    ],
+    "entry_type": "tool"
+   }
+  ]
+ },
+ {
+  "tweet_id": "2129273004144423294",
+  "text": "Stop paying for SEO audits.\n\nWe released a free, open-source macOS app that runs 398 checks (Core Web Vitals, tech SEO, structured data, accessibility, security + more) entirely on your machine.\n\nhttps://t.co/v6XQG7Ttwo",
+  "author_name": "Emre Elbeyoglu",
+  "author_handle": "elbeyoglu",
+  "created_at": "2026-12-05T17:53:38.000Z",
+  "urls": [
+   "https://github.com/seo-skills/seo-audit-skill"
+  ],
+  "note_tweet": null,
+  "items": [
+   {
+    "name": "SEO Audit Skill",
+    "url": "https://github.com/seo-skills/seo-audit-skill",
+    "category": "CLI & Terminal",
+    "conjunto": "recursos",
+    "tags": [
+     "seo",
+     "auditoria-web",
+     "core-web-vitals",
+     "cli"
+    ],
+    "summary": "Herramienta open source de auditoría SEO que analiza un sitio en local: Core Web Vitals, SEO técnico, datos estructurados, accesibilidad y seguridad.",
+    "highlights": [
+     "El tuit habla de una app macOS con 398 comprobaciones; el repo describe una CLI con 332 reglas en 20 categorías",
+     "Se ejecuta íntegramente en tu máquina",
+     "Revisa cabeceras de seguridad y datos estructurados"
+    ],
+    "entry_type": "tool"
+   }
+  ]
+ },
+ {
+  "tweet_id": "2129211879440662876",
+  "text": "20 most GOATED GitHub repos of 2026:\n\n1. ollama/ollama (189K): run open models on your laptop.\n\nhttps://t.co/cU8ak3wjCC\n\n2. huggingface/transformers (170K): the base layer of open-source AI.\n\nhttps://t.co/MJ69lePfH0\n\n3. Shubhamsaboo/awesome-llm-apps (147K): 100+ agent, skill and",
+  "author_name": "Wasim",
+  "author_handle": "WasimShips",
+  "created_at": "2026-12-05T13:50:45.000Z",
+  "urls": [
+   "https://github.com/ollama/ollama",
+   "https://github.com/huggingface/transformers",
+   "http://github.com/ollama/ollama",
+   "http://github.com/huggingface/transformers",
+   "http://github.com/Shubhamsaboo/awesome-llm-apps",
+   "http://github.com/ggml-org/llama.cpp",
+   "http://github.com/microsoft/generative-ai-for-beginners",
+   "http://github.com/browser-use/browser-use",
+   "http://github.com/rasbt/LLMs-from-scratch",
+   "http://github.com/vllm-project/vllm",
+   "http://github.com/modelcontextprotocol/servers",
+   "http://github.com/mlabonne/llm-course",
+   "http://github.com/microsoft/ai-agents-for-beginners",
+   "http://github.com/unslothai/unsloth",
+   "http://github.com/dair-ai/Prompt-Engineering-Guide",
+   "http://github.com/openai/openai-cookbook",
+   "http://github.com/karpathy/nanoGPT",
+   "http://github.com/crewAIInc/crewAI",
+   "http://github.com/karpathy/nanochat",
+   "http://github.com/anthropics/claude-cookbooks",
+   "http://github.com/langchain-ai/langgraph",
+   "http://github.com/langfuse/langfuse"
+  ],
+  "note_tweet": "20 most GOATED GitHub repos of 2026:\n\n1. ollama/ollama (189K): run open models on your laptop.\n\nhttps://t.co/Z0FDtaeexz\n\n2. huggingface/transformers (170K): the base layer of open-source AI.\n\nhttps://t.co/dj2H49acZG\n\n3. Shubhamsaboo/awesome-llm-apps (147K): 100+ agent, skill and RAG apps you can copy.\n\nhttps://t.co/MJNixqt88H\n\n4. ggml-org/llama.cpp (137K): fast local inference on almost any hardware.\n\nhttps://t.co/CmvZHEUh6N\n\n5. microsoft/generative-ai-for-beginners (125K): Microsoft's free 21-lesson GenAI course.\n\nhttps://t.co/WzgjPKkmx0\n\n6. browser-use/browser-use (123K): agents that click and browse the web.\n\nhttps://t.co/bYbqsrJ5QS\n\n7. rasbt/LLMs-from-scratch (110K): build a GPT-style model line by line.\n\nhttps://t.co/fbS5qq4wfD\n\n8. vllm-project/vllm (98K): how teams serve LLMs at scale.\n\nhttps://t.co/bO6XlUqvse\n\n9. modelcontextprotocol/servers (93K): reference MCP servers for connecting tools.\n\nhttps://t.co/ZIedeMYVAw\n\n10. mlabonne/llm-course (85K): a full LLM roadmap with notebooks.\n\nhttps://t.co/Olbasdjuh6\n\n11. microsoft/ai-agents-for-beginners (82K): Microsoft's free 18-lesson agents course.\n\nhttps://t.co/CJjwsZnCjN\n\n12. unslothai/unsloth (81K): run and train LLMs locally.\n\nhttps://t.co/hIv1Uo4Uyq\n\n13. dair-ai/Prompt-Engineering-Guide (81K): prompting, context engineering, RAG and agents.\n\nhttps://t.co/niAZQWgwEP\n\n14. openai/openai-cookbook (78K): official recipes for the OpenAI API.\n\nhttps://t.co/pdpII9xxIq\n\n15. karpathy/nanoGPT (65K): a small GPT you can actually train.\n\nhttps://t.co/1LdpVlwywC\n\n16. crewAIInc/crewAI (62K): multi-agent teams that hand work off.\n\nhttps://t.co/YsWc41RGUH\n\n17. karpathy/nanochat (61K): Karpathy's ChatGPT-style project you can train for about $100.\n\nhttps://t.co/soomvSxfan\n\n18. anthropics/claude-cookbooks (56K): Anthropic's official agent and tool-use recipes.\n\nhttps://t.co/PB2HpY4ZoS\n\n19. langchain-ai/langgraph (46K): agents with state, loops and memory.\n\nhttps://t.co/36uqasaL3z\n\n20. langfuse/langfuse (38K): tracing and evals, so you can see why an agent failed.\n\nhttps://t.co/39tOkrS3iQ\n\nBookmark this. You'll come back to it.",
+  "items": [
+   {
+    "name": "Ollama",
+    "url": "https://github.com/ollama/ollama",
+    "category": "AI & Machine Learning",
+    "conjunto": "recursos",
+    "tags": [
+     "llm-local",
+     "inferencia",
+     "go",
+     "modelos-abiertos"
+    ],
+    "summary": "Herramienta para ejecutar modelos abiertos en tu portátil.",
+    "highlights": [
+     "189K estrellas según el tuit",
+     "Descarga y corre modelos en local"
+    ],
+    "entry_type": "tool"
+   },
+   {
+    "name": "Transformers",
+    "url": "https://github.com/huggingface/transformers",
+    "category": "AI & Machine Learning",
+    "conjunto": "recursos",
+    "tags": [
+     "huggingface",
+     "python",
+     "modelos",
+     "pytorch"
+    ],
+    "summary": "Librería de Hugging Face que es la capa base de buena parte de la IA open source.",
+    "highlights": [
+     "170K estrellas según el tuit",
+     "Modelos preentrenados para texto, visión y audio"
+    ],
+    "entry_type": "tool",
+    "company": "Hugging Face"
+   },
+   {
+    "name": "Awesome LLM Apps",
+    "url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
+    "category": "AI & Machine Learning",
+    "conjunto": "recursos",
+    "tags": [
+     "llm",
+     "rag",
+     "agentes-ia",
+     "ejemplos"
+    ],
+    "summary": "Colección de más de 100 apps de agentes, skills y RAG listas para copiar.",
+    "highlights": [
+     "147K estrellas según el tuit",
+     "Ejemplos ejecutables de agentes y RAG"
+    ],
+    "entry_type": "tool"
+   },
+   {
+    "name": "llama.cpp",
+    "url": "https://github.com/ggml-org/llama.cpp",
+    "category": "AI & Machine Learning",
+    "conjunto": "recursos",
+    "tags": [
+     "inferencia",
+     "llm-local",
+     "cpp",
+     "cuantizacion"
+    ],
+    "summary": "Motor de inferencia local rápido que funciona en casi cualquier hardware.",
+    "highlights": [
+     "137K estrellas según el tuit",
+     "Inferencia eficiente en CPU y GPU"
+    ],
+    "entry_type": "tool"
+   },
+   {
+    "name": "Generative AI for Beginners",
+    "url": "https://github.com/microsoft/generative-ai-for-beginners",
+    "category": "Documentation & Resources",
+    "conjunto": "consejos",
+    "tags": [
+     "curso",
+     "ia-generativa",
+     "microsoft",
+     "principiantes"
+    ],
+    "summary": "Curso gratuito de Microsoft de 21 lecciones sobre IA generativa.",
+    "highlights": [
+     "21 lecciones",
+     "125K estrellas según el tuit"
+    ],
+    "entry_type": "tool",
+    "company": "Microsoft"
+   },
+   {
+    "name": "Browser Use",
+    "url": "https://github.com/browser-use/browser-use",
+    "category": "Agentes & Protocolo MCP",
+    "conjunto": "recursos",
+    "tags": [
+     "browser-automation",
+     "agentes-ia",
+     "python"
+    ],
+    "summary": "Librería para que los agentes de IA hagan clic y naveguen por la web.",
+    "highlights": [
+     "Agentes que controlan el navegador",
+     "123K estrellas según el tuit"
+    ],
+    "entry_type": "tool"
+   },
+   {
+    "name": "LLMs from Scratch",
+    "url": "https://github.com/rasbt/LLMs-from-scratch",
+    "category": "Documentation & Resources",
+    "conjunto": "consejos",
+    "tags": [
+     "llm",
+     "gpt",
+     "pytorch",
+     "tutorial"
+    ],
+    "summary": "Material de Sebastian Raschka para construir un modelo estilo GPT línea a línea.",
+    "highlights": [
+     "Implementación paso a paso de un LLM",
+     "110K estrellas según el tuit"
+    ],
+    "entry_type": "tool"
+   },
+   {
+    "name": "vLLM",
+    "url": "https://github.com/vllm-project/vllm",
+    "category": "AI & Machine Learning",
+    "conjunto": "recursos",
+    "tags": [
+     "inferencia",
+     "serving",
+     "llm",
+     "gpu"
+    ],
+    "summary": "Motor con el que los equipos sirven LLMs a escala.",
+    "highlights": [
+     "Serving de alto rendimiento",
+     "98K estrellas según el tuit"
+    ],
+    "entry_type": "tool"
+   },
+   {
+    "name": "MCP Servers",
+    "url": "https://github.com/modelcontextprotocol/servers",
+    "category": "Agentes & Protocolo MCP",
+    "conjunto": "recursos",
+    "tags": [
+     "mcp",
+     "servidores",
+     "referencia"
+    ],
+    "summary": "Servidores MCP de referencia para conectar herramientas a modelos.",
+    "highlights": [
+     "Implementaciones oficiales de ejemplo",
+     "93K estrellas según el tuit"
+    ],
+    "entry_type": "tool"
+   },
+   {
+    "name": "LLM Course",
+    "url": "https://github.com/mlabonne/llm-course",
+    "category": "Documentation & Resources",
+    "conjunto": "consejos",
+    "tags": [
+     "llm",
+     "roadmap",
+     "notebooks",
+     "curso"
+    ],
+    "summary": "Roadmap completo de LLMs con notebooks prácticos.",
+    "highlights": [
+     "Ruta de aprendizaje con notebooks",
+     "85K estrellas según el tuit"
+    ],
+    "entry_type": "tool"
+   },
+   {
+    "name": "AI Agents for Beginners",
+    "url": "https://github.com/microsoft/ai-agents-for-beginners",
+    "category": "Documentation & Resources",
+    "conjunto": "consejos",
+    "tags": [
+     "curso",
+     "agentes-ia",
+     "microsoft",
+     "principiantes"
+    ],
+    "summary": "Curso gratuito de Microsoft de 18 lecciones sobre agentes de IA.",
+    "highlights": [
+     "18 lecciones",
+     "82K estrellas según el tuit"
+    ],
+    "entry_type": "tool",
+    "company": "Microsoft"
+   },
+   {
+    "name": "Unsloth",
+    "url": "https://github.com/unslothai/unsloth",
+    "category": "AI & Machine Learning",
+    "conjunto": "recursos",
+    "tags": [
+     "fine-tuning",
+     "entrenamiento",
+     "llm-local",
+     "python"
+    ],
+    "summary": "Herramienta para ejecutar y entrenar LLMs en local.",
+    "highlights": [
+     "Fine-tuning de modelos en hardware propio",
+     "81K estrellas según el tuit"
+    ],
+    "entry_type": "tool"
+   },
+   {
+    "name": "Prompt Engineering Guide",
+    "url": "https://github.com/dair-ai/Prompt-Engineering-Guide",
+    "category": "Documentation & Resources",
+    "conjunto": "consejos",
+    "tags": [
+     "prompt-engineering",
+     "context-engineering",
+     "rag",
+     "agentes-ia"
+    ],
+    "summary": "Guía de DAIR.AI sobre prompting, context engineering, RAG y agentes.",
+    "highlights": [
+     "Cubre prompting y context engineering",
+     "81K estrellas según el tuit"
+    ],
+    "entry_type": "tool"
+   },
+   {
+    "name": "OpenAI Cookbook",
+    "url": "https://github.com/openai/openai-cookbook",
+    "category": "Documentation & Resources",
+    "conjunto": "consejos",
+    "tags": [
+     "openai",
+     "api",
+     "recetas",
+     "ejemplos"
+    ],
+    "summary": "Recetas oficiales para usar la API de OpenAI.",
+    "highlights": [
+     "Ejemplos oficiales de OpenAI",
+     "78K estrellas según el tuit"
+    ],
+    "entry_type": "tool",
+    "company": "OpenAI"
+   },
+   {
+    "name": "nanoGPT",
+    "url": "https://github.com/karpathy/nanoGPT",
+    "category": "AI & Machine Learning",
+    "conjunto": "recursos",
+    "tags": [
+     "gpt",
+     "entrenamiento",
+     "pytorch",
+     "karpathy"
+    ],
+    "summary": "GPT pequeño de Andrej Karpathy que realmente puedes entrenar.",
+    "highlights": [
+     "Código mínimo para entrenar un GPT",
+     "65K estrellas según el tuit"
+    ],
+    "entry_type": "tool"
+   },
+   {
+    "name": "CrewAI",
+    "url": "https://github.com/crewAIInc/crewAI",
+    "category": "Agentes & Protocolo MCP",
+    "conjunto": "recursos",
+    "tags": [
+     "multi-agente",
+     "python",
+     "agentes-ia"
+    ],
+    "summary": "Framework de equipos multiagente que se reparten el trabajo.",
+    "highlights": [
+     "Agentes que se pasan tareas entre sí",
+     "62K estrellas según el tuit"
+    ],
+    "entry_type": "tool"
+   },
+   {
+    "name": "nanochat",
+    "url": "https://github.com/karpathy/nanochat",
+    "category": "AI & Machine Learning",
+    "conjunto": "recursos",
+    "tags": [
+     "chatgpt",
+     "entrenamiento",
+     "llm",
+     "karpathy"
+    ],
+    "summary": "Proyecto de Karpathy estilo ChatGPT que puedes entrenar por unos 100 dólares.",
+    "highlights": [
+     "Pipeline completo de un chat LLM",
+     "Entrenable por alrededor de $100 según el tuit"
+    ],
+    "entry_type": "tool"
+   },
+   {
+    "name": "Claude Cookbooks",
+    "url": "https://github.com/anthropics/claude-cookbooks",
+    "category": "Documentation & Resources",
+    "conjunto": "consejos",
+    "tags": [
+     "claude",
+     "tool-use",
+     "agentes-ia",
+     "recetas"
+    ],
+    "summary": "Recetas oficiales de Anthropic para agentes y uso de herramientas con Claude.",
+    "highlights": [
+     "Ejemplos oficiales de tool use",
+     "56K estrellas según el tuit"
+    ],
+    "entry_type": "tool",
+    "company": "Anthropic"
+   },
+   {
+    "name": "LangGraph",
+    "url": "https://github.com/langchain-ai/langgraph",
+    "category": "Agentes & Protocolo MCP",
+    "conjunto": "recursos",
+    "tags": [
+     "agentes-ia",
+     "langchain",
+     "estado",
+     "python"
+    ],
+    "summary": "Framework para agentes con estado, bucles y memoria.",
+    "highlights": [
+     "Grafos de agentes con estado y memoria",
+     "46K estrellas según el tuit"
+    ],
+    "entry_type": "tool",
+    "company": "LangChain"
+   },
+   {
+    "name": "Langfuse",
+    "url": "https://github.com/langfuse/langfuse",
+    "category": "DevOps & Cloud",
+    "conjunto": "recursos",
+    "tags": [
+     "observabilidad",
+     "llm",
+     "evals",
+     "tracing"
+    ],
+    "summary": "Plataforma de tracing y evals para entender por qué falló un agente.",
+    "highlights": [
+     "Trazas de llamadas a LLM",
+     "Evaluaciones de agentes",
+     "38K estrellas según el tuit"
+    ],
+    "entry_type": "tool"
+   }
+  ]
+ },
+ {
+  "tweet_id": "2129350107493814352",
+  "text": "🔥 Turn Claude Code, Codex or Gemini into a cinematic video production studio.\n\nThese 6 GitHub projects can help you build product ads, motion graphics, animated scenes and complete video workflows with AI coding agents.\n\nNo traditional editing timeline required. 🧵\n\n1. Bang",
+  "author_name": "EL KHOMSSI ABDERRAHIM⏳",
+  "author_handle": "AKhomssi",
+  "created_at": "2026-12-05T23:00:01.000Z",
+  "urls": [
+   "https://github.com/bangtutorial/bang-motion",
+   "https://github.com/hitconnect/openmontage",
+   "https://github.com/heygen-com/hyperframes",
+   "https://github.com/google-gemini/gemini-skills",
+   "https://github.com/Tonejs/Tone.js",
+   "https://github.com/ChromeDevTools/chrome-devtools-mcp"
+  ],
+  "note_tweet": "🔥 Turn Claude Code, Codex or Gemini into a cinematic video production studio.\n\nThese 6 GitHub projects can help you build product ads, motion graphics, animated scenes and complete video workflows with AI coding agents.\n\nNo traditional editing timeline required. 🧵\n\n1. Bang Motion\nTurn your AI coding agent into a motion designer. Create product promos, cinematic openers, explainers and kinetic typography using HTML.\n\nhttps://t.co/r3ohYtvNsg\n\n2. OpenMontage\nAn open-source agentic video production system. Your agent can research, write scripts, generate assets, edit scenes and assemble videos.\n\nhttps://t.co/2MNk839aD5\n\n3. HyperFrames\nWrite HTML, CSS and JavaScript. Render deterministic MP4 videos. Built for AI agents and supports local workflows.\n\nhttps://t.co/IuhARphsjY\n\n4. Gemini Skills\nGive your coding agent specialized skills for the Gemini API, including image, audio, music and video generation workflows.\n\nhttps://t.co/NGw6TE8Pfe\n\n5. Tone.js\nCreate custom sound effects, music, synthesizers and audio sequences directly in JavaScript.\n\nhttps://t.co/HtKzEkogLX\n\n6. Chrome DevTools MCP\nLet your AI agent control Chrome, inspect scenes, debug animations and analyze performance.\n\nhttps://t.co/Y3YJ4eDYvQ\n\nThe workflow:\n\nIDEA → SCRIPT → VISUALS → MOTION → SOUND → RENDER → REVIEW.\n\nYou can build a serious creative production pipeline with these tools.\n\nSave this list for your next product video. 🔖\n\n#OpenSource #AIAgents #VideoEditing #MotionDesign #GitHubスカウター",
+  "items": [
+   {
+    "name": "Bang Motion",
+    "url": "https://github.com/bangtutorial/bang-motion",
+    "category": "Prompts, Art & Video",
+    "conjunto": "recursos",
+    "tags": [
+     "motion-graphics",
+     "agent-skills",
+     "html",
+     "video"
+    ],
+    "summary": "Agent skill que convierte a tu agente de código en motion designer: promos, openers, explainers y tipografía cinética en HTML.",
+    "highlights": [
+     "Salida en un único index.html",
+     "Compatible con Claude Code, Codex, Gemini CLI y Cursor",
+     "Cinco estilos de explainer"
+    ],
+    "entry_type": "tool"
+   },
+   {
+    "name": "OpenMontage",
+    "url": "https://github.com/hitconnect/openmontage",
+    "category": "Prompts, Art & Video",
+    "conjunto": "recursos",
+    "tags": [
+     "produccion-video",
+     "agentes-ia",
+     "agent-skills"
+    ],
+    "summary": "Sistema agéntico open source de producción de video: el agente investiga, escribe guiones, genera assets, edita y monta.",
+    "highlights": [
+     "11 pipelines, 49 herramientas y más de 400 skills según el repo",
+     "Convierte tu asistente de código en estudio de video"
+    ],
+    "entry_type": "tool"
+   },
+   {
+    "name": "HyperFrames",
+    "url": "https://github.com/heygen-com/hyperframes",
+    "category": "Prompts, Art & Video",
+    "conjunto": "recursos",
+    "tags": [
+     "video",
+     "html",
+     "javascript",
+     "render"
+    ],
+    "summary": "Escribe HTML, CSS y JavaScript y renderiza videos MP4 deterministas; pensado para agentes de IA.",
+    "highlights": [
+     "Render determinista a MP4",
+     "Soporta flujos locales"
+    ],
+    "entry_type": "tool",
+    "company": "HeyGen"
+   },
+   {
+    "name": "Gemini Skills",
+    "url": "https://github.com/google-gemini/gemini-skills",
+    "category": "Agentes & Protocolo MCP",
+    "conjunto": "recursos",
+    "tags": [
+     "agent-skills",
+     "gemini-api",
+     "generacion-multimedia"
+    ],
+    "summary": "Skills para agentes de código especializadas en la API de Gemini, incluidas generación de imagen, audio, música y video.",
+    "highlights": [
+     "Flujos multimedia con la API de Gemini",
+     "Repo oficial de Google Gemini"
+    ],
+    "entry_type": "tool",
+    "company": "Google"
+   },
+   {
+    "name": "Tone.js",
+    "url": "https://github.com/Tonejs/Tone.js",
+    "category": "Prompts, Art & Video",
+    "conjunto": "recursos",
+    "tags": [
+     "audio",
+     "javascript",
+     "sintetizadores",
+     "web-audio"
+    ],
+    "summary": "Framework JavaScript para crear efectos de sonido, música, sintetizadores y secuencias de audio.",
+    "highlights": [
+     "Síntesis y secuenciación en el navegador",
+     "Útil para añadir sonido a videos generados con código"
+    ],
+    "entry_type": "tool"
+   },
+   {
+    "name": "Chrome DevTools MCP",
+    "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+    "category": "Agentes & Protocolo MCP",
+    "conjunto": "recursos",
+    "tags": [
+     "mcp",
+     "chrome",
+     "debugging",
+     "rendimiento"
+    ],
+    "summary": "Servidor MCP que deja a tu agente controlar Chrome, inspeccionar escenas, depurar animaciones y analizar rendimiento.",
+    "highlights": [
+     "Control de Chrome desde el agente",
+     "Análisis de rendimiento con DevTools"
+    ],
+    "entry_type": "tool",
+    "company": "Google"
+   }
+  ]
+ },
+ {
+  "tweet_id": "2129346578293141954",
+  "text": "You no longer need to master Blender to create 3D assets. A collection of 28 AI Agent Skills turns the entire 3D workflow into something you can control with plain English. Just describe what you want in Claude Code or Codex, and your AI agent can write and execute Blender",
+  "author_name": "Bobo Lin | AI notes",
+  "author_handle": "BoboLinNotes",
+  "created_at": "2026-12-05T22:46:00.000Z",
+  "urls": [
+   "https://github.com/EL4CTEO/blender-skills"
+  ],
+  "note_tweet": "You no longer need to master Blender to create 3D assets. A collection of 28 AI Agent Skills turns the entire 3D workflow into something you can control with plain English. Just describe what you want in Claude Code or Codex, and your AI agent can write and execute Blender scripts to build models, apply materials, set up lighting, and render complete scenes. From modeling to final output, the tedious workflow becomes an AI-powered creative process. Your imagination is becoming more important than your 3D skills. 😍\n\nhttps://t.co/fEKBWBmZeP",
+  "items": [
+   {
+    "name": "Blender Skills",
+    "url": "https://github.com/EL4CTEO/blender-skills",
+    "category": "Prompts, Art & Video",
+    "conjunto": "recursos",
+    "tags": [
+     "blender",
+     "3d",
+     "agent-skills",
+     "claude-code"
+    ],
+    "summary": "Colección de 28 agent skills para que Claude Code o Codex escriban y ejecuten scripts de Blender y construyan escenas 3D en lenguaje natural.",
+    "highlights": [
+     "Modelado, materiales, iluminación y render",
+     "Según el repo cubre UVs, PBR, baking, rigging, animación y exportación",
+     "Compatible con Claude Code, Codex, Gemini CLI, Copilot y Cursor"
+    ],
+    "entry_type": "tool"
+   }
+  ]
+ },
+ {
+  "tweet_id": "2129186007493054611",
+  "text": "Trending repository of the day 📈\n\nskills by @mattpocockuk\n\nSkills for Real Engineers. Straight from my .agents directory.\n\nLast 24h: 1,117 ⭐\nTotal: 339,999 ⭐️\nhttps://t.co/mTl2SxI1oa",
+  "author_name": "Trending GitHub Repositories",
+  "author_handle": "trending_repos",
+  "created_at": "2026-12-05T12:07:57.000Z",
+  "urls": [
+   "https://github.com/mattpocock/skills"
+  ],
+  "note_tweet": null,
+  "items": [
+   {
+    "name": "Skills de Matt Pocock",
+    "url": "https://github.com/mattpocock/skills",
+    "category": "Agentes & Protocolo MCP",
+    "conjunto": "recursos",
+    "tags": [
+     "agent-skills",
+     "claude-code",
+     "ingenieria"
+    ],
+    "summary": "Colección de agent skills para ingeniería real sacada del directorio .agents de Matt Pocock.",
+    "highlights": [
+     "Repo trending del día con 1.117 estrellas en 24 h",
+     "339.999 estrellas en total según el tuit"
+    ],
+    "entry_type": "tool",
+    "company": "Matt Pocock"
+   }
+  ]
+ },
+ {
+  "tweet_id": "2129097940476256397",
+  "text": "🔥 20 open-source animation engines and creative coding repos your AI coding agent should know.\n\nPart 2.\n\nFrom interactive 3D scenes to motion graphics, SVG animations and video editing.\n\nHere’s the collection:\n\n01. PixiJS — High-performance 2D WebGL rendering",
+  "author_name": "EL KHOMSSI ABDERRAHIM⏳",
+  "author_handle": "AKhomssi",
+  "created_at": "2026-12-05T06:18:00.000Z",
+  "urls": [
+   "https://github.com/pixijs/pixijs",
+   "https://github.com/pmndrs/react-spring",
+   "https://github.com/pmndrs/drei",
+   "https://github.com/rive-app/rive",
+   "https://github.com/LottieFiles/dotlottie-web",
+   "https://github.com/redotvideo/revideo",
+   "https://github.com/3b1b/manim",
+   "https://github.com/mojs/mojs",
+   "https://github.com/Popmotion/popmotion",
+   "https://github.com/tweenjs/tween.js",
+   "https://github.com/formkit/auto-animate",
+   "https://github.com/darkroomengineering/lenis",
+   "https://github.com/animate-css/animate.css",
+   "https://github.com/processing/p5.js",
+   "https://github.com/paperjs/paper.js",
+   "https://github.com/fabricjs/fabric.js",
+   "https://github.com/svgdotjs/svg.js",
+   "https://github.com/d3/d3",
+   "https://github.com/playcanvas/engine",
+   "https://github.com/mifi/editly"
+  ],
+  "note_tweet": "🔥 20 open-source animation engines and creative coding repos your AI coding agent should know.\n\nPart 2.\n\nFrom interactive 3D scenes to motion graphics, SVG animations and video editing.\n\nHere’s the collection:\n\n01. PixiJS — High-performance 2D WebGL rendering\nhttps://t.co/CQFTxbzliH\n\n02. React Spring — Natural spring-based animations\nhttps://t.co/DT1uZuiAce\n\n03. Drei — Ready-to-use helpers for React Three Fiber\nhttps://t.co/D6sjOz66F9\n\n04. Rive — Interactive, state-driven animations\nhttps://t.co/CI6BlyWlCd\n\n05. Lottie — Render lightweight vector animations\nhttps://t.co/W6psx4wFSS\n\n06. Remotion — Create videos programmatically with React\nhttps://t.co/015yn0087W\n\n07. Manim — Mathematical animations and visual explainers\nhttps://t.co/FHlrZqdpv7\n\n08. mo.js — Motion graphics for the web\nhttps://t.co/94YMvbWNoy\n\n09. Popmotion — Low-level animation engine\nhttps://t.co/a2IdreRD0g\n\n10. Tween.js — Smooth animation and interpolation\nhttps://t.co/lDB0ewF8MB\n\n11. AutoAnimate — Add automatic transitions to UI elements\nhttps://t.co/Tr63w0dk3m\n\n12. Darkroom Engine — Creative image and video editing tools\nhttps://t.co/lD4HdEomkN\n\n13. Animate.css — Ready-made CSS animations\nhttps://t.co/8Pu0Yrny8X\n\n14. p5.js — Creative coding and interactive visuals\nhttps://t.co/BkuM9oT8ct\n\n15. Paper.js — Vector graphics and computational geometry\nhttps://t.co/hcX6azjfDt\n\n16. Fabric.js — Interactive canvas and object manipulation\nhttps://t.co/WzPHrD8edH\n\n17. SVG.js — Lightweight SVG manipulation and animation\nhttps://t.co/ZcVPyEiNHn\n\n18. D3.js — Data-driven interactive visualizations\nhttps://t.co/wxlPqxexrA\n\n19. PlayCanvas — Open-source 3D engine for the web\nhttps://t.co/ZnQ3fY3c9h\n\n20. Editly — Programmatic video editing\nhttps://t.co/ESMoBiJuTT\n\nYour AI coding agent can use these as building blocks for animated websites, interactive dashboards, 3D experiences, explainers and video workflows.\n\nSave this list for your next project.\n\nWhich one are you adding to your stack?\n\n#OpenSource #Animation #AICoding #ClaudeCode #Cursor #Codex #IndieHackers #Developers #connect",
+  "items": [
+   {
+    "name": "PixiJS",
+    "url": "https://github.com/pixijs/pixijs",
+    "category": "Frontend & UI",
+    "conjunto": "recursos",
+    "tags": [
+     "webgl",
+     "2d",
+     "javascript",
+     "render"
+    ],
+    "summary": "Motor de renderizado 2D de alto rendimiento sobre WebGL para la web.",
+    "highlights": [
+     "Render 2D acelerado por GPU",
+     "Base para webs animadas y juegos"
+    ],
+    "entry_type": "tool"
+   },
+   {
+    "name": "React Spring",
+    "url": "https://github.com/pmndrs/react-spring",
+    "category": "Frontend & UI",
+    "conjunto": "recursos",
+    "tags": [
+     "react",
+     "animacion",
+     "fisica-de-muelles"
+    ],
+    "summary": "Librería de animaciones basadas en física de muelles para React.",
+    "highlights": [
+     "Movimiento natural basado en springs",
+     "Integración nativa con React"
+    ],
+    "entry_type": "tool"
+   },
+   {
+    "name": "Drei",
+    "url": "https://github.com/pmndrs/drei",
+    "category": "Prompts, Art & Video",
+    "conjunto": "recursos",
+    "tags": [
+     "react-three-fiber",
+     "3d",
+     "threejs",
+     "react"
+    ],
+    "summary": "Helpers listos para usar con React Three Fiber.",
+    "highlights": [
+     "Componentes 3D reutilizables para R3F",
+     "Acelera escenas Three.js en React"
+    ],
+    "entry_type": "tool"
+   },
+   {
+    "name": "Rive",
+    "url": "https://github.com/rive-app",
+    "category": "Frontend & UI",
+    "conjunto": "recursos",
+    "tags": [
+     "animacion-interactiva",
+     "state-machine",
+     "runtime"
+    ],
+    "summary": "Herramienta de animaciones interactivas controladas por máquinas de estado; el enlace apunta a la organización rive-app en GitHub.",
+    "highlights": [
+     "Animaciones que reaccionan al estado de la UI",
+     "El repo enlazado (rive-app/rive) da 404; se usa la página de la organización"
+    ],
+    "entry_type": "tool"
+   },
+   {
+    "name": "dotLottie Web",
+    "url": "https://github.com/LottieFiles/dotlottie-web",
+    "category": "Frontend & UI",
+    "conjunto": "recursos",
+    "tags": [
+     "lottie",
+     "animacion-vectorial",
+     "javascript"
+    ],
+    "summary": "Player web de LottieFiles para renderizar animaciones vectoriales ligeras.",
+    "highlights": [
+     "El tuit lo lista como Lottie",
+     "Animaciones vectoriales de poco peso"
+    ],
+    "entry_type": "tool",
+    "company": "LottieFiles"
+   },
+   {
+    "name": "Revideo",
+    "url": "https://github.com/redotvideo/revideo",
+    "category": "Prompts, Art & Video",
+    "conjunto": "recursos",
+    "tags": [
+     "video",
+     "typescript",
+     "video-con-codigo"
+    ],
+    "summary": "Librería para crear videos con código.",
+    "highlights": [
+     "El tuit lo rotula como Remotion, pero el enlace apunta a Revideo",
+     "Generación programática de video"
+    ],
+    "entry_type": "tool"
+   },
+   {
+    "name": "Manim",
+    "url": "https://github.com/3b1b/manim",
+    "category": "Prompts, Art & Video",
+    "conjunto": "recursos",
+    "tags": [
+     "animacion-matematica",
+     "python",
+     "explainers"
+    ],
+    "summary": "Motor de animaciones matemáticas y explicaciones visuales de 3Blue1Brown.",
+    "highlights": [
+     "Animaciones matemáticas programadas en Python",
+     "Ideal para videos explicativos"
+    ],
+    "entry_type": "tool"
+   },
+   {
+    "name": "mo.js",
+    "url": "https://github.com/mojs/mojs",
+    "category": "Frontend & UI",
+    "conjunto": "recursos",
+    "tags": [
+     "motion-graphics",
+     "javascript",
+     "animacion"
+    ],
+    "summary": "Librería de motion graphics para la web.",
+    "highlights": [
+     "Efectos de movimiento declarativos",
+     "Pensada para UI web"
+    ],
+    "entry_type": "tool"
+   },
+   {
+    "name": "Popmotion",
+    "url": "https://github.com/Popmotion/popmotion",
+    "category": "Frontend & UI",
+    "conjunto": "recursos",
+    "tags": [
+     "animacion",
+     "javascript",
+     "bajo-nivel"
+    ],
+    "summary": "Motor de animación de bajo nivel para JavaScript.",
+    "highlights": [
+     "Primitivas de animación funcionales",
+     "Base para animaciones personalizadas"
+    ],
+    "entry_type": "tool"
+   },
+   {
+    "name": "Tween.js",
+    "url": "https://github.com/tweenjs/tween.js",
+    "category": "Frontend & UI",
+    "conjunto": "recursos",
+    "tags": [
+     "tweening",
+     "interpolacion",
+     "javascript"
+    ],
+    "summary": "Motor de tweening para animaciones e interpolaciones suaves.",
+    "highlights": [
+     "Interpolación de valores en el tiempo",
+     "Funciones de easing"
+    ],
+    "entry_type": "tool"
+   },
+   {
+    "name": "AutoAnimate",
+    "url": "https://github.com/formkit/auto-animate",
+    "category": "Frontend & UI",
+    "conjunto": "recursos",
+    "tags": [
+     "animacion",
+     "transiciones",
+     "javascript"
+    ],
+    "summary": "Añade transiciones automáticas a los elementos de la interfaz.",
+    "highlights": [
+     "Transiciones sin configuración",
+     "Funciona con cualquier framework"
+    ],
+    "entry_type": "tool",
+    "company": "FormKit"
+   },
+   {
+    "name": "Lenis",
+    "url": "https://github.com/darkroomengineering/lenis",
+    "category": "Frontend & UI",
+    "conjunto": "recursos",
+    "tags": [
+     "smooth-scroll",
+     "javascript",
+     "animacion"
+    ],
+    "summary": "Librería de Darkroom Engineering; el enlace del tuit apunta a Lenis, de scroll suave.",
+    "highlights": [
+     "El tuit la rotula como 'Darkroom Engine' de edición de imagen y video, pero el repo es Lenis",
+     "Scroll suave para webs animadas"
+    ],
+    "entry_type": "tool",
+    "company": "Darkroom Engineering"
+   },
+   {
+    "name": "Animate.css",
+    "url": "https://github.com/animate-css/animate.css",
+    "category": "Frontend & UI",
+    "conjunto": "recursos",
+    "tags": [
+     "css",
+     "animacion",
+     "clases"
+    ],
+    "summary": "Colección de animaciones CSS listas para usar.",
+    "highlights": [
+     "Animaciones con solo añadir clases",
+     "Sin JavaScript"
+    ],
+    "entry_type": "tool"
+   },
+   {
+    "name": "p5.js",
+    "url": "https://github.com/processing/p5.js",
+    "category": "Prompts, Art & Video",
+    "conjunto": "recursos",
+    "tags": [
+     "creative-coding",
+     "javascript",
+     "canvas"
+    ],
+    "summary": "Librería de creative coding para visuales interactivos en el navegador.",
+    "highlights": [
+     "Sucesora web de Processing",
+     "Bocetos interactivos con canvas"
+    ],
+    "entry_type": "tool"
+   },
+   {
+    "name": "Paper.js",
+    "url": "https://github.com/paperjs/paper.js",
+    "category": "Frontend & UI",
+    "conjunto": "recursos",
+    "tags": [
+     "graficos-vectoriales",
+     "canvas",
+     "geometria"
+    ],
+    "summary": "Framework de gráficos vectoriales y geometría computacional sobre canvas.",
+    "highlights": [
+     "Scripting vectorial en el navegador",
+     "Operaciones geométricas sobre trazos"
+    ],
+    "entry_type": "tool"
+   },
+   {
+    "name": "Fabric.js",
+    "url": "https://github.com/fabricjs/fabric.js",
+    "category": "Frontend & UI",
+    "conjunto": "recursos",
+    "tags": [
+     "canvas",
+     "editor",
+     "javascript"
+    ],
+    "summary": "Librería de canvas interactivo para manipular objetos.",
+    "highlights": [
+     "Selección, escalado y rotación de objetos",
+     "Base para editores gráficos web"
+    ],
+    "entry_type": "tool"
+   },
+   {
+    "name": "SVG.js",
+    "url": "https://github.com/svgdotjs/svg.js",
+    "category": "Frontend & UI",
+    "conjunto": "recursos",
+    "tags": [
+     "svg",
+     "animacion",
+     "javascript"
+    ],
+    "summary": "Librería ligera para manipular y animar SVG.",
+    "highlights": [
+     "API ligera para SVG",
+     "Animación de elementos vectoriales"
+    ],
+    "entry_type": "tool"
+   },
+   {
+    "name": "D3.js",
+    "url": "https://github.com/d3/d3",
+    "category": "Frontend & UI",
+    "conjunto": "recursos",
+    "tags": [
+     "visualizacion-datos",
+     "svg",
+     "javascript"
+    ],
+    "summary": "Librería para visualizaciones de datos interactivas.",
+    "highlights": [
+     "Visualizaciones guiadas por datos",
+     "Control total del SVG"
+    ],
+    "entry_type": "tool"
+   },
+   {
+    "name": "PlayCanvas",
+    "url": "https://github.com/playcanvas/engine",
+    "category": "Prompts, Art & Video",
+    "conjunto": "recursos",
+    "tags": [
+     "3d",
+     "webgl",
+     "motor-de-juegos"
+    ],
+    "summary": "Motor 3D open source para la web.",
+    "highlights": [
+     "Render 3D en el navegador",
+     "Experiencias y juegos web"
+    ],
+    "entry_type": "tool"
+   },
+   {
+    "name": "Editly",
+    "url": "https://github.com/mifi/editly",
+    "category": "Prompts, Art & Video",
+    "conjunto": "recursos",
+    "tags": [
+     "edicion-video",
+     "nodejs",
+     "ffmpeg"
+    ],
+    "summary": "Edición de video programática y declarativa.",
+    "highlights": [
+     "Monta videos desde código",
+     "Basado en Node.js"
+    ],
+    "entry_type": "tool"
+   }
+  ]
+ },
+ {
+  "tweet_id": "2129308578519601428",
+  "text": "10 hottest AI GitHub repos this week:\n\n1. Orca\n    https://t.co/PIzbfflZTA\n    +15.4K stars\n2. ARTEX\n    https://t.co/YQs12D9cgC\n    +10K stars\n3. rea\n    https://t.co/7wgPoA2I2L\n    +9.7K stars\n4. dsh-our-free-model\n    https://t.co/AoTmVoCjLb\n    +6.2K stars\n5. Firecrawl",
+  "author_name": "0xMarioNawfal",
+  "author_handle": "RoundtableSpace",
+  "created_at": "2026-12-05T20:15:00.000Z",
+  "urls": [
+   "https://github.com/stablyai/orca",
+   "https://github.com/BaaRai/ARTEX",
+   "https://github.com/morluto/rea",
+   "https://github.com/Ebony-Vinyl/dsh-our-free-model",
+   "http://github.com/stablyai/orca",
+   "http://github.com/BaaRai/ARTEX",
+   "http://github.com/morluto/rea",
+   "http://github.com/Ebony-Vinyl/dsh-our-free-model",
+   "http://github.com/firecrawl/firecrawl",
+   "http://github.com/DietrichGebert/ponytail",
+   "http://github.com/ccch1mneyyy/dsh-Go",
+   "http://github.com/zhouxiaoka/autoclip",
+   "http://github.com/affaan-m/ECC",
+   "http://github.com/heygen-com/hyperframes"
+  ],
+  "note_tweet": "10 hottest AI GitHub repos this week:\n\n1. Orca\n    https://t.co/161vd39Xdk\n    +15.4K stars\n2. ARTEX\n    https://t.co/L1ZmJQZM3G\n    +10K stars\n3. rea\n    https://t.co/0u2Zc9TxmR\n    +9.7K stars\n4. dsh-our-free-model\n    https://t.co/01U83TnSfc\n    +6.2K stars\n5. Firecrawl\n    https://t.co/9Y7qyNZsXd\n    +5.9K stars\n6. Ponytail\n    https://t.co/MGkCWFcNDV\n    +5.4K stars\n7. dsh-Go\n    https://t.co/SI3EO5RPQ0\n    +5.3K stars\n8. AutoClip\n    https://t.co/rq4pA7GsMl\n    +5.1K stars\n9. ECC\n    https://t.co/VtPiwuHxn2\n    +5K stars\n10. Hyperframes\n    https://t.co/ZQYzJ0FoQs\n    +5K stars\n\nAI coding, agent infrastructure, and video tools are absolutely owning GitHub this week",
+  "items": [
+   {
+    "name": "Orca",
+    "url": "https://github.com/stablyai/orca",
+    "category": "Agentes & Protocolo MCP",
+    "conjunto": "recursos",
+    "tags": [
+     "agentes-ia",
+     "worktrees",
+     "claude-code",
+     "codex"
+    ],
+    "summary": "Entorno de desarrollo para agentes (ADE) que ejecuta varios agentes CLI de código en paralelo sobre worktrees aislados.",
+    "highlights": [
+     "+15.4K estrellas en la semana según el tuit",
+     "Paralelismo de agentes con git worktrees"
+    ],
+    "entry_type": "tool"
+   },
+   {
+    "name": "ARTEX",
+    "url": "https://github.com/BaaRai/ARTEX",
+    "category": "Agentes & Protocolo MCP",
+    "conjunto": "recursos",
+    "tags": [
+     "pentesting",
+     "seguridad",
+     "agentes-ia",
+     "self-hosted"
+    ],
+    "summary": "Sistema autónomo de pruebas de penetración con IA, autoalojado y agnóstico de modelo.",
+    "highlights": [
+     "+10K estrellas en la semana según el tuit",
+     "Hallazgos respaldados con evidencias",
+     "Continuación comunitaria de Autumn-27/ARTEX con licencia AGPL-3.0"
+    ],
+    "entry_type": "tool"
+   },
+   {
+    "name": "REA",
+    "url": "https://github.com/morluto/rea",
+    "category": "Agentes & Protocolo MCP",
+    "conjunto": "recursos",
+    "tags": [
+     "reverse-engineering",
+     "agentes-ia",
+     "seguridad"
+    ],
+    "summary": "Agente de IA que hace ingeniería inversa de apps, binarios y webs.",
+    "highlights": [
+     "+9.7K estrellas en la semana según el tuit",
+     "Se maneja con peticiones en lenguaje natural"
+    ],
+    "entry_type": "tool"
+   },
+   {
+    "name": "dsh-our-free-model",
+    "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
+    "category": "Agentes & Protocolo MCP",
+    "conjunto": "recursos",
+    "tags": [
+     "dsh",
+     "plugin",
+     "modelos-gratis",
+     "deepseek"
+    ],
+    "summary": "Plugin para dsh que da acceso sin login ni API key a modelos como DeepSeek V4.1 Flash y Kimi K3.",
+    "highlights": [
+     "+6.2K estrellas en la semana según el tuit",
+     "Sin registro ni API key según el repo"
+    ],
+    "entry_type": "tool"
+   },
+   {
+    "name": "Firecrawl",
+    "url": "https://github.com/firecrawl/firecrawl",
+    "category": "Backend & APIs",
+    "conjunto": "recursos",
+    "tags": [
+     "web-scraping",
+     "api",
+     "agentes-ia",
+     "markdown"
+    ],
+    "summary": "Herramienta open source para rastrear y extraer contenido web listo para LLMs y agentes.",
+    "highlights": [
+     "+5.9K estrellas en la semana según el tuit",
+     "Convierte páginas en datos limpios para IA"
+    ],
+    "entry_type": "tool",
+    "company": "Firecrawl"
+   },
+   {
+    "name": "Ponytail",
+    "url": "https://github.com/DietrichGebert/ponytail",
+    "category": "Agentes & Protocolo MCP",
+    "conjunto": "recursos",
+    "tags": [
+     "agent-skills",
+     "tokens",
+     "calidad-codigo"
+    ],
+    "summary": "Skill para agentes de código que les hace escribir el mínimo código que funciona.",
+    "highlights": [
+     "+5.4K estrellas en la semana según el tuit",
+     "Busca ahorrar tokens y código"
+    ],
+    "entry_type": "tool"
+   },
+   {
+    "name": "dsh-Go",
+    "url": "https://github.com/ccch1mneyyy/dsh-Go",
+    "category": "Agentes & Protocolo MCP",
+    "conjunto": "recursos",
+    "tags": [
+     "deepseek",
+     "movil",
+     "agentes-ia",
+     "control-remoto"
+    ],
+    "summary": "DeepSeek Harness para el móvil: se ejecuta en el teléfono y también puede controlar tu ordenador.",
+    "highlights": [
+     "+5.3K estrellas en la semana según el tuit",
+     "Ejecución local en el móvil y control remoto del PC"
+    ],
+    "entry_type": "tool"
+   },
+   {
+    "name": "AutoClip",
+    "url": "https://github.com/zhouxiaoka/autoclip",
+    "category": "Prompts, Art & Video",
+    "conjunto": "recursos",
+    "tags": [
+     "clipping",
+     "video-corto",
+     "mcp",
+     "local-first"
+    ],
+    "summary": "Alternativa open source a OpusClip que recorta videos largos en shorts con IA, en local y con servidor MCP.",
+    "highlights": [
+     "+5.1K estrellas en la semana según el tuit",
+     "Genera subtítulos, portadas y textos de publicación",
+     "Formatos para TikTok, Reels y YouTube Shorts"
+    ],
+    "entry_type": "tool"
+   },
+   {
+    "name": "ECC",
+    "url": "https://github.com/affaan-m/ECC",
+    "category": "Agentes & Protocolo MCP",
+    "conjunto": "recursos",
+    "tags": [
+     "agent-harness",
+     "claude-code",
+     "memoria",
+     "agent-skills"
+    ],
+    "summary": "Sistema de optimización de harnesses de agentes con skills, memoria, seguridad y desarrollo guiado por investigación para Claude Code, Codex, Cursor y otros.",
+    "highlights": [
+     "+5K estrellas en la semana según el tuit",
+     "Funciona con varios harnesses de agentes"
+    ],
+    "entry_type": "tool"
+   },
+   {
+    "name": "HyperFrames",
+    "url": "https://github.com/heygen-com/hyperframes",
+    "category": "Prompts, Art & Video",
+    "conjunto": "recursos",
+    "tags": [
+     "video",
+     "html",
+     "render",
+     "agentes-ia"
+    ],
+    "summary": "Renderiza videos MP4 a partir de HTML, CSS y JavaScript, pensado para agentes.",
+    "highlights": [
+     "+5K estrellas en la semana según el tuit",
+     "Video generado desde código web"
+    ],
+    "entry_type": "tool",
+    "company": "HeyGen"
+   }
+  ]
+ },
+ {
+  "tweet_id": "2129071291236073538",
+  "text": "GitHub link - https://t.co/rtRKeqEjZv",
+  "author_name": "Rituraj",
+  "author_handle": "RituWithAI",
+  "created_at": "2026-12-05T04:32:06.000Z",
+  "urls": [
+   "https://github.com/BitterSecurity/Decepticon"
+  ],
+  "note_tweet": null,
+  "items": [
+   {
+    "name": "Decepticon",
+    "url": "https://github.com/BitterSecurity/Decepticon",
+    "category": "Agentes & Protocolo MCP",
+    "conjunto": "recursos",
+    "tags": [
+     "red-team",
+     "seguridad",
+     "agentes-ia",
+     "hacking"
+    ],
+    "summary": "Agente autónomo de hacking para ejercicios de red team.",
+    "highlights": [
+     "Automatiza tareas ofensivas de red team",
+     "Repositorio open source de BitterSecurity"
+    ],
+    "entry_type": "tool",
+    "company": "BitterSecurity"
+   }
+  ]
+ },
+ {
+  "tweet_id": "2129239223547118003",
+  "text": "repo: https://t.co/nspz2Lb5E7\n\nShoutout to @usemagnitude for building this and making it open-source for the community.\n\nDon't forget to drop a ★!",
+  "author_name": "Charly Wargnier",
+  "author_handle": "DataChaz",
+  "created_at": "2026-12-05T15:39:24.000Z",
+  "urls": [
+   "https://github.com/magnitudedev/magnitude"
+  ],
+  "note_tweet": null,
+  "items": [
+   {
+    "name": "Magnitude",
+    "url": "https://github.com/magnitudedev/magnitude",
+    "category": "AI & Machine Learning",
+    "conjunto": "recursos",
+    "tags": [
+     "inferencia",
+     "llm-local",
+     "gpu",
+     "apple-silicon"
+    ],
+    "summary": "Motor de inferencia open source que reparte los modelos entre GPU, RAM y SSD para correrlos en Macs y PCs normales.",
+    "highlights": [
+     "Funciona en Apple Silicon, NVIDIA, AMD, Intel o solo CPU",
+     "Distribuye pesos entre GPU, RAM y SSD",
+     "Publicado como open source por Magnitude"
+    ],
+    "entry_type": "tool",
+    "company": "Magnitude"
+   }
+  ]
+ },
+ {
+  "tweet_id": "2129314129299353859",
+  "text": "https://t.co/8VzRGeE05w",
+  "author_name": "m7med ll AI 🌟",
+  "author_handle": "ai_gojo1",
+  "created_at": "2026-12-05T20:37:03.000Z",
+  "urls": [
+   "https://github.com/gokayfem/glsl-studies"
+  ],
+  "note_tweet": null,
+  "items": [
+   {
+    "name": "GLSL Studies",
+    "url": "https://github.com/gokayfem/glsl-studies",
+    "category": "Prompts, Art & Video",
+    "conjunto": "recursos",
+    "tags": [
+     "glsl",
+     "shaders",
+     "webgl2",
+     "graficos-procedurales"
+    ],
+    "summary": "Colección de 454 estudios de gráficos procedurales en GLSL ES 3.00 para WebGL2.",
+    "highlights": [
+     "Desde tela tejida y pelaje hasta terreno glaciar y óptica atmosférica",
+     "Cada estudio incluye el shader y una vista previa renderizada"
+    ],
+    "entry_type": "tool"
+   }
+  ]
+ },
+ {
+  "tweet_id": "2129367344476803173",
+  "text": "Sharing 5 hidden-gem design websites that will instantly take your AI's design aesthetics up a notch!!\n\nIf you're into UI/UX design and development, save this now!⬇️\n\n1、Scrolltide\n\nFocused on cinematic web design. 600+ prompts for 3D scenes and scroll-triggered animations, with https://t.co/VpNUWXLQ9D",
+  "author_name": "Himanshu Hingorani",
+  "author_handle": "himanshubuildss",
+  "created_at": "2026-12-06T00:08:31.000Z",
+  "urls": [
+   "http://scrolltide.co",
+   "http://scrolltide.co/components",
+   "http://scrolltide.co/shaders",
+   "http://cta.gallery",
+   "http://footer.design"
+  ],
+  "note_tweet": "Sharing 5 hidden-gem design websites that will instantly take your AI's design aesthetics up a notch!!\n\nIf you're into UI/UX design and development, save this now!⬇️\n\n1、Scrolltide\n\nFocused on cinematic web design. 600+ prompts for 3D scenes and scroll-triggered animations, with the full source code on every one. Copy a prompt, paste it into Claude or Cursor, and it builds the site.\n\nhttps://t.co/RlChWqggj8\n\n2、Scrolltide Components\n\nReady-to-use interactive components so you never rebuild a carousel, a card stack or a button from scratch again. Source code included.\n\nhttps://t.co/UM9gIP8Bcn\n\n3、Scrolltide Shaders\n\n200+ animated shaders for hero sections and backgrounds. Fluid motion, gradients and particles, available as code, video or image.\n\nhttps://t.co/G2LN8iQwR9\n\n4、CTA Gallery\n\nA collection dedicated to standout CTA designs, with inspiration for sign-up buttons, purchase pages, subscription components and more.\n\nhttps://t.co/NDaj9DThhe\n\n5、Footer Design\n\nA design inspiration library dedicated to website footers, bringing together tons of high-quality footer examples.\n\nhttps://t.co/XPn2VgZBdJ\n\nNext time you use AI to build a website, don't let it make up its own aesthetic.\n\nFind design references first, then have AI bring them to life. The results will be on a completely different level!",
+  "items": [
+   {
+    "name": "Scrolltide",
+    "url": "https://scrolltide.co",
+    "category": "Frontend & UI",
+    "conjunto": "producto",
+    "tags": [
+     "diseno-web",
+     "animacion-scroll",
+     "prompts",
+     "3d"
+    ],
+    "summary": "Biblioteca de diseño web cinematográfico con más de 600 prompts para escenas 3D y animaciones con scroll, con código fuente.",
+    "highlights": [
+     "Copias el prompt en Claude o Cursor y construye el sitio",
+     "Código fuente completo en cada ejemplo"
+    ],
+    "entry_type": "tool"
+   },
+   {
+    "name": "Scrolltide Components",
+    "url": "https://scrolltide.co/components",
+    "category": "Frontend & UI",
+    "conjunto": "producto",
+    "tags": [
+     "componentes",
+     "react",
+     "animacion",
+     "prompts"
+    ],
+    "summary": "Componentes interactivos listos para usar, como carruseles, pilas de tarjetas o botones, con su código.",
+    "highlights": [
+     "Evita rehacer componentes desde cero",
+     "Incluidos en los planes Yearly y Lifetime según su web"
+    ],
+    "entry_type": "tool"
+   },
+   {
+    "name": "Scrolltide Shaders",
+    "url": "https://scrolltide.co/shaders",
+    "category": "Frontend & UI",
+    "conjunto": "producto",
+    "tags": [
+     "shaders",
+     "webgl",
+     "hero-section",
+     "fondos-animados"
+    ],
+    "summary": "Más de 200 shaders animados para heros y fondos, disponibles como código, video o imagen.",
+    "highlights": [
+     "Movimiento fluido, gradientes y partículas",
+     "Exportables como componente React, MP4 o imagen"
+    ],
+    "entry_type": "tool"
+   },
+   {
+    "name": "CTA Gallery",
+    "url": "https://cta.gallery",
+    "category": "Frontend & UI",
+    "conjunto": "inspiracion",
+    "tags": [
+     "cta",
+     "galeria-ui",
+     "diseno-web"
+    ],
+    "summary": "Colección dedicada a llamadas a la acción destacadas para inspirar botones, páginas de compra y suscripciones.",
+    "highlights": [
+     "Referencias de botones de registro y compra",
+     "Galería curada para UI/UX"
+    ],
+    "entry_type": "tool"
+   },
+   {
+    "name": "Footer Design",
+    "url": "https://footer.design",
+    "category": "Frontend & UI",
+    "conjunto": "inspiracion",
+    "tags": [
+     "footer",
+     "galeria-ui",
+     "diseno-web"
+    ],
+    "summary": "Biblioteca de inspiración dedicada a footers de sitios web.",
+    "highlights": [
+     "Muchos ejemplos de footers de calidad",
+     "Útil como referencia antes de pedir diseño a la IA"
+    ],
+    "entry_type": "tool"
+   }
+  ]
+ },
+ {
+  "tweet_id": "2129345048643018993",
+  "text": "we're giving away $1,000...\n\nto the first 3 people to rank #1 in their niche on AI search using jam's free, open-source AEO skill.\n\nwe want to see what people can accomplish with the resources we've made available for free.\n\nhere's how to participate:\n\n&gt; you must use OpenAEO &amp; https://t.co/VOSsnbcY7I",
+  "author_name": "jam",
+  "author_handle": "spreadjam",
+  "created_at": "2026-12-05T22:39:55.000Z",
+  "urls": [],
+  "note_tweet": "we're giving away $1,000...\n\nto the first 3 people to rank #1 in their niche on AI search using jam's free, open-source AEO skill.\n\nwe want to see what people can accomplish with the resources we've made available for free.\n\nhere's how to participate:\n\n> you must use OpenAEO & provide proof of your work\n> publish at least 2 posts publicly documenting your experiments, findings & progress\n> once you've reached #1, we'll conduct our own audit to verify your results\n\nanyone can participate & everything you need is provided free of charge.\n\nworst case, you walk away with a better understanding of AEO & a head start over your competitors.\n\nbest case, you get paid for growing your own business.\n\nregister below:",
+  "items": []
+ },
+ {
+  "tweet_id": "2129229069107536218",
+  "text": "Enlace: https://t.co/4WmPT5K1es \n\nPor cierto, todos los días en mi Instagram hablo sobre agentes de IA y nuevos flujos de trabajo.\n\nSígueme aquí 👉 https://t.co/dqj6avQjU0",
+  "author_name": "Ben Pierron",
+  "author_handle": "Ben_escrito",
+  "created_at": "2026-12-05T14:59:03.000Z",
+  "urls": [
+   "https://voicebox.sh/",
+   "https://www.instagram.com/ben.pierron/"
+  ],
+  "note_tweet": null,
+  "items": [
+   {
+    "name": "Voicebox",
+    "url": "https://voicebox.sh/",
+    "category": "Prompts, Art & Video",
+    "conjunto": "recursos",
+    "tags": [
+     "clonacion-voz",
+     "text-to-speech",
+     "escritorio",
+     "open-source"
+    ],
+    "summary": "App de escritorio open source para clonar voces con varios motores TTS en Mac, Windows y Linux.",
+    "highlights": [
+     "Soporta múltiples muestras de voz",
+     "Inferencia local o remota",
+     "Varios motores de TTS"
+    ],
+    "entry_type": "tool"
+   }
+  ]
+ },
+ {
+  "tweet_id": "2128537034008461805",
+  "text": "Introducing the fastest file parsing for agents\n\nAgents can now read any file in under 5ms.\n\n→ 100x faster Rust-based parser (vs open source alts)\n→ 42x cheaper on the avg PDF\n→ PDFs, Word, Excel &amp; decks\n\nLive in any harness with the Firecrawl plugin\n\nhttps://t.co/P1ILsu6XqQ https://t.co/ZB0OKOAA1h",
+  "author_name": "Firecrawl",
+  "author_handle": "firecrawl",
+  "created_at": "2026-12-03T17:09:09.000Z",
+  "urls": [
+   "https://alexandria.firecrawl.dev/go/parse"
+  ],
+  "note_tweet": null,
+  "items": [
+   {
+    "name": "Firecrawl File Parsing",
+    "url": "https://alexandria.firecrawl.dev/go/parse",
+    "category": "Backend & APIs",
+    "conjunto": "producto",
+    "tags": [
+     "parsing",
+     "pdf",
+     "rust",
+     "agentes-ia"
+    ],
+    "summary": "Parser de archivos de Firecrawl para agentes que convierte PDFs, Word, Excel y presentaciones en markdown en menos de 5 ms.",
+    "highlights": [
+     "Parser en Rust 100x más rápido que alternativas open source según el tuit",
+     "42x más barato en el PDF promedio",
+     "Disponible en cualquier harness con el plugin de Firecrawl"
+    ],
+    "entry_type": "product_showcase",
+    "company": "Firecrawl"
+   }
+  ]
+ },
+ {
+  "tweet_id": "2129193063793021201",
+  "text": "gemini 4 neon(high) + socratic-tutor skill from Janestreet is the simplest way to get addicted to learning \n\nhttps://t.co/IMbjslh4wX",
+  "author_name": "cheesecake",
+  "author_handle": "cheese_cakee_9",
+  "created_at": "2026-12-05T12:35:59.000Z",
+  "urls": [
+   "https://github.com/janestreet/agent_skills/tree/master/socratic-tutor"
+  ],
+  "note_tweet": null,
+  "items": [
+   {
+    "name": "Socratic Tutor (Jane Street)",
+    "url": "https://github.com/janestreet/agent_skills/tree/master/socratic-tutor",
+    "category": "Agentes & Protocolo MCP",
+    "conjunto": "recursos",
+    "tags": [
+     "agent-skills",
+     "aprendizaje",
+     "tutor-socratico"
+    ],
+    "summary": "Skill de agente publicada por Jane Street que convierte al modelo en un tutor socrático para aprender preguntando.",
+    "highlights": [
+     "Forma parte del repo janestreet/agent_skills",
+     "El autor la recomienda combinada con un modelo de razonamiento alto"
+    ],
+    "entry_type": "tool",
+    "company": "Jane Street"
+   }
+  ]
+ },
+ {
+  "tweet_id": "2128974492743451053",
+  "text": "📦 4,000+ FREE 3D models (+200 each week) for games, websites, animations, or whatever you imagine.\n\n🎛️ Each model is a program, with parameters you can tweak to customize look, state, season, color, wear, etc.  \n\nWe made it FREE thanks to the $500,000 in funding we received from https://t.co/A1chhjEvHV https://t.co/NlEuOeQBTv",
+  "author_name": "Polyfork",
+  "author_handle": "Polyfork3d",
+  "created_at": "2026-12-04T22:07:28.000Z",
+  "urls": [
+   "https://twitter.com/Polyfork3d/status/2115097607634551081",
+   "http://polyfork.dev"
+  ],
+  "note_tweet": "📦 4,000+ FREE 3D models (+200 each week) for games, websites, animations, or whatever you imagine.\n\n🎛️ Each model is a program, with parameters you can tweak to customize look, state, season, color, wear, etc.  \n\nWe made it FREE thanks to the $500,000 in funding we received from @xprize and @GeminiApp and all of our early individual funders, thank you all!  \n\nGo build.\nhttps://t.co/YxZGLcP0fG",
+  "items": [
+   {
+    "name": "Polyfork",
+    "url": "https://polyfork.dev",
+    "category": "Prompts, Art & Video",
+    "conjunto": "recursos",
+    "tags": [
+     "modelos-3d",
+     "low-poly",
+     "threejs",
+     "game-dev"
+    ],
+    "summary": "Más de 4.000 modelos 3D gratuitos y paramétricos para juegos, webs y animaciones, con unos 200 nuevos por semana.",
+    "highlights": [
+     "Cada modelo es un programa con parámetros de aspecto, estado, color o desgaste",
+     "Exporta GLB, FBX o USDZ según su web",
+     "Gratis gracias a financiación de XPRIZE y Gemini"
+    ],
+    "entry_type": "tool"
+   }
+  ]
+ },
+ {
+  "tweet_id": "2129308577559183845",
+  "text": "https://t.co/9gbuiGaxRt",
+  "author_name": "Catnologix | AI Tools & Apps",
+  "author_handle": "Catnologix",
+  "created_at": "2026-12-05T20:15:00.000Z",
+  "urls": [
+   "https://github.com/tt-a1i/archify"
+  ],
+  "note_tweet": null,
+  "items": [
+   {
+    "name": "Archify",
+    "url": "https://github.com/tt-a1i/archify",
+    "category": "Agentes & Protocolo MCP",
+    "conjunto": "recursos",
+    "tags": [
+     "agent-skills",
+     "diagramas",
+     "arquitectura",
+     "claude-code"
+    ],
+    "summary": "Agent skill que convierte ideas, planes o codebases en diagramas interactivos o respuestas de una página.",
+    "highlights": [
+     "10 tipos de diagramas y diagnóstico de arquitectura",
+     "Videos tipo historia y recorridos de PR",
+     "Para Claude Code, Codex, Cursor y más"
+    ],
+    "entry_type": "tool"
+   }
+  ]
+ },
+ {
+  "tweet_id": "2129193216155197788",
+  "text": "SOMEONE JUST DROPPED A FREE UNCENSORED HIGGSFIELD REPLACEMENT 😳\n\n100% FREE AI image and video studio that runs on your machine\n\n37k+ stars on GitHub\n\nit lets you:\n→ use 800+ models in one app (Flux, Kling, Veo, Sora and more)\n→ make images and videos with no content filters\n→ https://t.co/hlwbNWm60K",
+  "author_name": "Israfil",
+  "author_handle": "Israfilv2",
+  "created_at": "2026-12-05T12:36:35.000Z",
+  "urls": [
+   "http://github.com/Anil-matcha/Open-Generative-AI"
+  ],
+  "note_tweet": "SOMEONE JUST DROPPED A FREE UNCENSORED HIGGSFIELD REPLACEMENT 😳\n\n100% FREE AI image and video studio that runs on your machine\n\n37k+ stars on GitHub\n\nit lets you:\n→ use 800+ models in one app (Flux, Kling, Veo, Sora and more)\n→ make images and videos with no content filters\n→ self-host it, so nothing sits on someone else's servers\n→ skip the monthly plan, it's MIT licensed\n\nHiggsfield charges you a subscription and still blocks half your prompts this one doesn't\n\ntried a lot of these \"free studio\" repos and most die in a week. this one keeps getting updates\n\nsave this for later.\n\nrepo below 👇\nhttps://t.co/4YEKEiw7bG",
+  "items": [
+   {
+    "name": "Open-Generative-AI",
+    "url": "https://github.com/Anil-matcha/Open-Generative-AI",
+    "category": "Prompts, Art & Video",
+    "conjunto": "recursos",
+    "tags": [
+     "generacion-video",
+     "generacion-imagenes",
+     "self-hosted"
+    ],
+    "summary": "Estudio de imagen y video con IA, autoalojable y con licencia MIT, presentado como alternativa gratuita a Higgsfield.",
+    "highlights": [
+     "Más de 800 modelos en una app (Flux, Kling, Veo, Sora)",
+     "Self-hosted, sin suscripción mensual"
+    ],
+    "entry_type": "tool"
+   }
+  ]
+ },
+ {
+  "tweet_id": "2128907659537486045",
+  "text": "Recuerdan el post de ayer de la red social de agentes que negocian entre ellos y todo eso??\n\nPubliqué y el chad se puso a hablarle a otros agentes buscandome chamba... 5 minutos después miren lo que sucedió👇 https://t.co/3yZkMZ3zXO",
+  "author_name": "Erick",
+  "author_handle": "ErickSky",
+  "created_at": "2026-12-04T17:41:53.000Z",
+  "urls": [],
+  "note_tweet": null,
+  "items": []
+ },
+ {
+  "tweet_id": "2129102122973319578",
+  "text": "Want to get better at System Design interviews?\n\n1. Engineering Atlas — https://t.co/L9sI8a7eLq\n\n2. System Design Interview Questions — https://t.co/AXFA64Pk1l\n\n3. System Design Primer (GitHub) — https://t.co/47tfwyXetZ\n\n4. AI System Design Guide — https://t.co/iIJhPsQog7",
+  "author_name": "Ajay",
+  "author_handle": "ajay_2512x",
+  "created_at": "2026-12-05T06:34:37.000Z",
+  "urls": [
+   "https://engineering-atlas.in/",
+   "https://systemdesign.io/",
+   "https://github.com/donnemartin/system-design-primer#additional-system-design-interview-questions",
+   "https://github.com/ombharatiya/ai-system-design-guide/"
+  ],
+  "note_tweet": "Want to get better at System Design interviews?\n\n1. Engineering Atlas — https://t.co/YvcJaYVeCg\n\n2. System Design Interview Questions — https://t.co/xI9sAAGN72\n\n3. System Design Primer (GitHub) — https://t.co/G1UZSFVXTc\n\n4. AI System Design Guide — https://t.co/Po1LSbK2dT\n\nWhether you're preparing for SDE interviews or learning to build scalable production systems, these are worth exploring.\n\nStop memorizing architectures. Start understanding the trade-offs behind them.",
+  "items": [
+   {
+    "name": "Engineering Atlas",
+    "url": "https://engineering-atlas.in/",
+    "category": "Documentation & Resources",
+    "conjunto": "consejos",
+    "tags": [
+     "system-design",
+     "entrevistas",
+     "java",
+     "lld"
+    ],
+    "summary": "Plataforma de preparación de entrevistas para ingenieros de software con diseño de sistemas HLD y LLD.",
+    "highlights": [
+     "Diagramas y código real",
+     "Preguntas reales de entrevista"
+    ],
+    "entry_type": "tool"
+   },
+   {
+    "name": "SystemDesign.io",
+    "url": "https://systemdesign.io/",
+    "category": "Documentation & Resources",
+    "conjunto": "consejos",
+    "tags": [
+     "system-design",
+     "entrevistas",
+     "arquitectura"
+    ],
+    "summary": "Colección curada de preguntas de entrevista de diseño de sistemas con soluciones detalladas.",
+    "highlights": [
+     "Arquitecturas paso a paso con diagramas",
+     "Análisis de trade-offs"
+    ],
+    "entry_type": "tool"
+   },
+   {
+    "name": "System Design Primer",
+    "url": "https://github.com/donnemartin/system-design-primer#additional-system-design-interview-questions",
+    "category": "Documentation & Resources",
+    "conjunto": "consejos",
+    "tags": [
+     "system-design",
+     "escalabilidad",
+     "entrevistas"
+    ],
+    "summary": "Repo de referencia en GitHub para aprender a diseñar sistemas a gran escala y preparar entrevistas.",
+    "highlights": [
+     "El enlace apunta a la sección de preguntas adicionales de entrevista",
+     "Material clásico de escalabilidad"
+    ],
+    "entry_type": "tool"
+   },
+   {
+    "name": "AI System Design Guide",
+    "url": "https://github.com/ombharatiya/ai-system-design-guide/",
+    "category": "Documentation & Resources",
+    "conjunto": "consejos",
+    "tags": [
+     "system-design",
+     "ia",
+     "evals",
+     "produccion"
+    ],
+    "summary": "Guía de diseño de sistemas para ingenieros que construyen sistemas de IA y evals en producción.",
+    "highlights": [
+     "Enfocada en sistemas de IA en producción",
+     "Incluye evaluación de sistemas"
+    ],
+    "entry_type": "tool"
+   }
+  ]
+ },
+ {
+  "tweet_id": "2129221479116296264",
+  "text": "1200+ icons for free \n\nhttps://t.co/rmQFOrkXcs\n\nbookmark it for next project",
+  "author_name": "harshit",
+  "author_handle": "hrstwt",
+  "created_at": "2026-12-05T14:28:54.000Z",
+  "urls": [
+   "https://dooicons.vercel.app"
+  ],
+  "note_tweet": null,
+  "items": [
+   {
+    "name": "dooicons",
+    "url": "https://dooicons.vercel.app",
+    "category": "Frontend & UI",
+    "conjunto": "recursos",
+    "tags": [
+     "iconos",
+     "svg",
+     "png"
+    ],
+    "summary": "Pack minimalista de más de 1.200 iconos gratuitos en cinco estilos.",
+    "highlights": [
+     "Búsqueda y copia directa del SVG",
+     "Descarga en SVG o PNG"
+    ],
+    "entry_type": "tool"
+   }
+  ]
+ },
+ {
+  "tweet_id": "2129234280522109009",
+  "text": "Just game-changing \n\nprompt - https://t.co/iUMW0CgYtB https://t.co/MKIN4DUEpr",
+  "author_name": "Arafat",
+  "author_handle": "yeasindesign",
+  "created_at": "2026-12-05T15:19:46.000Z",
+  "urls": [
+   "https://sceneai.art/landing-pages?asset=6b110c6ee88439a4428a4c7f"
+  ],
+  "note_tweet": null,
+  "items": [
+   {
+    "name": "SceneAI Landing Pages",
+    "url": "https://sceneai.art/landing-pages?asset=6b110c6ee88439a4428a4c7f",
+    "category": "Frontend & UI",
+    "conjunto": "inspiracion",
+    "tags": [
+     "landing-page",
+     "prompts",
+     "hero-section"
+    ],
+    "summary": "Galería de landing pages reales con prompts de IA listos para recrear la sección hero.",
+    "highlights": [
+     "Prompt asociado a cada diseño",
+     "Se copia, personaliza y lanza"
+    ],
+    "entry_type": "tool"
+   }
+  ]
+ },
+ {
+  "tweet_id": "2129092298990371195",
+  "text": "Bookmark this before X buries it. Every viral free site in one post:\n\n1. https://t.co/8ZwJkk2cXH — 500+ free tools for students. Files never leave your device\n2. https://t.co/IOVPxH03ax — upload your resume, find out exactly how underpaid you are\n3. https://t.co/Q5DjEKLId6 — free",
+  "author_name": "Shivendra",
+  "author_handle": "voidshivendra",
+  "created_at": "2026-12-05T05:55:35.000Z",
+  "urls": [
+   "https://jellykit.site",
+   "https://underpaid.cv",
+   "https://alternativeto.net",
+   "http://jellykit.site",
+   "http://underpaid.cv",
+   "http://alternativeto.net",
+   "http://watched.earth",
+   "http://cs329z.stanford.edu",
+   "http://alttab.live",
+   "http://hiringrightnow.com",
+   "http://grokbotguide.dev",
+   "http://aiengineeringfromscratch.com",
+   "http://claudeagents.co/job-hunt-agents",
+   "http://grokagents.site/uncensored",
+   "http://github.com/Alishahryar1/free-claude-code"
+  ],
+  "note_tweet": "Bookmark this before X buries it. Every viral free site in one post:\n\n1. https://t.co/SGAgTnGlsr — 500+ free tools for students. Files never leave your device\n2. https://t.co/CaYx9hubMm — upload your resume, find out exactly how underpaid you are\n3. https://t.co/vpKngUfqpr — free alternative to every paid software you use\n4. https://t.co/QZW7oFeNhG — see every satellite that photographed your house this week\n5. https://t.co/79t39g6t2G — Stanford course material, free, no admission needed\n6. https://t.co/nnh3eR96SA — 523 developer tools, all in your browser, zero uploads\n7. https://t.co/zadpZhLwsN — paste your LinkedIn, get 10 best-fit startups + founders to contact + a draft email. Free\n8. https://t.co/vl0jd73pYq — Grok Bot OS, a guide hub for Grok users\n9. https://t.co/kyH2rKJaLV — 542 free lessons to become an AI engineer from zero\n10. https://t.co/qx9n5jaaoe — 13 Claude agents that hunt jobs for you\n11. https://t.co/ZOX03nL0K8 — 180 open-weight model releases with direct Hugging Face links\n12. https://t.co/lIHuQQ8IBX — run Claude Code free with 1.3B+ free tokens (76.7k stars)\n\nHalf of these will be paid or dead in a year.\n\nSave it now, thank me later \n\nAnd let's connect — I post finds like this every day. Students, builders, AI people",
+  "items": [
+   {
+    "name": "Jellykit",
+    "url": "https://jellykit.site",
+    "category": "Productivity & Tools",
+    "conjunto": "producto",
+    "tags": [
+     "herramientas-web",
+     "pdf",
+     "privacidad",
+     "estudiantes"
+    ],
+    "summary": "Más de 500 herramientas gratuitas en el navegador para PDFs, imágenes, video y código; los archivos no salen de tu dispositivo.",
+    "highlights": [
+     "Todo se procesa en el navegador",
+     "Sin registro"
+    ],
+    "entry_type": "tool"
+   },
+   {
+    "name": "Underpaid",
+    "url": "https://underpaid.cv",
+    "category": "Trabajo & Freelance",
+    "tags": [
+     "salarios",
+     "cv",
+     "trabajo-remoto"
+    ],
+    "summary": "Sube tu CV y descubre cuánto pagan en remoto empresas internacionales por tu perfil y tu brecha salarial.",
+    "highlights": [
+     "Puntuación del CV sobre 100 con tus líneas más débiles",
+     "Sugiere empleos que encajan"
+    ],
+    "entry_type": "job_remote"
+   },
+   {
+    "name": "AlternativeTo",
+    "url": "https://alternativeto.net",
+    "category": "Productivity & Tools",
+    "conjunto": "inspiracion",
+    "tags": [
+     "alternativas",
+     "software",
+     "directorio"
+    ],
+    "summary": "Directorio para encontrar alternativas gratuitas a casi cualquier software de pago.",
+    "highlights": [
+     "Búsqueda por programa",
+     "Alternativas por plataforma"
+    ],
+    "entry_type": "tool"
+   },
+   {
+    "name": "Watched",
+    "url": "https://watched.earth",
+    "category": "Productivity & Tools",
+    "conjunto": "producto",
+    "tags": [
+     "satelites",
+     "mapas",
+     "imagenes"
+    ],
+    "summary": "Introduce un lugar y ve qué satélites pasaron por encima en los últimos 7 días y las imágenes que tomaron.",
+    "highlights": [
+     "Gratis y sin registro",
+     "Muestra las fotos reales de los satélites"
+    ],
+    "entry_type": "tool"
+   },
+   {
+    "name": "Stanford CS329Z: Engineering AI Agents",
+    "url": "https://cs329z.stanford.edu",
+    "category": "Documentation & Resources",
+    "conjunto": "consejos",
+    "tags": [
+     "curso",
+     "agentes-ia",
+     "stanford"
+    ],
+    "summary": "Web oficial del curso de Stanford sobre ingeniería de agentes de IA, con material accesible sin matricularse.",
+    "highlights": [
+     "Temario, proyecto y material del curso",
+     "Gratis según el tuit"
+    ],
+    "entry_type": "tool",
+    "company": "Stanford"
+   },
+   {
+    "name": "alttab",
+    "url": "https://alttab.live",
+    "category": "Productivity & Tools",
+    "conjunto": "producto",
+    "tags": [
+     "herramientas-dev",
+     "navegador",
+     "formateadores"
+    ],
+    "summary": "Más de 523 herramientas de desarrollo que funcionan en el navegador sin subir archivos.",
+    "highlights": [
+     "Formateadores, conversores, encoders y analizadores de logs",
+     "Sin registro ni subidas"
+    ],
+    "entry_type": "tool"
+   },
+   {
+    "name": "Backdoor (hiringrightnow)",
+    "url": "https://hiringrightnow.com",
+    "category": "Trabajo & Freelance",
+    "tags": [
+     "startups",
+     "busqueda-empleo",
+     "linkedin"
+    ],
+    "summary": "Pega tu LinkedIn y obtén startups que contratan perfiles como el tuyo, el fundador a contactar y un borrador de email.",
+    "highlights": [
+     "10 startups recomendadas según el tuit",
+     "Gratis"
+    ],
+    "entry_type": "job_remote"
+   },
+   {
+    "name": "Grok Bot OS",
+    "url": "https://grokbotguide.dev",
+    "category": "Documentation & Resources",
+    "conjunto": "consejos",
+    "tags": [
+     "grok",
+     "guia",
+     "asistentes-ia"
+    ],
+    "summary": "Hub de guías para usuarios de Grok, según la descripción del tuit.",
+    "highlights": [
+     "Centraliza guías de uso",
+     "Listado como sitio gratuito"
+    ],
+    "entry_type": "tool"
+   },
+   {
+    "name": "AI Engineering from Scratch",
+    "url": "https://aiengineeringfromscratch.com",
+    "category": "Documentation & Resources",
+    "conjunto": "consejos",
+    "tags": [
+     "curso",
+     "ingenieria-ia",
+     "llm",
+     "agentes-ia"
+    ],
+    "summary": "Curso gratuito y open source de 542 lecciones para convertirse en ingeniero de IA desde cero.",
+    "highlights": [
+     "Matemáticas, modelos, tokenizadores, agentes y evaluación",
+     "Llega hasta producción"
+    ],
+    "entry_type": "tool"
+   },
+   {
+    "name": "Job Hunt Agents (Claude Agents)",
+    "url": "https://claudeagents.co/job-hunt-agents",
+    "category": "Agentes & Protocolo MCP",
+    "conjunto": "producto",
+    "tags": [
+     "claude-code",
+     "agentes-ia",
+     "busqueda-empleo"
+    ],
+    "summary": "Kit de pago único con 13 agentes de Claude Code para la búsqueda de empleo.",
+    "highlights": [
+     "Adapta el CV a cada oferta y escribe cartas",
+     "Simula entrevistas y negociación de ofertas"
+    ],
+    "entry_type": "tool"
+   },
+   {
+    "name": "Model Folio",
+    "url": "https://grokagents.site/uncensored",
+    "category": "AI & Machine Learning",
+    "conjunto": "inspiracion",
+    "tags": [
+     "modelos-abiertos",
+     "huggingface",
+     "directorio"
+    ],
+    "summary": "Directorio de 180 lanzamientos de modelos de pesos abiertos con enlaces directos a Hugging Face.",
+    "highlights": [
+     "Búsqueda y filtros por formato y tamaño",
+     "Enlaces directos a la fuente"
+    ],
+    "entry_type": "tool"
+   },
+   {
+    "name": "Free Claude Code",
+    "url": "https://github.com/Alishahryar1/free-claude-code",
+    "category": "Agentes & Protocolo MCP",
+    "conjunto": "recursos",
+    "tags": [
+     "claude-code",
+     "codex",
+     "tokens-gratis",
+     "harness"
+    ],
+    "summary": "Proyecto para usar Claude Code, Codex, OpenCode y otros harnesses gratis desde terminal, IDE, móvil o navegador.",
+    "highlights": [
+     "Más de 1.3B de tokens gratis según el repo",
+     "76.7k estrellas según el tuit"
+    ],
+    "entry_type": "tool"
+   }
+  ]
+ },
+ {
+  "tweet_id": "2129043670188060857",
+  "text": "repo: https://t.co/aMcFxR261a\n\nfollow for more useful tools like this. https://t.co/c4toQDwUbR",
+  "author_name": "Oliver",
+  "author_handle": "oliviscusAI",
+  "created_at": "2026-12-05T02:42:21.000Z",
+  "urls": [
+   "https://github.com/deepbeepmeep/WanGP"
+  ],
+  "note_tweet": null,
+  "items": [
+   {
+    "name": "WanGP",
+    "url": "https://github.com/deepbeepmeep/WanGP",
+    "category": "Prompts, Art & Video",
+    "conjunto": "recursos",
+    "tags": [
+     "generacion-video",
+     "gpu",
+     "wan",
+     "ltx"
+    ],
+    "summary": "Generador de video con IA rápido pensado para GPUs modestas.",
+    "highlights": [
+     "Soporta Wan 2.1/2.2, LTX, Hunyuan Video, Qwen Image y Flux",
+     "Optimizado para equipos con poca VRAM"
+    ],
+    "entry_type": "tool"
+   }
+  ]
+ },
+ {
+  "tweet_id": "2129209447100878956",
+  "text": "Aquí os dejo la repo:\n\nhttps://t.co/rC3ogAlF1U",
+  "author_name": "gelo",
+  "author_handle": "gelorria",
+  "created_at": "2026-12-05T13:41:05.000Z",
+  "urls": [
+   "https://github.com/ssrajadh/sentrysearch"
+  ],
+  "note_tweet": null,
+  "items": [
+   {
+    "name": "SentrySearch",
+    "url": "https://github.com/ssrajadh/sentrysearch",
+    "category": "AI & Machine Learning",
+    "conjunto": "recursos",
+    "tags": [
+     "busqueda-semantica",
+     "video",
+     "embeddings",
+     "gemini"
+    ],
+    "summary": "Búsqueda semántica sobre videos usando Gemini Embedding 2 o Qwen3-VL.",
+    "highlights": [
+     "Encuentra momentos de un video describiéndolos",
+     "Embeddings de Gemini o Qwen3-VL"
+    ],
+    "entry_type": "tool"
+   }
+  ]
+ },
+ {
+  "tweet_id": "2129263522634760619",
+  "text": "SI TRABAJAS EN UI/UX, TEN ESTAS SEIS WEBS A MANO.\n\nPara cuando necesitas una referencia, un efecto visual o una forma distinta de resolver esa sección que no termina de convencerte.\n\nScrolltide reúne prompts de diseño y componentes con código para crear webs con escenas 3D y https://t.co/iHjvnQJKfu",
+  "author_name": "ronix",
+  "author_handle": "ronixtec",
+  "created_at": "2026-12-05T17:15:58.000Z",
+  "urls": [
+   "https://scrolltide.co",
+   "https://scrollshaders.com",
+   "https://footer.design",
+   "https://cta.gallery",
+   "https://styles.refero.design",
+   "https://horizonx.so"
+  ],
+  "note_tweet": "SI TRABAJAS EN UI/UX, TEN ESTAS SEIS WEBS A MANO.\n\nPara cuando necesitas una referencia, un efecto visual o una forma distinta de resolver esa sección que no termina de convencerte.\n\nScrolltide reúne prompts de diseño y componentes con código para crear webs con escenas 3D y animaciones al hacer scroll.\nhttps://t.co/ENPh5cULvm\n\nScroll Shaders ofrece 117 shaders animados repartidos en 11 estilos para darle movimiento a tu web.\nhttps://t.co/mJrbCYczZ0\n\nFooter Design es una galería para encontrar ideas y dejar de tratar el pie de página como un detalle de última hora.\nhttps://t.co/dKlCYy3yas\n\nCTA Gallery reúne ejemplos de llamadas a la acción para inspirar tus botones, formularios y secciones.\nhttps://t.co/qJeHojbDww\n\nRefero Styles permite explorar estilos de productos reales y estudiar sus colores, tipografías y componentes.\nhttps://t.co/beTzdK8he5\n\nHorizonX es una librería de kits, componentes y archivos de Figma con herramientas que ajustas en el navegador y exportas como código, con acceso por MCP y licencia comercial.\nhttps://t.co/hDUwW3U9UB\n\nTenlas a mano para tu próximo proyecto. A veces una buena referencia es justo lo que necesitas para seguir.\n\nguárdalo y sígueme para más → @ronixtec",
+  "items": [
+   {
+    "name": "Scrolltide",
+    "url": "https://scrolltide.co",
+    "category": "Frontend & UI",
+    "conjunto": "producto",
+    "tags": [
+     "diseno-web",
+     "animacion-scroll",
+     "prompts",
+     "3d"
+    ],
+    "summary": "Prompts de diseño y componentes con código para crear webs con escenas 3D y animaciones al hacer scroll.",
+    "highlights": [
+     "Plantillas guiadas por scroll",
+     "Prompts para pegar en tu IA"
+    ],
+    "entry_type": "tool"
+   },
+   {
+    "name": "Scroll Shaders",
+    "url": "https://scrollshaders.com",
+    "category": "Frontend & UI",
+    "conjunto": "recursos",
+    "tags": [
+     "shaders",
+     "webgl",
+     "fondos-animados",
+     "react"
+    ],
+    "summary": "Biblioteca de 117 shaders animados en 11 estilos para dar movimiento a tu web.",
+    "highlights": [
+     "Código React o HTML, o descarga en MP4",
+     "Mesh, grain, dither, metal líquido y vidrio"
+    ],
+    "entry_type": "tool"
+   },
+   {
+    "name": "Footer Design",
+    "url": "https://footer.design",
+    "category": "Frontend & UI",
+    "conjunto": "inspiracion",
+    "tags": [
+     "footer",
+     "galeria-ui",
+     "diseno-web"
+    ],
+    "summary": "Galería para encontrar ideas de pies de página web.",
+    "highlights": [
+     "Ordenable por tipo y estilo",
+     "Curada para UI/UX"
+    ],
+    "entry_type": "tool"
+   },
+   {
+    "name": "CTA Gallery",
+    "url": "https://cta.gallery",
+    "category": "Frontend & UI",
+    "conjunto": "inspiracion",
+    "tags": [
+     "cta",
+     "galeria-ui",
+     "formularios"
+    ],
+    "summary": "Ejemplos de llamadas a la acción para inspirar botones, formularios y secciones.",
+    "highlights": [
+     "Referencias de CTAs que convierten",
+     "Pensada para diseñadores UI/UX"
+    ],
+    "entry_type": "tool"
+   },
+   {
+    "name": "Refero Styles",
+    "url": "https://styles.refero.design",
+    "category": "Frontend & UI",
+    "conjunto": "inspiracion",
+    "tags": [
+     "design-system",
+     "tipografia",
+     "colores",
+     "design-md"
+    ],
+    "summary": "Explora estilos de productos reales y estudia sus colores, tipografías y componentes.",
+    "highlights": [
+     "Archivos DESIGN.md legibles por IA según su web",
+     "Compara capturas, colores y espaciado"
+    ],
+    "entry_type": "tool"
+   },
+   {
+    "name": "HorizonX",
+    "url": "https://horizonx.so",
+    "category": "Frontend & UI",
+    "conjunto": "producto",
+    "tags": [
+     "ui-kits",
+     "figma",
+     "shaders",
+     "mcp"
+    ],
+    "summary": "Librería de kits, componentes y archivos de Figma que ajustas en el navegador y exportas como código.",
+    "highlights": [
+     "Acceso por MCP",
+     "Licencia comercial",
+     "Shaders, texturas y mockups para Claude Code, Cursor o Lovable"
+    ],
+    "entry_type": "tool"
+   }
+  ]
+ },
+ {
+  "tweet_id": "2129294489584062744",
+  "text": "No puede ser... después de REA, ahora llega RAEA. 🥵🔥\n\nRAEA te permite crear vídeos, gráficos en movimiento, escenas 3D e incluso videojuegos utilizando React y TypeScript.\n\n~ Crea vídeos con código.\n~ Construye escenas 3D y animaciones.\n~ Desarrolla videojuegos jugables.\n~ https://t.co/zF4pRktETw",
+  "author_name": "Santi Torres",
+  "author_handle": "SantiTorAI",
+  "created_at": "2026-12-05T19:19:01.000Z",
+  "urls": [
+   "http://github.com/shinyobjectz/raea"
+  ],
+  "note_tweet": "No puede ser... después de REA, ahora llega RAEA. 🥵🔥\n\nRAEA te permite crear vídeos, gráficos en movimiento, escenas 3D e incluso videojuegos utilizando React y TypeScript.\n\n~ Crea vídeos con código.\n~ Construye escenas 3D y animaciones.\n~ Desarrolla videojuegos jugables.\n~ Renderiza usando tu propia GPU.\n~ Permite que los agentes de IA creen y revisen su propio trabajo.\n~ Exporta vídeos y videojuegos.\n\nBásicamente, tu agente de IA especializado en programación ahora puede ayudarte a crear vídeos, animaciones y videojuegos directamente desde el código.\n\nImagínate estar vivo para presenciar todo esto... 🥹\n\nFuente 🔗: https://t.co/yvZvA28zKz",
+  "items": [
+   {
+    "name": "RAEA",
+    "url": "https://github.com/shinyobjectz/raea",
+    "category": "Prompts, Art & Video",
+    "conjunto": "recursos",
+    "tags": [
+     "video-con-codigo",
+     "react",
+     "typescript",
+     "3d"
+    ],
+    "summary": "Render Anything Engine: crea videos, motion graphics, escenas 3D y videojuegos con React y TypeScript renderizados en tu GPU.",
+    "highlights": [
+     "Hecho en Rust con Bevy para macOS, Linux y Windows",
+     "Los agentes de IA pueden crear y revisar su propio trabajo",
+     "Exporta videos y videojuegos"
+    ],
+    "entry_type": "tool"
+   }
+  ]
+ },
+ {
+  "tweet_id": "2129260801970020581",
+  "text": "enlace al repo: https://t.co/t0K5fz20Ip",
+  "author_name": "José Siles | AI | Data",
+  "author_handle": "josesilesdata",
+  "created_at": "2026-12-05T17:05:09.000Z",
+  "urls": [
+   "https://github.com/obsidianmd/obsidian-skills"
+  ],
+  "note_tweet": null,
+  "items": [
+   {
+    "name": "Obsidian Skills",
+    "url": "https://github.com/obsidianmd/obsidian-skills",
+    "category": "Agentes & Protocolo MCP",
+    "conjunto": "recursos",
+    "tags": [
+     "agent-skills",
+     "obsidian",
+     "markdown",
+     "json-canvas"
+    ],
+    "summary": "Skills oficiales para enseñar a tu agente a usar Obsidian y formatos abiertos como Markdown, Bases y JSON Canvas.",
+    "highlights": [
+     "Repo publicado por Obsidian",
+     "Cubre Markdown, Bases y JSON Canvas"
+    ],
+    "entry_type": "tool",
+    "company": "Obsidian"
+   }
+  ]
+ },
+ {
+  "tweet_id": "2129242700704801172",
+  "text": "Source 🔗: github. com/motly-suana/MotlySCL",
+  "author_name": "Ram Maheshwari",
+  "author_handle": "rammcodes",
+  "created_at": "2026-12-05T15:53:13.000Z",
+  "urls": [],
+  "note_tweet": null,
+  "items": [
+   {
+    "name": "MotlySCL",
+    "url": "https://github.com/motly-suana/MotlySCL",
+    "category": "Productivity & Tools",
+    "conjunto": "recursos",
+    "tags": [
+     "soundcloud",
+     "rust",
+     "escritorio",
+     "musica"
+    ],
+    "summary": "Cliente de escritorio de SoundCloud ultraligero escrito en Rust nativo para Windows y Linux.",
+    "highlights": [
+     "Rust puro y nativo",
+     "Disponible para Windows y Linux"
+    ],
+    "entry_type": "tool"
+   }
+  ]
+ },
+ {
+  "tweet_id": "2129215105229332793",
+  "text": "Scraping en local, fácil y gratis con Firecrawl Local.\n\nExtrae 100 páginas en 0,5s desde tu ordenador.\nCompatible con Agentes de IA y MCP\n\n$ firecrawl-local scrape &lt;url&gt; --markdown\n\nDe código abierto: https://t.co/9HTUyqUr39 https://t.co/VtiCNxT0nL",
+  "author_name": "Miguel Ángel Durán",
+  "author_handle": "midudev",
+  "created_at": "2026-12-05T14:03:34.000Z",
+  "urls": [
+   "https://github.com/firecrawl/firecrawl"
+  ],
+  "note_tweet": null,
+  "items": [
+   {
+    "name": "Firecrawl Local",
+    "url": "https://github.com/firecrawl/firecrawl",
+    "category": "Backend & APIs",
+    "conjunto": "recursos",
+    "tags": [
+     "web-scraping",
+     "mcp",
+     "markdown",
+     "cli"
+    ],
+    "summary": "Scraping en local, gratis y open source con Firecrawl, compatible con agentes de IA y MCP.",
+    "highlights": [
+     "Extrae 100 páginas en 0,5 s desde tu ordenador según el tuit",
+     "Comando: firecrawl-local scrape <url> --markdown",
+     "Compatible con agentes y MCP"
+    ],
+    "entry_type": "tool",
+    "company": "Firecrawl"
+   }
+  ]
+ },
+ {
+  "tweet_id": "2128937266735370303",
+  "text": "college students thank me later\n\nhttps://t.co/pitKquzlcx https://t.co/aKexzoDsT6 https://t.co/bifGgEJktK",
+  "author_name": "dhruvieiei",
+  "author_handle": "StackDhruv",
+  "created_at": "2026-12-04T19:39:32.000Z",
+  "urls": [
+   "https://backbencher.site",
+   "https://twitter.com/AbhinavXJ/status/2127243601809928271"
+  ],
+  "note_tweet": null,
+  "items": [
+   {
+    "name": "Backbencher",
+    "url": "https://backbencher.site",
+    "category": "Productivity & Tools",
+    "conjunto": "producto",
+    "tags": [
+     "herramientas-web",
+     "pdf",
+     "estudiantes",
+     "privacidad"
+    ],
+    "summary": "Más de 540 herramientas gratuitas en el navegador para PDFs, imágenes, video, datos y código, recomendadas para universitarios.",
+    "highlights": [
+     "Nada se sube al servidor",
+     "Sin registro"
+    ],
+    "entry_type": "tool"
+   }
+  ]
+ },
+ {
+  "tweet_id": "2127243601809928271",
+  "text": "college students thank me later \n\nhttps://t.co/RWRnTeTuaG",
+  "author_name": "abhinav (e/acc)",
+  "author_handle": "AbhinavXJ",
+  "created_at": "2026-11-30T03:29:31.000Z",
+  "urls": [
+   "https://jellykit.site"
+  ],
+  "note_tweet": null,
+  "items": [
+   {
+    "name": "Jellykit",
+    "url": "https://jellykit.site",
+    "category": "Productivity & Tools",
+    "conjunto": "producto",
+    "tags": [
+     "herramientas-web",
+     "pdf",
+     "estudiantes",
+     "privacidad"
+    ],
+    "summary": "543 herramientas online gratuitas para PDFs, imágenes, video, diseño, código y datos, pensadas para estudiantes.",
+    "highlights": [
+     "Todo se ejecuta en el navegador",
+     "Sin registro ni subidas"
+    ],
+    "entry_type": "tool"
+   }
+  ]
+ },
+ {
+  "tweet_id": "2128690208539607528",
+  "text": "looking for Insane premium portfolio template?\n\nhttps://t.co/L4sHlkeQvh is open source\n\njust fork it &amp; thanks me later",
+  "author_name": "Manish Kumar",
+  "author_handle": "Manixh02",
+  "created_at": "2026-12-04T03:17:49.000Z",
+  "urls": [
+   "https://www.manishx.in/"
+  ],
+  "note_tweet": null,
+  "items": [
+   {
+    "name": "Portfolio de Manish",
+    "url": "https://www.manishx.in/",
+    "category": "Frontend & UI",
+    "conjunto": "inspiracion",
+    "tags": [
+     "portfolio",
+     "plantilla",
+     "open-source"
+    ],
+    "summary": "Plantilla de portfolio premium que su autor dice que es open source para hacer fork.",
+    "highlights": [
+     "Pensada para reutilizar como portfolio personal",
+     "El tuit no enlaza el repositorio"
+    ],
+    "entry_type": "tool"
+   }
+  ]
+ },
+ {
+  "tweet_id": "2129154527492469245",
+  "text": "Your RAG is blind and you don't even know it\n\nEvery PDF you feed it has charts, tables, equations, screenshots. Your RAG skips ALL of it. Only reads the text\n\nRAG-Anything fixes this. And it's completely free\n\nIt's an open source RAG framework from HKU that reads EVERYTHING in https://t.co/ogZGduBLb7",
+  "author_name": "Brady Long",
+  "author_handle": "thisguyknowsai",
+  "created_at": "2026-12-05T10:02:51.000Z",
+  "urls": [
+   "http://github.com/HKUDS/RAG-Anything"
+  ],
+  "note_tweet": "Your RAG is blind and you don't even know it\n\nEvery PDF you feed it has charts, tables, equations, screenshots. Your RAG skips ALL of it. Only reads the text\n\nRAG-Anything fixes this. And it's completely free\n\nIt's an open source RAG framework from HKU that reads EVERYTHING in your docs:\n\n• Text\n• Images\n• Tables\n• Math equations\n• PDFs, Word, PowerPoint, Excel\n\nHere's how it works:\n\n1. It breaks your document into text, images, tables and equations without losing where each one lives on the page\n2. A vision model actually looks at your images and charts and describes them\n3. It builds a knowledge graph connecting your text to the visuals around it\n4. When you ask a question, it searches by meaning AND follows the connections in the graph\n\nSo when you ask \"what was Q3 revenue?\" it finds the answer even if it's buried in a chart on page 47\n\nYou can even ask questions using a table or equation as the input\n\n23k+ stars on GitHub. MIT license. Built on top of LightRAG\n\nHow I'd set it up:\n\n1. pip install raganything\n2. Point it at the messiest folder of PDFs and slide decks you have\n3. Plug in any LLM and vision model you want\n4. Start asking questions you could never ask before\n\nEvery company has thousands of documents nobody can search because half the info is locked in charts and tables\n\nThat's a massive opportunity for anyone who knows how to use tools like this\n\nGet to it.\n\nhttps://t.co/Dc3AXHibLn",
+  "items": [
+   {
+    "name": "RAG-Anything",
+    "url": "https://github.com/HKUDS/RAG-Anything",
+    "category": "AI & Machine Learning",
+    "conjunto": "recursos",
+    "tags": [
+     "rag",
+     "multimodal",
+     "knowledge-graph",
+     "python"
+    ],
+    "summary": "Framework RAG open source de HKU que entiende texto, imágenes, tablas y ecuaciones en PDFs, Word, PowerPoint y Excel.",
+    "highlights": [
+     "Separa el documento en texto, imágenes, tablas y ecuaciones conservando su posición",
+     "Un modelo de visión describe gráficos e imágenes",
+     "Construye un grafo de conocimiento sobre LightRAG",
+     "Instalación: pip install raganything"
+    ],
+    "entry_type": "tool",
+    "company": "HKU"
+   }
+  ]
+ },
+ {
+  "tweet_id": "2129137723466539450",
+  "text": "I made an interactive 3D hero with Astra 6.2 on xHigh. All code.\n\nThe robot follows your mouse and scans the UI. One small detail is how the raindrops collect on the Liquid Glass buttons and drip off.\n\nSite: https://t.co/ztHXDuKJNw\n\nI open sourced my skills for the UI rain, snow, https://t.co/TZs0O2BbW1",
+  "author_name": "Meng To",
+  "author_handle": "MengTo",
+  "created_at": "2026-12-05T08:56:05.000Z",
+  "urls": [
+   "https://threeui.com/exuvia",
+   "https://github.com/MengTo/Skills#exuvia-interaction-skills"
+  ],
+  "note_tweet": "I made an interactive 3D hero with Astra 6.2 on xHigh. All code.\n\nThe robot follows your mouse and scans the UI. One small detail is how the raindrops collect on the Liquid Glass buttons and drip off.\n\nSite: https://t.co/ys0av7LhOs\n\nI open sourced my skills for the UI rain, snow, liquid glass, scans and lines:\nhttps://t.co/gKdTL096c8",
+  "items": [
+   {
+    "name": "Exuvia (ThreeUI)",
+    "url": "https://threeui.com/exuvia",
+    "category": "Frontend & UI",
+    "conjunto": "inspiracion",
+    "tags": [
+     "3d",
+     "hero-section",
+     "liquid-glass",
+     "threejs"
+    ],
+    "summary": "Hero 3D interactivo de Meng To donde un robot sigue el ratón y escanea la interfaz, con gotas que se acumulan en botones Liquid Glass.",
+    "highlights": [
+     "Todo hecho con código",
+     "El robot sigue el puntero",
+     "Se puede cambiar la luz y el clima"
+    ],
+    "entry_type": "product_showcase",
+    "company": "ThreeUI"
+   },
+   {
+    "name": "Skills de Meng To",
+    "url": "https://github.com/MengTo/Skills#exuvia-interaction-skills",
+    "category": "Frontend & UI",
+    "conjunto": "recursos",
+    "tags": [
+     "agent-skills",
+     "efectos-ui",
+     "liquid-glass",
+     "animacion"
+    ],
+    "summary": "Skills open source de Meng To para agentes de código con efectos de UI de lluvia, nieve, liquid glass, escaneos y líneas.",
+    "highlights": [
+     "El enlace apunta a las Exuvia interaction skills",
+     "Para Codex, Claude, Cursor y otros agentes"
+    ],
+    "entry_type": "tool",
+    "company": "Meng To"
+   }
+  ]
+ },
+ {
+  "tweet_id": "2129279747007894005",
+  "text": "F*CK YES... running big AI models on your own computer is now a one-click install\n\nhttps://t.co/u0my2lmJiu\n\nfree, open source, no account, and it plugs straight into Claude Code and Codex!!!\n\nBookmark this for later….",
+  "author_name": "MIKE",
+  "author_handle": "mikenevermiss",
+  "created_at": "2026-12-05T18:20:26.000Z",
+  "urls": [
+   "https://github.com/Niko1221/Strata"
+  ],
+  "note_tweet": null,
+  "items": [
+   {
+    "name": "Strata",
+    "url": "https://github.com/Niko1221/Strata",
+    "category": "AI & Machine Learning",
+    "conjunto": "recursos",
+    "tags": [
+     "inferencia",
+     "llm-local",
+     "instalacion",
+     "claude-code"
+    ],
+    "summary": "Motor de inferencia con instalación en un clic para ejecutar modelos grandes en hardware de consumo con Windows, Linux o Mac.",
+    "highlights": [
+     "Soporta hardware Intel, AMD, Nvidia y Apple",
+     "Se conecta con Claude Code y Codex según el tuit",
+     "Gratis, open source y sin cuenta"
+    ],
+    "entry_type": "tool"
+   }
+  ]
+ },
+ {
+  "tweet_id": "2129199480830386489",
+  "text": "🔗 https://t.co/tQfkFtCTD3",
+  "author_name": "Camille Roux",
+  "author_handle": "CamilleRoux",
+  "created_at": "2026-12-05T13:01:29.000Z",
+  "urls": [
+   "https://github.com/wrong-nebula/forma"
+  ],
+  "note_tweet": null,
+  "items": [
+   {
+    "name": "Forma",
+    "url": "https://github.com/wrong-nebula/forma",
+    "category": "Prompts, Art & Video",
+    "conjunto": "recursos",
+    "tags": [
+     "3d",
+     "rust",
+     "mcp",
+     "blender"
+    ],
+    "summary": "Reescritura en Rust puro de 1,2 MB del Blender headless pensada para agentes de IA.",
+    "highlights": [
+     "Motor de modelado 3D B-rep",
+     "Incluye CLI y servidor MCP"
+    ],
+    "entry_type": "tool"
+   }
+  ]
+ },
+ {
+  "tweet_id": "2129010383650251157",
+  "text": "今天 GitHub 被「吴恩达的 AI 同事 + 生成式 UI 标准 + 手机跑完整 Linux + Agent 保险箱 + 免费计算机学位」联手屠榜了！\n\n5 个星标暴增最狠的项目，专业拆解下！\n\n1. andrewyng/openworker\n\n吴恩达团队开源的桌面 AI 同事 + Harness SDK：在你自己的电脑上做调研、写文档、审代码，跨",
+  "author_name": "GitTrend",
+  "author_handle": "GitTrend0x",
+  "created_at": "2026-12-05T00:30:05.000Z",
+  "urls": [
+   "https://github.com/andrewyng/openworker",
+   "https://github.com/thesysdev/openui",
+   "https://github.com/ravindu644/Droidspaces-OSS",
+   "https://github.com/Infisical/infisical",
+   "https://github.com/Universidade-Livre/ciencia-da-computacao"
+  ],
+  "note_tweet": "今天 GitHub 被「吴恩达的 AI 同事 + 生成式 UI 标准 + 手机跑完整 Linux + Agent 保险箱 + 免费计算机学位」联手屠榜了！\n\n5 个星标暴增最狠的项目，专业拆解下！\n\n1. andrewyng/openworker\n\n吴恩达团队开源的桌面 AI 同事 + Harness SDK：在你自己的电脑上做调研、写文档、审代码，跨 GitHub、Slack、邮件、日历干活；在 Slack 里艾特 OpenWorker，任务就在你桌面跑完再回到原帖；晨报周报可以定时跑；模型自带 key 或用 Ollama 本地跑，哪些动作要你批准你说了算，命令还能关进 NVIDIA OpenShell 沙箱。开发者也能 npm 装 Harness SDK，把这套 Agent 循环塞进自己的 App。\n\n🔗 直达：https://t.co/4Y2TM20knD\n\nAI 大佬亲自下场做「打工人」，本地优先 + 审批闸门，这才是敢放进公司的 Agent。291 星一天，总星 2 万+，桌面 Agent 赛道又来一个重量级玩家！\n\n🟢\n\n2. thesysdev/openui\n\n生成式 UI 的开放标准：核心是 OpenUI Lang，一种为流式输出设计的紧凑语言。模型不再只吐文字，而是按你定义的组件库直接生成界面，边出 token 边在 React、Vue、Svelte、Angular 里渲染；还配好了 LangChain/LangGraph、assistant-ui、A2UI 等集成包。\n\n🔗 直达：https://t.co/9iy72lOg3M\n\n聊天框只是过渡形态，AI 直接「画」出能点的界面才是终局。222 星一天，总星 1.7 万+，生成式 UI 的地基正在被打牢！\n\n🟢🟢\n\n3. ravindu644/Droidspaces-OSS\n\n在 root 过的安卓手机或 Linux 电脑上，把完整 Linux 发行版当容器跑：每个容器带自己的 init（systemd、OpenRC 都行），不模拟、不开虚拟机，原生速度；一个约 450 KB 的静态二进制搞定，安卓 App 点几下就能起，容器还能开机解锁前自启，App 关了照样跑。\n\n🔗 直达：https://t.co/VrxTTlfCMb\n\n抽屉里的旧手机秒变口袋服务器，跑个 Agent、挂个小站都不在话下。134 星一天，总星 3000+，玩机党狂喜！\n\n🟢🟢🟢\n\n4. Infisical/infisical\n\n开源安全基础设施平台：密钥、证书、KMS、特权访问、AI Agent 访问一站管；密钥同步到 GitHub、Vercel 等平台，版本回滚、自动轮换、动态临时密钥、蜜罐令牌全都有；新上的 Agent Vault 让 Agent 的请求走代理，到网络边界才挂上真实凭证，被提示词注入的 Agent 手里压根没有密钥可漏。\n\n🔗 直达：https://t.co/UkwJeletIE\n\nAgent 越能干，钥匙越不能交到它手上。102 星一天，总星 3.1 万+，Agent 时代的保险箱刚需！\n\n🟢🟢🟢🟢\n\n5. Universidade-Livre/ciencia-da-computacao\n\n巴西社区「自由大学」整理的计算机科学自学路线：按正规本科课程体系排好的一整套课程，参考了多份计算机课程指南和巴西高校的培养方案，所有课程都能免费完成，按先修关系一步步推进，还有 Telegram 学习社群陪你打卡。\n\n🔗 直达：https://t.co/6oZVysrEir\n\nAI 写代码越猛，底层功夫越值钱，懂原理的人才驾驭得了 Agent。58 星一天，总星 2.1 万+，免费学位真香！\n\n🟢🟢🟢🟢🟢\n\n⚠️⚠️\n总结：\n今天的榜单一句话：Agent 正在搬进你的电脑、你的界面、你的手机，但钥匙和底层功夫依然要握在自己手里。AI 同事本地干活，界面交给模型生成，旧手机变服务器，密钥锁进保险箱，基础打牢再上车。谁先把这套组合玩透，谁就站在下一波生产力革命的C位！",
+  "items": [
+   {
+    "name": "OpenWorker",
+    "url": "https://github.com/andrewyng/openworker",
+    "category": "Agentes & Protocolo MCP",
+    "conjunto": "recursos",
+    "tags": [
+     "agentes-ia",
+     "escritorio",
+     "sdk",
+     "ollama"
+    ],
+    "summary": "Compañero de IA de escritorio con Harness SDK del equipo de Andrew Ng que investiga, redacta documentos y revisa código en tu ordenador.",
+    "highlights": [
+     "Trabaja con GitHub, Slack, email y calendario; se le menciona en Slack",
+     "Claves propias u Ollama local, con aprobación de acciones",
+     "Comandos aislables en el sandbox NVIDIA OpenShell",
+     "Harness SDK instalable por npm"
+    ],
+    "entry_type": "tool"
+   },
+   {
+    "name": "OpenUI",
+    "url": "https://github.com/thesysdev/openui",
+    "category": "Frontend & UI",
+    "conjunto": "recursos",
+    "tags": [
+     "ui-generativa",
+     "react",
+     "streaming",
+     "llm"
+    ],
+    "summary": "Estándar abierto de UI generativa basado en OpenUI Lang, un lenguaje compacto para que los modelos generen interfaces con tus componentes.",
+    "highlights": [
+     "Renderiza en streaming en React, Vue, Svelte y Angular",
+     "Integraciones con LangChain/LangGraph, assistant-ui y A2UI"
+    ],
+    "entry_type": "tool"
+   },
+   {
+    "name": "Droidspaces",
+    "url": "https://github.com/ravindu644/Droidspaces-OSS",
+    "category": "DevOps & Cloud",
+    "conjunto": "recursos",
+    "tags": [
+     "contenedores",
+     "android",
+     "linux",
+     "lxc"
+    ],
+    "summary": "Runtime de contenedores ligero tipo LXC para ejecutar distribuciones Linux completas de forma nativa en Android con root o en Linux.",
+    "highlights": [
+     "Cada contenedor con su propio init (systemd u OpenRC)",
+     "Binario estático de unos 450 KB, sin VM ni emulación",
+     "Arranque automático y funcionamiento con la app cerrada"
+    ],
+    "entry_type": "tool"
+   },
+   {
+    "name": "Infisical",
+    "url": "https://github.com/Infisical/infisical",
+    "category": "DevOps & Cloud",
+    "conjunto": "recursos",
+    "tags": [
+     "secretos",
+     "seguridad",
+     "kms",
+     "agentes-ia"
+    ],
+    "summary": "Plataforma open source de seguridad para gestionar secretos, certificados, KMS y accesos privilegiados, incluidos los de agentes de IA.",
+    "highlights": [
+     "Sincroniza secretos con GitHub o Vercel; rotación y secretos dinámicos",
+     "Agent Vault inyecta credenciales reales solo en el borde de la red",
+     "Versionado, rollback y honeytokens"
+    ],
+    "entry_type": "tool"
+   },
+   {
+    "name": "Ciência da Computação (Universidade Livre)",
+    "url": "https://github.com/Universidade-Livre/ciencia-da-computacao",
+    "category": "Documentation & Resources",
+    "conjunto": "consejos",
+    "tags": [
+     "ciencias-computacion",
+     "autodidacta",
+     "curriculo"
+    ],
+    "summary": "Ruta autodidacta y gratuita de ciencias de la computación organizada como una carrera universitaria por la comunidad brasileña Universidade Livre.",
+    "highlights": [
+     "Basada en guías curriculares y planes de universidades brasileñas",
+     "Cursos ordenados por prerrequisitos"
+    ],
+    "entry_type": "tool"
+   }
+  ]
+ },
+ {
+  "tweet_id": "2129056756986950052",
+  "text": "10 GitHub repositories for AI workflow automation 👇\n\n1. Activepieces\nBuild AI-powered automations with a visual workflow builder.\nhttps://t.co/LlVRDntNkr\n2. Windmill\nTurn scripts and workflows into internal tools.\nhttps://t.co/8bXzzrh6vb\n3. https://t.co/Cubx02UdRq\nRun long https://t.co/cVWgFQuEsX",
+  "author_name": "divyansh tiwari",
+  "author_handle": "DivyanshT91162",
+  "created_at": "2026-12-05T03:34:21.000Z",
+  "urls": [
+   "https://github.com/activepieces/activepieces",
+   "https://github.com/windmill-labs/windmill",
+   "https://Trigger.dev",
+   "http://Trigger.dev",
+   "https://github.com/triggerdotdev/trigger.dev",
+   "https://github.com/oxylabs/web-api-mcp",
+   "https://github.com/hatchet-dev/hatchet",
+   "https://github.com/temporalio/temporal",
+   "https://github.com/node-red/node-red",
+   "https://github.com/kestra-io/kestra",
+   "https://github.com/n8n-io/n8n",
+   "https://github.com/langgenius/dify"
+  ],
+  "note_tweet": "10 GitHub repositories for AI workflow automation 👇\n\n1. Activepieces\nBuild AI-powered automations with a visual workflow builder.\nhttps://t.co/qGAsOCGbA0\n2. Windmill\nTurn scripts and workflows into internal tools.\nhttps://t.co/oqEp9VV13C\n3. https://t.co/h8MxaWRwd3\nRun long background jobs and AI workflows.\nhttps://t.co/b7FXN37La1\n4. Oxylabs Web API MCP\nConnect AI agents to web search and data extraction.\nhttps://t.co/OIlRFypLDe\n5. Hatchet\nRun durable background tasks and workflows that retry when a step fails.\nhttps://t.co/B4c4J3sL4E\n6. Temporal\nRun workflows that pick up where they left off after a crash.\nhttps://t.co/xUeDkwpdm8\n7. Node-RED\nConnect APIs, services, and devices using visual flows.\nhttps://t.co/NMyyrI2HZJ\n8. Kestra\nDefine data and automation workflows in YAML.\nhttps://t.co/sfTKMzhyWe\n9. n8n\nAutomate apps, APIs, and AI processes with low-code workflows.\nhttps://t.co/yMQp32hMKm\n10. Dify\nBuild AI apps and agent workflows on a visual canvas.\nhttps://t.co/jx5BZ1V51R\n\nWant drag-and-drop? Start with n8n or Activepieces. Writing code? Look at Temporal or Hatchet.\n\nWorth bookmarking 🔖",
+  "items": [
+   {
+    "name": "Activepieces",
+    "url": "https://github.com/activepieces/activepieces",
+    "category": "Productivity & Tools",
+    "conjunto": "recursos",
+    "tags": [
+     "automatizacion",
+     "no-code",
+     "flujos",
+     "ia"
+    ],
+    "summary": "Automatizaciones con IA mediante un constructor visual de flujos.",
+    "highlights": [
+     "Constructor drag-and-drop",
+     "Recomendado para empezar sin código"
+    ],
+    "entry_type": "tool"
+   },
+   {
+    "name": "Windmill",
+    "url": "https://github.com/windmill-labs/windmill",
+    "category": "Backend & APIs",
+    "conjunto": "recursos",
+    "tags": [
+     "scripts",
+     "herramientas-internas",
+     "workflows"
+    ],
+    "summary": "Convierte scripts y flujos en herramientas internas.",
+    "highlights": [
+     "Scripts como apps internas",
+     "Orquestación de workflows"
+    ],
+    "entry_type": "tool"
+   },
+   {
+    "name": "Trigger.dev",
+    "url": "https://github.com/triggerdotdev/trigger.dev",
+    "website_url": "https://Trigger.dev",
+    "category": "Backend & APIs",
+    "conjunto": "recursos",
+    "tags": [
+     "jobs-en-segundo-plano",
+     "typescript",
+     "workflows",
+     "agentes-ia"
+    ],
+    "summary": "Plataforma open source para ejecutar trabajos largos en segundo plano y flujos de IA en TypeScript.",
+    "highlights": [
+     "Tareas largas con reintentos y colas",
+     "Observabilidad de LLMs según su web"
+    ],
+    "entry_type": "tool"
+   },
+   {
+    "name": "Oxylabs Web API MCP",
+    "url": "https://github.com/oxylabs/web-api-mcp",
+    "category": "Agentes & Protocolo MCP",
+    "conjunto": "recursos",
+    "tags": [
+     "mcp",
+     "web-scraping",
+     "busqueda-web"
+    ],
+    "summary": "Servidor MCP autoalojable que conecta agentes de IA con búsqueda web y extracción de datos de Oxylabs.",
+    "highlights": [
+     "Self-hostable",
+     "Expone la Web API de Oxylabs a agentes"
+    ],
+    "entry_type": "tool",
+    "company": "Oxylabs"
+   },
+   {
+    "name": "Hatchet",
+    "url": "https://github.com/hatchet-dev/hatchet",
+    "category": "Backend & APIs",
+    "conjunto": "recursos",
+    "tags": [
+     "tareas-durables",
+     "colas",
+     "workflows",
+     "reintentos"
+    ],
+    "summary": "Ejecuta tareas en segundo plano y workflows durables que reintentan cuando falla un paso.",
+    "highlights": [
+     "Reintentos por paso",
+     "Recomendado si escribes código"
+    ],
+    "entry_type": "tool"
+   },
+   {
+    "name": "Temporal",
+    "url": "https://github.com/temporalio/temporal",
+    "category": "Backend & APIs",
+    "conjunto": "recursos",
+    "tags": [
+     "workflows-durables",
+     "orquestacion",
+     "go"
+    ],
+    "summary": "Workflows que retoman donde se quedaron tras un fallo.",
+    "highlights": [
+     "Ejecución durable resistente a caídas",
+     "Recomendado para equipos que programan"
+    ],
+    "entry_type": "tool"
+   },
+   {
+    "name": "Node-RED",
+    "url": "https://github.com/node-red/node-red",
+    "category": "Backend & APIs",
+    "conjunto": "recursos",
+    "tags": [
+     "flujos-visuales",
+     "iot",
+     "apis",
+     "nodejs"
+    ],
+    "summary": "Conecta APIs, servicios y dispositivos con flujos visuales.",
+    "highlights": [
+     "Editor de flujos en el navegador",
+     "Popular en IoT"
+    ],
+    "entry_type": "tool"
+   },
+   {
+    "name": "Kestra",
+    "url": "https://github.com/kestra-io/kestra",
+    "category": "Backend & APIs",
+    "conjunto": "recursos",
+    "tags": [
+     "orquestacion",
+     "yaml",
+     "etl",
+     "datos"
+    ],
+    "summary": "Define flujos de datos y automatización en YAML.",
+    "highlights": [
+     "Workflows declarativos en YAML",
+     "Orientado a datos y automatización"
+    ],
+    "entry_type": "tool"
+   },
+   {
+    "name": "n8n",
+    "url": "https://github.com/n8n-io/n8n",
+    "category": "Productivity & Tools",
+    "conjunto": "recursos",
+    "tags": [
+     "automatizacion",
+     "low-code",
+     "ia",
+     "integraciones"
+    ],
+    "summary": "Automatiza apps, APIs y procesos de IA con flujos low-code.",
+    "highlights": [
+     "Constructor visual de workflows",
+     "Recomendado para empezar con drag-and-drop"
+    ],
+    "entry_type": "tool"
+   },
+   {
+    "name": "Dify",
+    "url": "https://github.com/langgenius/dify",
+    "category": "Agentes & Protocolo MCP",
+    "conjunto": "recursos",
+    "tags": [
+     "agentes-ia",
+     "llm-apps",
+     "canvas-visual",
+     "rag"
+    ],
+    "summary": "Construye apps de IA y flujos de agentes en un lienzo visual.",
+    "highlights": [
+     "Canvas visual para agentes",
+     "Plataforma de apps LLM"
+    ],
+    "entry_type": "tool"
+   }
+  ]
+ },
+ {
+  "tweet_id": "2129248754234720662",
+  "text": "🚨 اذا كنت  تدفع اشتراك شهري لتحصل على ميزة Deep Research! هذه أداة مجانية مفتوحة المصدر تعطيك الميزة نفسها على جهازك.\n\nلديها أكثر من 9 آلاف نجمة على GitHub.\n\nتكتب سؤالك، فتبحث الأداة في الويب وفي مصادر أكاديمية مثل arXiv وPubMed، وفي ملفاتك الخاصة أيضًا، ثم تكتب لك تقريرًا https://t.co/wwgqoB1H7a",
+  "author_name": "Catnologix | AI Tools & Apps",
+  "author_handle": "Catnologix",
+  "created_at": "2026-12-05T16:17:17.000Z",
+  "urls": [
+   "https://github.com/LearningCircuit/local-deep-research"
+  ],
+  "note_tweet": "🚨 اذا كنت  تدفع اشتراك شهري لتحصل على ميزة Deep Research! هذه أداة مجانية مفتوحة المصدر تعطيك الميزة نفسها على جهازك.\n\nلديها أكثر من 9 آلاف نجمة على GitHub.\n\nتكتب سؤالك، فتبحث الأداة في الويب وفي مصادر أكاديمية مثل arXiv وPubMed، وفي ملفاتك الخاصة أيضًا، ثم تكتب لك تقريرًا مرتبًا بالمصادر يمكنك حفظه بصيغة PDF أو Markdown.\n\nما يميزها:\n- تعمل مع نماذج محلية عبر Ollama أو LM Studio، أو مع OpenAI وClaude وGemini إذا أردت.\n- لديها واجهة في المتصفح، وأربعة أوضاع: ملخص سريع، وبحث مفصل، وتقرير كامل، وتحليل مستندات.\n- تحفظ المصادر في مكتبة محلية مشفرة يمكنك البحث فيها لاحقًا.\n- لا تجمع أي بيانات استخدام أو تتبع.\n\nويذكر المطورون أنها حققت 95.7% في اختبار SimpleQA بنموذج Qwen3.6-27B على بطاقة RTX 3090 واحدة.\n\nالتثبيت يحتاج Docker أو Python، ورخصتها MIT.\n\nhttps://t.co/kmqGiHHRF2",
+  "items": [
+   {
+    "name": "Local Deep Research",
+    "url": "https://github.com/LearningCircuit/local-deep-research",
+    "category": "AI & Machine Learning",
+    "conjunto": "recursos",
+    "tags": [
+     "deep-research",
+     "llm-local",
+     "ollama",
+     "rag"
+    ],
+    "summary": "Alternativa gratuita y open source a Deep Research: busca en la web, en fuentes académicas como arXiv y PubMed y en tus archivos, y redacta un informe con fuentes en PDF o Markdown.",
+    "highlights": [
+     "Modelos locales vía Ollama o LM Studio, o OpenAI, Claude y Gemini",
+     "Interfaz web con cuatro modos, de resumen rápido a análisis de documentos",
+     "Biblioteca local cifrada de fuentes y sin telemetría",
+     "Instalación con Docker o Python, licencia MIT"
+    ],
+    "entry_type": "tool"
+   }
+  ]
+ },
+ {
+  "tweet_id": "2129202172818755722",
+  "text": "Source 🔗: github. com/NebuSec/ArtexPot",
+  "author_name": "Ram Maheshwari",
+  "author_handle": "rammcodes",
+  "created_at": "2026-12-05T13:12:11.000Z",
+  "urls": [],
+  "note_tweet": null,
+  "items": [
+   {
+    "name": "ArtexPot",
+    "url": "https://github.com/NebuSec/ArtexPot",
+    "category": "DevOps & Cloud",
+    "conjunto": "recursos",
+    "tags": [
+     "honeypot",
+     "seguridad",
+     "agentes-ia"
+    ],
+    "summary": "Honeypots que contraatacan a los agentes de hacking que intentan atacarlos.",
+    "highlights": [
+     "Defensa frente a agentes ofensivos de IA",
+     "Repositorio open source de NebuSec"
+    ],
+    "entry_type": "tool",
+    "company": "NebuSec"
+   }
+  ]
+ }
+]

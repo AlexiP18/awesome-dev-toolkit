@@ -1,0 +1,80 @@
+---
+name: MAGI-2 Preview
+url: 'https://sand.ai/'
+category: 'Prompts, Art & Video'
+conjunto: recursos
+tags:
+  - video
+  - ia-generativa
+  - modelos-de-video
+  - text-to-video
+status: to_try
+date_added: '2026-12-01'
+created_at: '2026-12-01T04:23:06.762Z'
+source_tweet: 'https://x.com/yohakujpn/status/2127284766944657896'
+author: Yohaku
+author_handle: yohakujpn
+entry_type: tool
+company: Yohaku
+classified_by: Importado del vault
+---
+# MAGI-2 Preview
+
+> Vista previa del modelo de video MAGI-2 de Sand AI.
+
+**👤 Publicado / Recomendado por:** Yohaku ([@yohakujpn](https://x.com/yohakujpn))
+
+## 💡 ¿Por qué destaca?
+- Enlace a la web sand.ai
+
+- Incluido entre 10 modelos de video gratuitos
+
+## 📝 Notas Personales (Segundo Cerebro)
+- 10 FREE AI models for making videos
+
+Wan 2.2 TI2V-5B ( Apache 2.0 ) :
+
+https://t.co/zKy4ywFdHd
+
+Kandinsky 6.0 Lite :
+
+https://t.co/B8Y7FTw6yC
+
+LongCat-video:
+
+https://t.co/JSd9pRTlOS
+
+CogVideoX:
+
+https://t.co/BpFDop4XAc
+
+Mochi 1:
+
+https://t.co/Quw5jJPUeO
+
+LTX-2.5:
+
+https://t.co/Q8q1XCXBAu
+
+HunyuanVideo 1.5:
+
+https://t.co/0bqCkscKbk
+
+MiniMax H3:
+
+https://t.co/3tdbTDG8PO
+
+Stable Video Diffusion:
+
+https://t.co/W8ZwUW1N8S
+
+MAGI-2 Preview:
+
+https://t.co/Hdu3N8w7kj
+
+bookmarked and don't thank me later
+
+## 🔗 Referencias
+- Enlace de referencia: [https://sand.ai/](https://sand.ai/)
+- Sitio Web oficial: [https://sand.ai/](https://sand.ai/)
+- Tweet origen: [Ver en X](https://x.com/yohakujpn/status/2127284766944657896)

@@ -3,6 +3,7 @@ name: vLLM
 url: 'https://github.com/vllm-project/vllm'
 website_url: 'https://docs.vllm.ai/'
 category: AI & Machine Learning
+conjunto: recursos
 tags:
   - inferencia
   - self-hosted
@@ -10,15 +11,20 @@ tags:
   - pagedattention
   - gpu
   - llm
+  - serving
 status: to_try
 date_added: '2026-11-06'
 created_at: '2026-11-06T04:04:14.690Z'
+updated_at: '2026-12-06T04:24:52.163Z'
 source_tweet: 'https://x.com/nahid_pro09/status/2087762950845284595'
-author: Nahid
-author_handle: nahid_pro09
+source_tweets:
+  - 'https://x.com/nahid_pro09/status/2087762950845284595'
+  - 'https://x.com/WasimShips/status/2129211879440662876'
+author: Wasim
+author_handle: WasimShips
 entry_type: tool
-classified_by: DeepSeek Directo (deepseek-flash)
-conjunto: recursos
+company: Wasim
+classified_by: Importado del vault
 ---
 # vLLM
 

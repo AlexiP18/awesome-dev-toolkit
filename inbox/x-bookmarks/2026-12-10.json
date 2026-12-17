@@ -1,0 +1,1345 @@
+[
+ {
+  "tweet_id": "2131037838821220626",
+  "text": "90% 的人都在裸奔用 Google Antigravity。\n\n插件藏在对话框再往里一层，大多数人从来没装过。翻了 230+ 个审计过的插件，挑出 10 个免费开源的，合计 49.2 万颗星。\n\n今晚只装 3 个就好：\n\n1. Agy Powertools：上下文、额度即时可见\nhttps://t.co/qksqLcH5Bg\n\n2. agy-fast：省 34% 轮次、31% Token",
+  "author_name": "阿零",
+  "author_handle": "awe0_io",
+  "created_at": "2026-12-10T14:46:28.000Z",
+  "urls": [
+   "https://github.com/WhiteBr1ck/agy-powertools",
+   "https://github.com/INK-Q/agy-fast",
+   "https://github.com/google/elephant-goldfish-model"
+  ],
+  "note_tweet": "90% 的人都在裸奔用 Google Antigravity。\n\n插件藏在对话框再往里一层，大多数人从来没装过。翻了 230+ 个审计过的插件，挑出 10 个免费开源的，合计 49.2 万颗星。\n\n今晚只装 3 个就好：\n\n1. Agy Powertools：上下文、额度即时可见\nhttps://t.co/NnsUrs1vWM\n\n2. agy-fast：省 34% 轮次、31% Token\nhttps://t.co/jaZ21K86DE\n\n3. Elephant-Goldfish：Google 红蓝对抗，写码前先撕烂方案\nhttps://t.co/0ynEbDzl1Q\n\n提醒：插件会跑脚本、挂 MCP，装前花 2 分钟看一眼 plugin.json 和 https://t.co/ibcKVoiAo7。\n\n你装过 Antigravity 插件吗？",
+  "items": [
+   {
+    "name": "Agy Powertools",
+    "url": "https://github.com/WhiteBr1ck/agy-powertools",
+    "website_url": null,
+    "category": "Agentes & Protocolo MCP",
+    "conjunto": "recursos",
+    "tags": [
+     "antigravity",
+     "plugin",
+     "agentes",
+     "monitoreo"
+    ],
+    "summary": "Plugin para Google Antigravity 2.0 que mejora la interfaz nativa y muestra en tiempo real el contexto, la caché y el uso de cuota.",
+    "highlights": [
+     "Monitor de contexto y caché, y panel local de uso",
+     "Ramas de sesión y reportes por fases",
+     "Diseño compacto estilo Codex y traducción de la interfaz"
+    ],
+    "entry_type": "tool"
+   },
+   {
+    "name": "agy-fast",
+    "url": "https://github.com/INK-Q/agy-fast",
+    "website_url": null,
+    "category": "Agentes & Protocolo MCP",
+    "conjunto": "recursos",
+    "tags": [
+     "antigravity",
+     "mcp",
+     "plugin",
+     "tokens"
+    ],
+    "summary": "Plugin acelerador basado en MCP para Google Antigravity (CLI, escritorio e IDE) que reduce turnos de LLM y consumo de tokens.",
+    "highlights": [
+     "Reduce un 34% los turnos y un 31% la cuota de tokens según su autor",
+     "No invasivo: no altera la UI nativa ni los diffs"
+    ],
+    "entry_type": "tool"
+   },
+   {
+    "name": "Elephant-Goldfish Model",
+    "url": "https://github.com/google/elephant-goldfish-model",
+    "website_url": null,
+    "category": "Agentes & Protocolo MCP",
+    "conjunto": "recursos",
+    "tags": [
+     "antigravity",
+     "plugin",
+     "agentes",
+     "code-review",
+     "diseno-software"
+    ],
+    "summary": "Plugin open source de Google para diseñar y revisar software con agentes, enfrentando el plan a una revisión adversarial antes de escribir código.",
+    "highlights": [
+     "Dinámica de equipo rojo/azul que critica el diseño antes de implementar",
+     "Repositorio oficial de Google",
+     "El tuit recomienda revisar plugin.json antes de instalar, porque los plugins ejecutan scripts y montan MCP"
+    ],
+    "entry_type": "tool"
+   }
+  ]
+ },
+ {
+  "tweet_id": "2130568588180537473",
+  "text": "FREE UNCENSORED DEEPSEEK V4.1 FLASH 🤯\n\nyou can run DeepSeek V4.1 Flash Abliterated through Nodecode without hosting it yourself\n\nbut free tokens won't last forever, so here's a deal:\n\n- use code 2XHUMAN\n- get 2x API credits on every top-up\n- 1M context window\n- 0 refusals in https://t.co/zxzXaQvngE https://t.co/BTb1jp89BH",
+  "author_name": "Peng",
+  "author_handle": "pengsonal",
+  "created_at": "2026-12-09T07:41:50.000Z",
+  "urls": [
+   "https://nodecode.ai/account/top-up?promo=2XHUMAN"
+  ],
+  "note_tweet": "FREE UNCENSORED DEEPSEEK V4.1 FLASH 🤯\n\nyou can run DeepSeek V4.1 Flash Abliterated through Nodecode without hosting it yourself\n\nbut free tokens won't last forever, so here's a deal:\n\n- use code 2XHUMAN\n- get 2x API credits on every top-up\n- 1M context window\n- 0 refusals in their 100-test benchmark\n- RAM-only processing, zero data retention\n\nthe 2x top-up offer runs until Friday midnight CET. your remaining balance never expires\n\nhttps://t.co/H90vU6GoBQ",
+  "items": [
+   {
+    "name": "Nodecode (DeepSeek V4.1 Flash Abliterated)",
+    "url": "https://nodecode.ai/account/top-up?promo=2XHUMAN",
+    "website_url": null,
+    "category": "AI & Machine Learning",
+    "conjunto": "producto",
+    "tags": [
+     "deepseek",
+     "llm",
+     "api",
+     "sin-censura"
+    ],
+    "summary": "Servicio de API que ofrece DeepSeek V4.1 Flash en versión abliterated (sin rechazos) sin tener que alojar el modelo.",
+    "highlights": [
+     "Ventana de contexto de 1M tokens",
+     "Procesamiento solo en RAM y sin retención de datos, según el anuncio",
+     "Promoción con código 2XHUMAN: créditos dobles en cada recarga hasta el viernes a medianoche CET"
+    ],
+    "entry_type": "product_showcase"
+   }
+  ]
+ },
+ {
+  "tweet_id": "2131016675021476008",
+  "text": "🚨 Google offers FREE courses that help you become a Certified Cloud Developer.\n\nHere is a complete roadmap with official Google courses, documentation, hands-on projects, and certification preparation resources: (must save this)\n\n1. START WITH GOOGLE CLOUD FUNDAMENTALS https://t.co/OI5ueGFyuB",
+  "author_name": "Atal",
+  "author_handle": "ZabihullahAtal",
+  "created_at": "2026-12-10T13:22:22.000Z",
+  "urls": [
+   "https://cloud.google.com/learn/training",
+   "https://cloud.google.com/learn/training/application-development",
+   "https://cloud.google.com/docs",
+   "https://cloud.google.com/run/docs",
+   "https://firebase.google.com/docs",
+   "https://developers.google.com/learn/pathways/intro-to-flutter",
+   "https://developers.google.com/learn/pathways/firebase-flutter-realtime",
+   "https://developers.google.com/solutions/pages/android-with-ai",
+   "https://codelabs.developers.google.com/",
+   "https://developers.google.com/learn/pathways",
+   "https://developers.google.com/program",
+   "https://cloud.google.com/learn/certification/cloud-developer",
+   "https://www.skills.google/"
+  ],
+  "note_tweet": "🚨 Google offers FREE courses that help you become a Certified Cloud Developer.\n\nHere is a complete roadmap with official Google courses, documentation, hands-on projects, and certification preparation resources: (must save this)\n\n1. START WITH GOOGLE CLOUD FUNDAMENTALS\nUnderstand the foundations of cloud computing.\n→ Google Cloud Fundamentals: Core Infrastructure\nhttps://t.co/qfFNdbL8lc\n→ Google Cloud Developer Learning Path\nhttps://t.co/l4femZb9nu\n→ Google Cloud Documentation\nhttps://t.co/CC9UBdDGuf\n\n2. LEARN APPLICATION DEVELOPMENT\nBuild applications using Google Cloud services.\n→ Developing Applications with Google Cloud\nhttps://t.co/l4femZb9nu\n→ Application Development with Cloud Run\nhttps://t.co/QDQX6pwGRp\n→ Firebase Documentation\nhttps://t.co/mri3tIPAub\n\n3. MASTER MODERN DEVELOPMENT TOOLS\nExplore Google's tools for building production-ready applications.\n→ Build Apps with Flutter\nhttps://t.co/AYaCCPsFVC\n→ Firebase and Flutter Learning Path\nhttps://t.co/aeaBuORkQN\n→ Android Development with Gemini\nhttps://t.co/MQF3pXl8Ih\n\n4. PRACTICE WITH FREE DEVELOPER RESOURCES\nLearn by building real projects.\n→ Google Codelabs – 1,000+ hands-on tutorials\nhttps://t.co/i8U45C3Mgt\n→ Google for Developers Learning Pathways\nhttps://t.co/86BfA0sYK1\n→ Google Developer Program\nhttps://t.co/N17oYSgeUh\nComplete eligible learning pathways and quizzes to earn shareable developer badges.\n\n5. PREPARE FOR THE GOOGLE CLOUD CERTIFICATION\nFollow Google's official preparation resources.\n→ Professional Cloud Developer Certification\nhttps://t.co/0ftVJRSYs8\n→ Official Exam Guide and Sample Questions\nhttps://t.co/0ftVJRSYs8\n→ Cloud Developer Learning Path\nhttps://t.co/l4femZb9nu\n\n6. EXPLORE GOOGLE SKILLS\nFind more courses, learning paths, hands-on labs, and skill badges.\n→ Google Skills\nhttps://t.co/Sc5D9oTJKE\n→ Google Cloud Training\nhttps://t.co/qfFNdbL8lc\n\nSave this roadmap for your developer learning journey.\n\nShare it with someone who wants to become a Google Cloud Developer.\n\nFollow @ZabihullahAtal  for more free courses, certifications, and learning resources.",
+  "items": [
+   {
+    "name": "Google Cloud Training",
+    "url": "https://cloud.google.com/learn/training",
+    "website_url": null,
+    "category": "Documentation & Resources",
+    "conjunto": "consejos",
+    "tags": [
+     "google-cloud",
+     "cursos",
+     "cloud"
+    ],
+    "summary": "Catálogo oficial de formación de Google Cloud; incluye Google Cloud Fundamentals: Core Infrastructure.",
+    "highlights": [
+     "Punto de partida de la ruta para Cloud Developer",
+     "Cursos sobre la infraestructura base de la nube"
+    ],
+    "entry_type": "tech_tip"
+   },
+   {
+    "name": "Google Cloud – Application Development Learning Path",
+    "url": "https://cloud.google.com/learn/training/application-development",
+    "website_url": null,
+    "category": "Documentation & Resources",
+    "conjunto": "consejos",
+    "tags": [
+     "google-cloud",
+     "desarrollo-apps",
+     "certificacion"
+    ],
+    "summary": "Ruta oficial de aprendizaje para desarrollar aplicaciones con servicios de Google Cloud y preparar la certificación Cloud Developer.",
+    "highlights": [
+     "Cubre Developing Applications with Google Cloud",
+     "Se usa también como ruta de preparación para el examen"
+    ],
+    "entry_type": "tech_tip"
+   },
+   {
+    "name": "Google Cloud Documentation",
+    "url": "https://cloud.google.com/docs",
+    "website_url": null,
+    "category": "Documentation & Resources",
+    "conjunto": "recursos",
+    "tags": [
+     "google-cloud",
+     "documentacion"
+    ],
+    "summary": "Documentación oficial de todos los servicios de Google Cloud.",
+    "highlights": [
+     "Referencia base de la ruta de fundamentos",
+     "Guías y referencias por producto"
+    ],
+    "entry_type": "tool"
+   },
+   {
+    "name": "Cloud Run Documentation",
+    "url": "https://cloud.google.com/run/docs",
+    "website_url": null,
+    "category": "DevOps & Cloud",
+    "conjunto": "recursos",
+    "tags": [
+     "cloud-run",
+     "google-cloud",
+     "contenedores",
+     "serverless"
+    ],
+    "summary": "Documentación oficial de Cloud Run para desplegar aplicaciones en contenedores en Google Cloud.",
+    "highlights": [
+     "Parte del bloque de desarrollo de aplicaciones de la ruta",
+     "Despliegue serverless de contenedores"
+    ],
+    "entry_type": "tool"
+   },
+   {
+    "name": "Firebase Documentation",
+    "url": "https://firebase.google.com/docs",
+    "website_url": null,
+    "category": "Backend & APIs",
+    "conjunto": "recursos",
+    "tags": [
+     "firebase",
+     "backend",
+     "google"
+    ],
+    "summary": "Documentación oficial de Firebase para construir backends de apps web y móviles.",
+    "highlights": [
+     "Incluida en la ruta de desarrollo de aplicaciones",
+     "Base para la ruta Firebase + Flutter"
+    ],
+    "entry_type": "tool"
+   },
+   {
+    "name": "Intro to Flutter – Google Learning Pathway",
+    "url": "https://developers.google.com/learn/pathways/intro-to-flutter",
+    "website_url": null,
+    "category": "Documentation & Resources",
+    "conjunto": "consejos",
+    "tags": [
+     "flutter",
+     "dart",
+     "movil"
+    ],
+    "summary": "Ruta oficial de Google para aprender a construir apps con Flutter.",
+    "highlights": [
+     "Bloque de herramientas modernas de la ruta",
+     "Tutoriales guiados con badges de Google Developer"
+    ],
+    "entry_type": "tech_tip"
+   },
+   {
+    "name": "Firebase + Flutter Realtime Learning Pathway",
+    "url": "https://developers.google.com/learn/pathways/firebase-flutter-realtime",
+    "website_url": null,
+    "category": "Documentation & Resources",
+    "conjunto": "consejos",
+    "tags": [
+     "firebase",
+     "flutter",
+     "tiempo-real"
+    ],
+    "summary": "Ruta oficial de Google para crear apps Flutter conectadas a Firebase en tiempo real.",
+    "highlights": [
+     "Combina Flutter con servicios de Firebase",
+     "Otorga badges al completarla"
+    ],
+    "entry_type": "tech_tip"
+   },
+   {
+    "name": "Android Development with Gemini",
+    "url": "https://developers.google.com/solutions/pages/android-with-ai",
+    "website_url": null,
+    "category": "Documentation & Resources",
+    "conjunto": "consejos",
+    "tags": [
+     "android",
+     "gemini",
+     "ia"
+    ],
+    "summary": "Página de soluciones de Google para desarrollar apps Android con IA y Gemini.",
+    "highlights": [
+     "Parte del bloque de herramientas modernas de la ruta",
+     "Recursos oficiales de Google for Developers"
+    ],
+    "entry_type": "tech_tip"
+   },
+   {
+    "name": "Google Codelabs",
+    "url": "https://codelabs.developers.google.com/",
+    "website_url": null,
+    "category": "Documentation & Resources",
+    "conjunto": "consejos",
+    "tags": [
+     "codelabs",
+     "tutoriales",
+     "google"
+    ],
+    "summary": "Más de 1.000 tutoriales prácticos de Google para aprender construyendo proyectos.",
+    "highlights": [
+     "Tutoriales paso a paso con proyectos reales",
+     "Cubre Cloud, Firebase, Android, Flutter y más"
+    ],
+    "entry_type": "tech_tip"
+   },
+   {
+    "name": "Google for Developers Learning Pathways",
+    "url": "https://developers.google.com/learn/pathways",
+    "website_url": null,
+    "category": "Documentation & Resources",
+    "conjunto": "consejos",
+    "tags": [
+     "google",
+     "rutas-aprendizaje",
+     "badges"
+    ],
+    "summary": "Rutas de aprendizaje de Google for Developers con quizzes y badges compartibles.",
+    "highlights": [
+     "Completar rutas y quizzes otorga badges",
+     "Agrupa temas de Cloud, móvil e IA"
+    ],
+    "entry_type": "tech_tip"
+   },
+   {
+    "name": "Google Developer Program",
+    "url": "https://developers.google.com/program",
+    "website_url": null,
+    "category": "DevOps & Cloud",
+    "conjunto": "producto",
+    "tags": [
+     "google",
+     "creditos-cloud",
+     "programa-desarrolladores"
+    ],
+    "summary": "Programa de Google para desarrolladores con badges, rutas y créditos mensuales de Google Cloud para suscriptores de Google AI.",
+    "highlights": [
+     "Badges por completar rutas de aprendizaje",
+     "Créditos mensuales en la nube: $10 en Google AI Pro y hasta $100 en Ultra, según @simplifyinAI"
+    ],
+    "entry_type": "product_showcase"
+   },
+   {
+    "name": "Google Cloud Professional Cloud Developer Certification",
+    "url": "https://cloud.google.com/learn/certification/cloud-developer",
+    "website_url": null,
+    "category": "DevOps & Cloud",
+    "conjunto": "consejos",
+    "tags": [
+     "certificacion",
+     "google-cloud",
+     "cloud-developer"
+    ],
+    "summary": "Página oficial de la certificación Professional Cloud Developer con guía del examen y preguntas de ejemplo.",
+    "highlights": [
+     "Guía oficial del examen y preguntas de muestra",
+     "Último paso de la ruta propuesta en el hilo"
+    ],
+    "entry_type": "tech_tip"
+   },
+   {
+    "name": "Google Skills",
+    "url": "https://www.skills.google/",
+    "website_url": null,
+    "category": "Documentation & Resources",
+    "conjunto": "consejos",
+    "tags": [
+     "google",
+     "cursos",
+     "labs",
+     "skill-badges"
+    ],
+    "summary": "Plataforma de Google con cursos, rutas, labs prácticos y skill badges.",
+    "highlights": [
+     "Labs hands-on y skill badges",
+     "Complementa la formación de Google Cloud"
+    ],
+    "entry_type": "tech_tip"
+   }
+  ]
+ },
+ {
+  "tweet_id": "2130772189129662635",
+  "text": "Google engineer leaked tier list of GitHub repos for Gemini Nano Banana 3\n\nthis is f*cking gold for every Gemini and Nano Banana 3 creator\n\nGames. Cartoons. Slides. Websites.\n\nS tier ↓\n\nPlayBanana3 → one picture becomes a 3D scene you can spin\nhttps://t.co/ROG0lFcJEh\n\nLive2D https://t.co/5cWui6WEcJ https://t.co/LsRUKbNKam",
+  "author_name": "anstap",
+  "author_handle": "anstapnever",
+  "created_at": "2026-12-09T21:10:52.000Z",
+  "urls": [
+   "http://github.com/xikhar/playbanana3",
+   "http://github.com/Misakago/langcore-live2d-studio",
+   "http://github.com/google-gemini/demolab/tree/main/skills/nano-banana-parallax",
+   "http://github.com/Anionex/banana-slides",
+   "http://github.com/egeozin/open-scenes",
+   "http://github.com/scrolltide/ai-studio-skill",
+   "http://github.com/gavrielc/Nano-PDF",
+   "http://github.com/boona13/image-extender",
+   "http://github.com/GoogleCloudPlatform/genmedia-creative-studio",
+   "http://github.com/kkoppenhaver/cc-nano-banana",
+   "http://github.com/kingbootoshi/nano-banana-2-skill",
+   "http://github.com/ffroliva/gflow-cli",
+   "http://github.com/YouMind-OpenLab/nano-banana-pro-prompts-recommend-skill",
+   "http://github.com/PicoTrex/Awesome-Nano-Banana-images",
+   "http://github.com/zhongweili/nanobanana-mcp-server",
+   "http://github.com/shinpr/mcp-image",
+   "http://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts",
+   "http://github.com/op7418/NanoBanana-PPT-Skills",
+   "http://github.com/google-gemini/veo-3-nano-banana-gemini-api-quickstart",
+   "http://github.com/ArcadeAI/blueprint-mcp"
+  ],
+  "note_tweet": "Google engineer leaked tier list of GitHub repos for Gemini Nano Banana 3\n\nthis is f*cking gold for every Gemini and Nano Banana 3 creator\n\nGames. Cartoons. Slides. Websites.\n\nS tier ↓\n\nPlayBanana3 → one picture becomes a 3D scene you can spin\nhttps://t.co/ssl7EVFfmi\n\nLive2D Studio → one drawing becomes a 47-part moving character\nhttps://t.co/l5jvz94VlD\n\nNano Banana Parallax → scroll effects from transparent layers, by Google\nhttps://t.co/CDL8O9FVyR\n\nBanana Slides → a full deck from one sentence\nhttps://t.co/GuqsoEwX4h\n\nOpen Scenes → one image you can relight live at 60 fps\nhttps://t.co/3SV5pH5xiR\n\nA tier ↓\n\nAI Studio Skill → your images become a scrolling website\nhttps://t.co/oOJ0GKT7gg\n\nNano PDF → edit a PDF by just asking\nhttps://t.co/cBL2fxXSXX\n\nImage Extender → grow any image in any direction\nhttps://t.co/nDDWQtKkpW\n\nGenMedia Studio → Google's own studio for images, video and music\nhttps://t.co/361FhJLEWJ\n\nCC Nano Banana → Claude Code makes the images for you\nhttps://t.co/p9o4yzE4VJ\n\nB tier ↓\n\nNano Banana CLI → transparent PNGs in one command\nhttps://t.co/IuQFzMj7Wd\n\ngflow-cli → Google Flow right from your terminal\nhttps://t.co/IC2MEGxoIg\n\nPrompt Picker Skill → your agent picks from 10,000+ prompts\nhttps://t.co/AIoaxvsBYK\n\nAwesome Nano Banana → fun ideas, each with its prompt\nhttps://t.co/y7T8uf6e1E\n\nC tier ↓\n\nNano Banana MCP → 4K images from any agent\nhttps://t.co/3H3lbY8m0E\n\nMCP Image → fixes your prompt before it draws\nhttps://t.co/8iRpL01Ojt\n\nNano Banana Pro Prompts → 10,000+ prompts with previews\nhttps://t.co/AfkNBOgfUq\n\nPPT Skills → slides with video transitions\nhttps://t.co/HXSMJLwATj\n\nD tier ↓\n\nNano Banana Quickstart → the official starter app from Google\nhttps://t.co/UzoOgg18Lw\n\nBlueprint MCP → your whole codebase as one clean diagram\nhttps://t.co/ggXTUEvcSQ\n\nPick a repo → type what you want → get the picture → ship it.\n\nBookmark this, then the guide below shows how to set up all 20 ↓",
+  "items": [
+   {
+    "name": "PlayBanana3",
+    "url": "http://github.com/xikhar/playbanana3",
+    "website_url": null,
+    "category": "Prompts, Art & Video",
+    "conjunto": "recursos",
+    "tags": [
+     "nano-banana",
+     "gemini",
+     "3d"
+    ],
+    "summary": "Convierte una sola imagen en una escena 3D que se puede girar, usando Gemini Nano Banana 3.",
+    "highlights": [
+     "De una imagen a una escena 3D interactiva",
+     "Clasificado en tier S de la lista"
+    ],
+    "entry_type": "tool"
+   },
+   {
+    "name": "Nano Banana Parallax",
+    "url": "http://github.com/google-gemini/demolab/tree/main/skills/nano-banana-parallax",
+    "website_url": null,
+    "category": "Frontend & UI",
+    "conjunto": "recursos",
+    "tags": [
+     "nano-banana",
+     "parallax",
+     "scroll",
+     "skill"
+    ],
+    "summary": "Skill de Google que crea efectos de scroll parallax a partir de capas transparentes generadas con Nano Banana.",
+    "highlights": [
+     "Publicado en el repo demolab de google-gemini",
+     "Capas transparentes para efectos de scroll"
+    ],
+    "entry_type": "tool"
+   },
+   {
+    "name": "Banana Slides",
+    "url": "http://github.com/Anionex/banana-slides",
+    "website_url": null,
+    "category": "Prompts, Art & Video",
+    "conjunto": "recursos",
+    "tags": [
+     "nano-banana",
+     "presentaciones",
+     "slides"
+    ],
+    "summary": "Genera una presentación completa a partir de una sola frase usando Nano Banana.",
+    "highlights": [
+     "De un prompt a un deck completo",
+     "Tier S en la lista"
+    ],
+    "entry_type": "tool"
+   },
+   {
+    "name": "Open Scenes",
+    "url": "http://github.com/egeozin/open-scenes",
+    "website_url": null,
+    "category": "Prompts, Art & Video",
+    "conjunto": "recursos",
+    "tags": [
+     "nano-banana",
+     "relighting",
+     "imagen"
+    ],
+    "summary": "Permite reiluminar una imagen en vivo a 60 fps.",
+    "highlights": [
+     "Reiluminación en tiempo real",
+     "Tier S en la lista"
+    ],
+    "entry_type": "tool"
+   },
+   {
+    "name": "AI Studio Skill",
+    "url": "http://github.com/scrolltide/ai-studio-skill",
+    "website_url": null,
+    "category": "Frontend & UI",
+    "conjunto": "recursos",
+    "tags": [
+     "skill",
+     "sitio-web",
+     "nano-banana"
+    ],
+    "summary": "Skill que convierte tus imágenes en un sitio web con scroll.",
+    "highlights": [
+     "De imágenes a una web scrolleable",
+     "Tier A en la lista"
+    ],
+    "entry_type": "tool"
+   },
+   {
+    "name": "Nano PDF",
+    "url": "http://github.com/gavrielc/Nano-PDF",
+    "website_url": null,
+    "category": "Productivity & Tools",
+    "conjunto": "recursos",
+    "tags": [
+     "pdf",
+     "nano-banana",
+     "edicion"
+    ],
+    "summary": "Edita un PDF pidiéndolo en lenguaje natural, con Nano Banana.",
+    "highlights": [
+     "Edición de PDF por instrucciones",
+     "Tier A en la lista"
+    ],
+    "entry_type": "tool"
+   },
+   {
+    "name": "Image Extender",
+    "url": "http://github.com/boona13/image-extender",
+    "website_url": null,
+    "category": "Prompts, Art & Video",
+    "conjunto": "recursos",
+    "tags": [
+     "outpainting",
+     "imagen",
+     "nano-banana"
+    ],
+    "summary": "Extiende cualquier imagen en cualquier dirección (outpainting).",
+    "highlights": [
+     "Agranda imágenes en cualquier dirección",
+     "Tier A en la lista"
+    ],
+    "entry_type": "tool"
+   },
+   {
+    "name": "GenMedia Creative Studio",
+    "url": "http://github.com/GoogleCloudPlatform/genmedia-creative-studio",
+    "website_url": null,
+    "category": "Prompts, Art & Video",
+    "conjunto": "recursos",
+    "tags": [
+     "google-cloud",
+     "video",
+     "imagen",
+     "musica"
+    ],
+    "summary": "Estudio oficial de Google para generar imágenes, video y música.",
+    "highlights": [
+     "Repo de GoogleCloudPlatform",
+     "Imagen, video y música en una sola app"
+    ],
+    "entry_type": "tool"
+   },
+   {
+    "name": "CC Nano Banana",
+    "url": "http://github.com/kkoppenhaver/cc-nano-banana",
+    "website_url": null,
+    "category": "Agentes & Protocolo MCP",
+    "conjunto": "recursos",
+    "tags": [
+     "claude-code",
+     "nano-banana",
+     "skill"
+    ],
+    "summary": "Integra Nano Banana en Claude Code para que el agente genere las imágenes.",
+    "highlights": [
+     "Generación de imágenes desde Claude Code",
+     "Tier A en la lista"
+    ],
+    "entry_type": "tool"
+   },
+   {
+    "name": "Nano Banana CLI (nano-banana-2-skill)",
+    "url": "http://github.com/kingbootoshi/nano-banana-2-skill",
+    "website_url": null,
+    "category": "CLI & Terminal",
+    "conjunto": "recursos",
+    "tags": [
+     "cli",
+     "nano-banana",
+     "png"
+    ],
+    "summary": "CLI que genera PNG transparentes con un solo comando usando Nano Banana.",
+    "highlights": [
+     "PNG con transparencia en un comando",
+     "Tier B en la lista"
+    ],
+    "entry_type": "tool"
+   },
+   {
+    "name": "gflow-cli",
+    "url": "http://github.com/ffroliva/gflow-cli",
+    "website_url": null,
+    "category": "CLI & Terminal",
+    "conjunto": "recursos",
+    "tags": [
+     "cli",
+     "google-flow",
+     "veo",
+     "nano-banana"
+    ],
+    "summary": "Usa Google Flow desde la terminal para gastar créditos de Flow en videos Veo e imágenes Nano Banana.",
+    "highlights": [
+     "Google Flow desde la terminal",
+     "También lo recomienda @simplifyinAI para aprovechar créditos de Google AI Pro"
+    ],
+    "entry_type": "tool"
+   },
+   {
+    "name": "Nano Banana Pro Prompts Recommend Skill",
+    "url": "http://github.com/YouMind-OpenLab/nano-banana-pro-prompts-recommend-skill",
+    "website_url": null,
+    "category": "Agentes & Protocolo MCP",
+    "conjunto": "recursos",
+    "tags": [
+     "skill",
+     "prompts",
+     "nano-banana"
+    ],
+    "summary": "Skill para que tu agente elija entre más de 10.000 prompts de imagen.",
+    "highlights": [
+     "Recomendación automática de prompts",
+     "Tier B en la lista"
+    ],
+    "entry_type": "tool"
+   },
+   {
+    "name": "Awesome Nano Banana Images",
+    "url": "http://github.com/PicoTrex/Awesome-Nano-Banana-images",
+    "website_url": null,
+    "category": "Prompts, Art & Video",
+    "conjunto": "inspiracion",
+    "tags": [
+     "awesome-list",
+     "prompts",
+     "nano-banana"
+    ],
+    "summary": "Colección de ideas creativas con Nano Banana, cada una con su prompt.",
+    "highlights": [
+     "Ejemplos visuales con su prompt",
+     "Tier B en la lista"
+    ],
+    "entry_type": "tool"
+   },
+   {
+    "name": "Nano Banana MCP Server",
+    "url": "http://github.com/zhongweili/nanobanana-mcp-server",
+    "website_url": null,
+    "category": "Agentes & Protocolo MCP",
+    "conjunto": "recursos",
+    "tags": [
+     "mcp",
+     "nano-banana",
+     "imagen"
+    ],
+    "summary": "Servidor MCP para generar imágenes 4K con Nano Banana desde cualquier agente.",
+    "highlights": [
+     "Imágenes 4K vía MCP",
+     "Tier C en la lista"
+    ],
+    "entry_type": "tool"
+   },
+   {
+    "name": "MCP Image",
+    "url": "http://github.com/shinpr/mcp-image",
+    "website_url": null,
+    "category": "Agentes & Protocolo MCP",
+    "conjunto": "recursos",
+    "tags": [
+     "mcp",
+     "prompts",
+     "imagen"
+    ],
+    "summary": "Servidor MCP de generación de imágenes que optimiza el prompt antes de dibujar.",
+    "highlights": [
+     "Mejora automática del prompt",
+     "Tier C en la lista"
+    ],
+    "entry_type": "tool"
+   },
+   {
+    "name": "Awesome Nano Banana Pro Prompts",
+    "url": "http://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts",
+    "website_url": null,
+    "category": "Prompts, Art & Video",
+    "conjunto": "inspiracion",
+    "tags": [
+     "prompts",
+     "nano-banana",
+     "awesome-list"
+    ],
+    "summary": "Más de 10.000 prompts para Nano Banana Pro con vistas previas.",
+    "highlights": [
+     "Prompts con previsualización",
+     "Tier C en la lista"
+    ],
+    "entry_type": "tool"
+   },
+   {
+    "name": "NanoBanana PPT Skills",
+    "url": "http://github.com/op7418/NanoBanana-PPT-Skills",
+    "website_url": null,
+    "category": "Prompts, Art & Video",
+    "conjunto": "recursos",
+    "tags": [
+     "skill",
+     "presentaciones",
+     "video"
+    ],
+    "summary": "Skills para generar diapositivas con transiciones de video usando Nano Banana.",
+    "highlights": [
+     "Slides con transiciones de video",
+     "Tier C en la lista"
+    ],
+    "entry_type": "tool"
+   },
+   {
+    "name": "Veo 3 + Nano Banana Gemini API Quickstart",
+    "url": "http://github.com/google-gemini/veo-3-nano-banana-gemini-api-quickstart",
+    "website_url": null,
+    "category": "AI & Machine Learning",
+    "conjunto": "recursos",
+    "tags": [
+     "gemini-api",
+     "veo",
+     "nano-banana",
+     "quickstart"
+    ],
+    "summary": "App inicial oficial de Google para usar Veo 3 y Nano Banana con la API de Gemini.",
+    "highlights": [
+     "Starter oficial de google-gemini",
+     "Tier D en la lista"
+    ],
+    "entry_type": "tool"
+   },
+   {
+    "name": "Blueprint MCP",
+    "url": "http://github.com/ArcadeAI/blueprint-mcp",
+    "website_url": null,
+    "category": "Agentes & Protocolo MCP",
+    "conjunto": "recursos",
+    "tags": [
+     "mcp",
+     "diagramas",
+     "arquitectura"
+    ],
+    "summary": "Servidor MCP que convierte todo tu código en un diagrama limpio.",
+    "highlights": [
+     "Diagrama del codebase completo",
+     "De ArcadeAI"
+    ],
+    "entry_type": "tool"
+   }
+  ]
+ },
+ {
+  "tweet_id": "2130867117125935598",
+  "text": "If you're still paying for Google AI Pro, you're COOKED 🤯\n\nThere's a high chance that you're wasting MILLIONS of free tokens every month.\n\nHere are 7 tools to use every last one before they reset:\n\n1. Colab CLI\nRun GPU workloads straight from your terminal on your included https://t.co/RJt02KiFpl",
+  "author_name": "Simplifying AI",
+  "author_handle": "simplifyinAI",
+  "created_at": "2026-12-10T03:28:04.000Z",
+  "urls": [
+   "https://github.com/googlecolab/google-colab-cli",
+   "https://github.com/googlecolab/colab-mcp",
+   "https://developers.google.com/program",
+   "https://github.com/ffroliva/gflow-cli",
+   "https://github.com/azmym/gemini-mcp",
+   "https://github.com/googleworkspace/cli",
+   "https://github.com/aaronsb/google-workspace-mcp",
+   "https://simplifyingai.co/subscribe"
+  ],
+  "note_tweet": "If you're still paying for Google AI Pro, you're COOKED 🤯\n\nThere's a high chance that you're wasting MILLIONS of free tokens every month.\n\nHere are 7 tools to use every last one before they reset:\n\n1. Colab CLI\nRun GPU workloads straight from your terminal on your included compute credits.\nhttps://t.co/gjgJLKeheC\n\n2. Colab MCP\nLet your agent run code and manage cloud GPU environments for you.\nhttps://t.co/i4WVbFTEsY\n\n3. Google Developer Program\nClaim your monthly cloud credits: $10 on Pro, up to $100 on Ultra.\nhttps://t.co/CNWS8Ui35o\n\n4. gflow-cli\nSpend your Flow credits on Veo videos and Nano Banana images.\nhttps://t.co/wObpnq0L6h\n\n5. gemini-mcp\nGet Gemini's image, video and audio skills through a single MCP.\nhttps://t.co/pyhrKaB5sm\n\n6. Google Workspace CLI\nManage Drive, Gmail, Docs and Sheets through your agent.\nhttps://t.co/frMeitTgn9\n\n7. Google Workspace MCP\nGive your agent direct access to your files, emails, docs and calendar.\nhttps://t.co/uVFshLQR1p\n\nPlug them all into Antigravity and run everything from one chat.\n\nBookmark this before your credits reset. 🔖\n\nIf you want more practical AI gems and a list of full free AI resources, go here: https://t.co/Q6nAohCvkA",
+  "items": [
+   {
+    "name": "Google Colab CLI",
+    "url": "https://github.com/googlecolab/google-colab-cli",
+    "website_url": null,
+    "category": "CLI & Terminal",
+    "conjunto": "recursos",
+    "tags": [
+     "colab",
+     "gpu",
+     "cli"
+    ],
+    "summary": "CLI oficial de Colab para lanzar cargas en GPU desde la terminal con los créditos de cómputo incluidos.",
+    "highlights": [
+     "GPU de Colab desde la terminal",
+     "Aprovecha los créditos de Google AI Pro/Ultra"
+    ],
+    "entry_type": "tool"
+   },
+   {
+    "name": "Colab MCP",
+    "url": "https://github.com/googlecolab/colab-mcp",
+    "website_url": null,
+    "category": "Agentes & Protocolo MCP",
+    "conjunto": "recursos",
+    "tags": [
+     "mcp",
+     "colab",
+     "gpu"
+    ],
+    "summary": "Servidor MCP oficial para que tu agente ejecute código y gestione entornos GPU en Colab.",
+    "highlights": [
+     "El agente ejecuta código en Colab",
+     "Gestión de entornos GPU en la nube"
+    ],
+    "entry_type": "tool"
+   },
+   {
+    "name": "gemini-mcp",
+    "url": "https://github.com/azmym/gemini-mcp",
+    "website_url": null,
+    "category": "Agentes & Protocolo MCP",
+    "conjunto": "recursos",
+    "tags": [
+     "mcp",
+     "gemini",
+     "multimodal"
+    ],
+    "summary": "Servidor MCP que expone las capacidades de imagen, video y audio de Gemini en una sola integración.",
+    "highlights": [
+     "Imagen, video y audio vía un MCP",
+     "Pensado para aprovechar los tokens de Google AI Pro"
+    ],
+    "entry_type": "tool"
+   },
+   {
+    "name": "Google Workspace CLI",
+    "url": "https://github.com/googleworkspace/cli",
+    "website_url": null,
+    "category": "CLI & Terminal",
+    "conjunto": "recursos",
+    "tags": [
+     "google-workspace",
+     "cli",
+     "agentes"
+    ],
+    "summary": "CLI de Google Workspace para gestionar Drive, Gmail, Docs y Sheets, también desde tu agente.",
+    "highlights": [
+     "Drive, Gmail, Docs y Sheets desde la terminal",
+     "Repo de la organización googleworkspace"
+    ],
+    "entry_type": "tool"
+   },
+   {
+    "name": "Google Workspace MCP",
+    "url": "https://github.com/aaronsb/google-workspace-mcp",
+    "website_url": null,
+    "category": "Agentes & Protocolo MCP",
+    "conjunto": "recursos",
+    "tags": [
+     "mcp",
+     "google-workspace",
+     "gmail",
+     "calendar"
+    ],
+    "summary": "Servidor MCP que da a tu agente acceso directo a archivos, correo, documentos y calendario de Google Workspace.",
+    "highlights": [
+     "Acceso a Drive, Gmail, Docs y Calendar",
+     "Se conecta a Antigravity u otros agentes"
+    ],
+    "entry_type": "tool"
+   }
+  ]
+ },
+ {
+  "tweet_id": "2131089917497471386",
+  "text": "finally uncensored 🫪\n\nhttps://t.co/TiGbUYwS4W\n\nbye bye Anthropic, OpenAI &amp; Google...",
+  "author_name": "codila",
+  "author_handle": "0xCodila",
+  "created_at": "2026-12-10T18:13:24.000Z",
+  "urls": [
+   "https://github.com/51bodila/all-uncensored-ai"
+  ],
+  "note_tweet": null,
+  "items": [
+   {
+    "name": "all-uncensored-ai",
+    "url": "https://github.com/51bodila/all-uncensored-ai",
+    "website_url": null,
+    "category": "AI & Machine Learning",
+    "conjunto": "recursos",
+    "tags": [
+     "ollama",
+     "llm-local",
+     "sin-censura",
+     "offline"
+    ],
+    "summary": "Instala con un comando tu propia IA sin censura en el ordenador o el móvil: detecta el dispositivo, elige el mejor modelo y lo ajusta en Ollama.",
+    "highlights": [
+     "Un solo comando revisa el hardware y elige el modelo",
+     "Instala y afina el modelo en Ollama",
+     "Gratis, offline y privado"
+    ],
+    "entry_type": "tool"
+   }
+  ]
+ },
+ {
+  "tweet_id": "2131063664773877929",
+  "text": "RIP document extractors. \n\nGoogle just released LangExtract: Open-source. Free. Better than $100K enterprise tools. \n\nHere’s what it does: 🧵 https://t.co/ThjrJosbZz",
+  "author_name": "Matt Dancho (Business Science)",
+  "author_handle": "mdancho84",
+  "created_at": "2026-12-10T16:29:05.000Z",
+  "urls": [],
+  "note_tweet": null,
+  "items": [
+   {
+    "name": "LangExtract",
+    "url": "https://x.com/mdancho84/status/2131063664773877929",
+    "website_url": null,
+    "category": "AI & Machine Learning",
+    "conjunto": "recursos",
+    "tags": [
+     "extraccion-datos",
+     "nlp",
+     "gemini",
+     "open-source"
+    ],
+    "summary": "Librería open source de Google para extraer datos estructurados de texto desordenado, anclando cada campo a su ubicación exacta en la fuente.",
+    "highlights": [
+     "Maneja documentos de más de 100 páginas",
+     "Genera HTML interactivo para verificar las extracciones",
+     "Funciona con Gemini y modelos locales",
+     "Sustituye regex frágiles, pipelines NER propios y APIs de extracción caras"
+    ],
+    "entry_type": "tool"
+   }
+  ]
+ },
+ {
+  "tweet_id": "2131078774183891184",
+  "text": "Creadores de página web. De nada;)\n\nhttps://t.co/Y4sRwHfNUz",
+  "author_name": "César Garrido",
+  "author_handle": "ceesargarridor",
+  "created_at": "2026-12-10T17:29:07.000Z",
+  "urls": [
+   "https://styles.refero.design"
+  ],
+  "note_tweet": null,
+  "items": [
+   {
+    "name": "Refero Styles",
+    "url": "https://styles.refero.design",
+    "website_url": null,
+    "category": "Frontend & UI",
+    "conjunto": "inspiracion",
+    "tags": [
+     "design-md",
+     "diseno-web",
+     "tipografia",
+     "colores"
+    ],
+    "summary": "Biblioteca de estilos de sitios web reales con sus archivos DESIGN.md legibles por IA.",
+    "highlights": [
+     "Compara capturas, colores, tipografía y espaciado",
+     "DESIGN.md listos para dar contexto a agentes de IA"
+    ],
+    "entry_type": "tool"
+   }
+  ]
+ },
+ {
+  "tweet_id": "2131212121237057744",
+  "text": "10 Reads on Cloud Phones, AI Agents &amp; MCP 👇\n\n1. Cloud Phones → How they work\nhttps://t.co/pP23Ne0GDf\n\n2. Cloud Android → How it runs\nhttps://t.co/WiUXeX3g3a\n\n3. Cloud Phone vs Emulator → Tests\nhttps://t.co/qHKwxmhZZe\n\n4. Multi-Account → Mobile &amp; web\nhttps://t.co/Gp1KnBGuj2 https://t.co/s1PJmOvxVG",
+  "author_name": "GeeLark",
+  "author_handle": "GeeLarkofficial",
+  "created_at": "2026-12-11T02:19:00.000Z",
+  "urls": [
+   "http://www.geelark.com/blog/what-is-a-cloud-phone/",
+   "http://www.geelark.com/blog/cloud-android/",
+   "http://www.geelark.com/blog/cloud-phone-vs-android-emulator/",
+   "http://www.geelark.com/blog/multi-account-management/",
+   "http://www.geelark.com/blog/cloud-phone-for-tiktok/",
+   "http://www.geelark.com/blog/cloud-phone-app-automation/",
+   "http://www.geelark.com/blog/android-app-and-browser-automation-geelark-rpa/",
+   "http://www.geelark.com/blog/geelark-mcp/",
+   "http://www.geelark.com/blog/ai-agent-social-media-automation/",
+   "http://www.geelark.com/blog/ai-agent-tiktok-competitor-research-workflow/"
+  ],
+  "note_tweet": "10 Reads on Cloud Phones, AI Agents & MCP 👇\n\n1. Cloud Phones → How they work\nhttps://t.co/oSnfaqPWAx\n\n2. Cloud Android → How it runs\nhttps://t.co/nbGM72Fn74\n\n3. Cloud Phone vs Emulator → Tests\nhttps://t.co/SEARmmIHZz\n\n4. Multi-Account → Mobile & web\nhttps://t.co/CPwi3c58mD\n\n5. TikTok Cloud Phones → 5 uses\nhttps://t.co/sboCoLngwd\n\n6. Cloud Phone Automation → 5 ways\nhttps://t.co/6DsoUBZzNN\n\n7. GeeLark RPA → App & web tasks\nhttps://t.co/l1cCZIvh26\n\n8. GeeLark MCP → Setup & 7 uses\nhttps://t.co/UpYWjj8N7N\n\n9. AI Agents → Social media tests\nhttps://t.co/MkryCMaXjr\n\n10. TikTok → Multi-agent research\nhttps://t.co/BfZzCJbKrw\n\n#CloudPhones #AIAgents",
+  "items": [
+   {
+    "name": "GeeLark – ¿Qué es un cloud phone?",
+    "url": "http://www.geelark.com/blog/what-is-a-cloud-phone/",
+    "website_url": null,
+    "category": "Documentation & Resources",
+    "conjunto": "consejos",
+    "tags": [
+     "cloud-phone",
+     "android",
+     "geelark"
+    ],
+    "summary": "Artículo de GeeLark que explica cómo funcionan los teléfonos en la nube.",
+    "highlights": [
+     "Conceptos básicos de cloud phones",
+     "Parte de una lista de 10 lecturas de GeeLark"
+    ],
+    "entry_type": "tech_tip"
+   },
+   {
+    "name": "GeeLark – Cloud phone vs emulador Android",
+    "url": "http://www.geelark.com/blog/cloud-phone-vs-android-emulator/",
+    "website_url": null,
+    "category": "Documentation & Resources",
+    "conjunto": "consejos",
+    "tags": [
+     "cloud-phone",
+     "emulador",
+     "android"
+    ],
+    "summary": "Artículo de GeeLark con pruebas que comparan un cloud phone frente a un emulador Android.",
+    "highlights": [
+     "Comparativa con pruebas",
+     "Útil para elegir entorno de testing móvil"
+    ],
+    "entry_type": "tech_tip"
+   },
+   {
+    "name": "GeeLark RPA",
+    "url": "http://www.geelark.com/blog/android-app-and-browser-automation-geelark-rpa/",
+    "website_url": null,
+    "category": "Productivity & Tools",
+    "conjunto": "producto",
+    "tags": [
+     "rpa",
+     "automatizacion",
+     "android"
+    ],
+    "summary": "Artículo sobre GeeLark RPA para automatizar tareas en apps Android y navegador.",
+    "highlights": [
+     "Automatización de apps y web",
+     "Producto comercial de GeeLark"
+    ],
+    "entry_type": "product_showcase"
+   },
+   {
+    "name": "GeeLark MCP",
+    "url": "http://www.geelark.com/blog/geelark-mcp/",
+    "website_url": null,
+    "category": "Agentes & Protocolo MCP",
+    "conjunto": "consejos",
+    "tags": [
+     "mcp",
+     "cloud-phone",
+     "agentes"
+    ],
+    "summary": "Guía de configuración del servidor MCP de GeeLark y 7 casos de uso con agentes de IA.",
+    "highlights": [
+     "Setup del MCP de GeeLark",
+     "7 usos para controlar cloud phones desde agentes"
+    ],
+    "entry_type": "tech_tip"
+   }
+  ]
+ },
+ {
+  "tweet_id": "2131079184491700475",
+  "text": "https://t.co/32QeSrRcAm",
+  "author_name": "Cabs",
+  "author_handle": "ecapridev",
+  "created_at": "2026-12-10T17:30:45.000Z",
+  "urls": [
+   "https://github.com/blacklanternsecurity/bbot"
+  ],
+  "note_tweet": null,
+  "items": [
+   {
+    "name": "BBOT",
+    "url": "https://github.com/blacklanternsecurity/bbot",
+    "website_url": null,
+    "category": "CLI & Terminal",
+    "conjunto": "recursos",
+    "tags": [
+     "osint",
+     "seguridad",
+     "recon",
+     "python"
+    ],
+    "summary": "Escáner OSINT recursivo de Black Lantern Security para reconocimiento y enumeración de superficie de ataque.",
+    "highlights": [
+     "Descubrimiento recursivo de subdominios y activos",
+     "Herramienta de línea de comandos open source"
+    ],
+    "entry_type": "tool"
+   }
+  ]
+ },
+ {
+  "tweet_id": "2131104212549534132",
+  "text": "Source 🔗: github. com/juansebsol/re-pixel",
+  "author_name": "Ram Maheshwari",
+  "author_handle": "rammcodes",
+  "created_at": "2026-12-10T19:10:12.000Z",
+  "urls": [
+   "https://github.com/juansebsol/re-pixel"
+  ],
+  "note_tweet": null,
+  "items": [
+   {
+    "name": "RePixel",
+    "url": "https://github.com/juansebsol/re-pixel",
+    "website_url": null,
+    "category": "Prompts, Art & Video",
+    "conjunto": "recursos",
+    "tags": [
+     "rust",
+     "upscaling",
+     "restauracion-imagen",
+     "escritorio"
+    ],
+    "summary": "App de escritorio open source escrita en Rust para escalar, mejorar y restaurar imágenes con IA.",
+    "highlights": [
+     "Upscaling de imágenes con IA",
+     "Mejora y restauración de fotos",
+     "Escrita en Rust"
+    ],
+    "entry_type": "tool"
+   }
+  ]
+ },
+ {
+  "tweet_id": "2131128715333800259",
+  "text": "Source 🔗: github. com/Misakago/langcore-live2d-studio",
+  "author_name": "Ram Maheshwari",
+  "author_handle": "rammcodes",
+  "created_at": "2026-12-10T20:47:34.000Z",
+  "urls": [
+   "https://github.com/Misakago/langcore-live2d-studio"
+  ],
+  "note_tweet": null,
+  "items": [
+   {
+    "name": "LangCore Live2D Studio",
+    "url": "https://github.com/Misakago/langcore-live2d-studio",
+    "website_url": null,
+    "category": "Prompts, Art & Video",
+    "conjunto": "recursos",
+    "tags": [
+     "live2d",
+     "webgl",
+     "nano-banana",
+     "face-tracking"
+    ],
+    "summary": "Estudio Live2D en WebGL2 sin SDK que convierte un dibujo en un personaje animado de 47 partes (rig de Nano Banana 3).",
+    "highlights": [
+     "Física Physics3 y face tracking ARKit 52 local y privado",
+     "UI en 5 idiomas para escritorio y móvil",
+     "Incluye una Agent Skill",
+     "Tier S en la lista de repos de Nano Banana 3 de @anstapnever"
+    ],
+    "entry_type": "tool"
+   }
+  ]
+ },
+ {
+  "tweet_id": "2131078998947958832",
+  "text": "You don't have to win Burn the Chat to get rewarded. 🔥\n\nWe're giving away $15,000 in OpenUI Cloud credits.\n\nThe first 150 builders with a valid, accepted submission get $100 each.\n\nAlready submitted? Share your build publicly on X or LinkedIn and tag us to complete your entry. https://t.co/Dqx1JtSzVt",
+  "author_name": "OpenUI",
+  "author_handle": "openuidev",
+  "created_at": "2026-12-10T17:30:01.000Z",
+  "urls": [
+   "https://burnthechat.com"
+  ],
+  "note_tweet": "You don't have to win Burn the Chat to get rewarded. 🔥\n\nWe're giving away $15,000 in OpenUI Cloud credits.\n\nThe first 150 builders with a valid, accepted submission get $100 each.\n\nAlready submitted? Share your build publicly on X or LinkedIn and tag us to complete your entry.\n\nBuild something wild: https://t.co/GgkqlBWB1U",
+  "items": [
+   {
+    "name": "Burn the Chat (OpenUI)",
+    "url": "https://burnthechat.com",
+    "website_url": null,
+    "category": "Trabajo & Freelance",
+    "tags": [
+     "hackathon",
+     "openui",
+     "creditos"
+    ],
+    "summary": "Concurso de OpenUI que reparte $15.000 en créditos de OpenUI Cloud entre participantes.",
+    "highlights": [
+     "Los primeros 150 envíos válidos aceptados reciben $100 cada uno",
+     "Hay que compartir el proyecto en X o LinkedIn etiquetando a OpenUI"
+    ],
+    "entry_type": "job_remote",
+    "company": "OpenUI"
+   }
+  ]
+ },
+ {
+  "tweet_id": "2130997370456588482",
+  "text": "STUDENTS ARE STILL PAYING FOR AI THATS ALREADY FREE🤓\n\nthese 3 research tools all have a free plan:\n\n&gt; https://t.co/6vbeiQyJvQ: searches 400m+ papers and answers with sources\n\n&gt; https://t.co/4MzVxDnsKB: unlimited search over 138m papers and chat with any paper\n\n&gt; https://t.co/OZGXR4axQ5",
+  "author_name": "Hunter",
+  "author_handle": "CryptoWithunter",
+  "created_at": "2026-12-10T12:05:39.000Z",
+  "urls": [
+   "http://consensus.app",
+   "http://elicit.com",
+   "http://notebook.google.com"
+  ],
+  "note_tweet": "STUDENTS ARE STILL PAYING FOR AI THATS ALREADY FREE🤓\n\nthese 3 research tools all have a free plan:\n\n> https://t.co/DDbYxVVmDK: searches 400m+ papers and answers with sources\n\n> https://t.co/NQtxqafVTB: unlimited search over 138m papers and chat with any paper\n\n> https://t.co/gJppCG1oMp: upload your pdfs and ask questions, up to 50 sources per notebook\n\nthe heavy stuff is capped on free, consensus gives 10 pro searches a month\n\nelicit limits its research agent, but for finding and reading papers it's more than enough\n\nsave this before exams and send it to the friend who needs it",
+  "items": [
+   {
+    "name": "Consensus",
+    "url": "http://consensus.app",
+    "website_url": null,
+    "category": "AI & Machine Learning",
+    "conjunto": "producto",
+    "tags": [
+     "investigacion",
+     "papers",
+     "estudiantes"
+    ],
+    "summary": "Buscador con IA sobre más de 400 millones de papers que responde citando fuentes.",
+    "highlights": [
+     "Plan gratis con 10 búsquedas Pro al mes",
+     "Respuestas con fuentes académicas"
+    ],
+    "entry_type": "product_showcase"
+   },
+   {
+    "name": "Elicit",
+    "url": "http://elicit.com",
+    "website_url": null,
+    "category": "AI & Machine Learning",
+    "conjunto": "producto",
+    "tags": [
+     "investigacion",
+     "papers",
+     "estudiantes"
+    ],
+    "summary": "Búsqueda ilimitada sobre 138 millones de papers y chat con cualquier artículo.",
+    "highlights": [
+     "Plan gratis; el agente de investigación está limitado",
+     "Chat con papers"
+    ],
+    "entry_type": "product_showcase"
+   },
+   {
+    "name": "NotebookLM",
+    "url": "http://notebook.google.com",
+    "website_url": null,
+    "category": "AI & Machine Learning",
+    "conjunto": "producto",
+    "tags": [
+     "notebooklm",
+     "pdf",
+     "estudiantes"
+    ],
+    "summary": "Herramienta de Google para subir PDFs y hacer preguntas sobre ellos, con hasta 50 fuentes por cuaderno.",
+    "highlights": [
+     "Hasta 50 fuentes por cuaderno en el plan gratis",
+     "Preguntas y respuestas sobre tus documentos"
+    ],
+    "entry_type": "product_showcase"
+   }
+  ]
+ },
+ {
+  "tweet_id": "2130800911819866181",
+  "text": "$50 in MongoDB Atlas credits and a $150 MongoDB certification exam. Free for students.\n\n@MongoDB Atlas is a cloud database that saves data as the same objects your code already uses. No tables to plan, change fields anytime, with vector search for AI apps built in.\n\nGood for https://t.co/2aD3d8rPZe",
+  "author_name": "Student Offers",
+  "author_handle": "StudentOffersHQ",
+  "created_at": "2026-12-09T23:05:00.000Z",
+  "urls": [],
+  "note_tweet": "$50 in MongoDB Atlas credits and a $150 MongoDB certification exam. Free for students.\n\n@MongoDB Atlas is a cloud database that saves data as the same objects your code already uses. No tables to plan, change fields anytime, with vector search for AI apps built in.\n\nGood for hackathon builds, class projects and side projects.\n\nStudents get:\n\n→ $50 Atlas credit for paid clusters\n→ Free certification exam ($150 value)\n→ Another free exam for each extra learning path you finish\n\nHow to claim:\n\n1. Get verified for the GitHub Student Developer Pack\n2. Verify with GitHub on MongoDB's student page\n3. Generate your Atlas code, apply it in Atlas Billing\n4. Finish a learning path on MongoDB University to unlock your exam voucher\n\nConditions:\n\n→ Card or PayPal needed to redeem the credits\n→ Unused codes expire after 90 days\n→ 18+ with a government ID to take the exam \n→ Missed exams aren't replaced",
+  "items": [
+   {
+    "name": "MongoDB for Students",
+    "url": "https://x.com/StudentOffersHQ/status/2130800911819866181",
+    "website_url": null,
+    "category": "Backend & APIs",
+    "conjunto": "producto",
+    "tags": [
+     "mongodb",
+     "estudiantes",
+     "github-student-pack",
+     "certificacion"
+    ],
+    "summary": "Oferta de MongoDB para estudiantes: $50 en créditos de Atlas y un examen de certificación gratis ($150).",
+    "highlights": [
+     "Requiere verificación del GitHub Student Developer Pack",
+     "Créditos aplicables en Atlas Billing; caducan a los 90 días",
+     "Examen extra gratis por cada ruta adicional en MongoDB University",
+     "Requiere tarjeta o PayPal y ser mayor de 18 con documento oficial"
+    ],
+    "entry_type": "product_showcase",
+    "company": "MongoDB"
+   }
+  ]
+ },
+ {
+  "tweet_id": "2130971263644389539",
+  "text": "Source 🔗: github. com/Rover1218/PixelPerch",
+  "author_name": "Ram Maheshwari",
+  "author_handle": "rammcodes",
+  "created_at": "2026-12-10T10:21:55.000Z",
+  "urls": [
+   "https://github.com/Rover1218/PixelPerch"
+  ],
+  "note_tweet": null,
+  "items": [
+   {
+    "name": "PixelPerch",
+    "url": "https://github.com/Rover1218/PixelPerch",
+    "website_url": null,
+    "category": "Productivity & Tools",
+    "conjunto": "recursos",
+    "tags": [
+     "windows",
+     "rust",
+     "dock",
+     "dynamic-island"
+    ],
+    "summary": "Dynamic Island y dock de vidrio (sustituto de la barra de tareas) para Windows 11, en un solo archivo escrito en Rust.",
+    "highlights": [
+     "Música, calendario, estante de archivos y portapapeles",
+     "Un único ejecutable pequeño en Rust"
+    ],
+    "entry_type": "tool"
+   }
+  ]
+ },
+ {
+  "tweet_id": "2130693958397481137",
+  "text": "🔗 https://t.co/YmXHhj99F7",
+  "author_name": "Kadir Uludağ",
+  "author_handle": "kadiruludag",
+  "created_at": "2026-12-09T16:00:00.000Z",
+  "urls": [
+   "https://github.com/k4yt3x/video2x"
+  ],
+  "note_tweet": null,
+  "items": [
+   {
+    "name": "Video2X",
+    "url": "https://github.com/k4yt3x/video2x",
+    "website_url": null,
+    "category": "Prompts, Art & Video",
+    "conjunto": "recursos",
+    "tags": [
+     "upscaling",
+     "video",
+     "interpolacion"
+    ],
+    "summary": "Herramienta open source para escalar video, GIFs e imágenes con algoritmos de superresolución basados en machine learning.",
+    "highlights": [
+     "Upscaling de video e imágenes",
+     "Interpolación de fotogramas"
+    ],
+    "entry_type": "tool"
+   }
+  ]
+ }
+]

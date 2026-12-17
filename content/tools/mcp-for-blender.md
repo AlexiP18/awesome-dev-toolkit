@@ -1,23 +1,30 @@
 ---
 name: mcp-for-blender
 url: 'https://github.com/ahujasid/blender-mcp'
-category: 'Prompts, Art & Video'
+category: Agentes & Protocolo MCP
+conjunto: recursos
 tags:
   - 3d-modeling
   - ai
   - blender
   - blender-addon
   - blender-mcp
+  - mcp
+  - 3d
 stars: 33068
 status: to_try
 date_added: '2026-11-02'
 created_at: '2026-11-02T17:26:55.801Z'
+updated_at: '2026-12-16T04:15:06.244Z'
 source_tweet: 'https://x.com/Y0urDumble/status/2114084322227503206'
-author: Dumble
-author_handle: Y0urDumble
+source_tweets:
+  - 'https://x.com/Y0urDumble/status/2114084322227503206'
+  - 'https://x.com/RoundtableSpace/status/2132366225657205237'
+author: 0xMarioNawfal
+author_handle: RoundtableSpace
 entry_type: tool
-classified_by: Fallback (Sin IA)
-conjunto: producto
+company: 0xMarioNawfal
+classified_by: Importado del vault
 ---
 # mcp-for-blender
 

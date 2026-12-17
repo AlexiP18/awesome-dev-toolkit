@@ -1,0 +1,1430 @@
+[
+  {
+    "tweet_id": "2127838894070653074",
+    "text": "7 WEBS DE IA QUE PARECEN ILEGALES PERO SON 100% LEGALES\n\n1. gemini notebook, de google (antes notebooklm): le subes tus pdf y te hace resumen, preguntas o un pódcast.\n→ https://t.co/FseZz1oICs\n\n2. deepl: traduce sin cuenta hasta 1.500 caracteres de golpe. con cuenta gratis, https://t.co/ZkmF3LBBKP",
+    "author_name": "PA13L0",
+    "author_handle": "Fluyeporlaweb",
+    "created_at": "2026-12-01T18:55:00.000Z",
+    "urls": [
+      "http://notebook.google.com",
+      "http://deepl.com",
+      "http://suno.com",
+      "http://gamma.app",
+      "http://napkin.ai",
+      "http://remove.bg",
+      "http://cleanup.pictures"
+    ],
+    "note_tweet": "7 WEBS DE IA QUE PARECEN ILEGALES PERO SON 100% LEGALES\n\n1. gemini notebook, de google (antes notebooklm): le subes tus pdf y te hace resumen, preguntas o un pódcast.\n→ https://t.co/s6Qg9oXN3p\n\n2. deepl: traduce sin cuenta hasta 1.500 caracteres de golpe. con cuenta gratis, 5.000. no le pegues nada privado: el plan free usa tus textos.\n→ https://t.co/E0bTBQuCqX\n\n3. suno: unas 10 canciones al día gratis, con cuenta. en el plan free no las puedes monetizar.\n→ https://t.co/pw8DVYwWft\n\n4. gamma: presentaciones con ia. te da 400 créditos al registrarte y no se reponen. luego editas a mano gratis.\n→ https://t.co/7Flm0c2SSJ\n\n5. napkin: pegas un texto y te lo convierte en un esquema visual. pide cuenta. 500 créditos cada semana, con su logo en lo que exportas.\n→ https://t.co/8Wy6xz0SVP\n\n6. remove bg: quita el fondo sin cuenta. la descarga gratis sale pequeña, tamaño avatar.\n→ https://t.co/ZWYYpIImdj\n\n7. cleanup pictures: borra personas u objetos de una foto, sin cuenta. exporta a 720 px, de sobra para redes.\n→ https://t.co/140ZyBkR3f\n\ntodas tienen clones. entra solo desde estos dominios. vas a querer guardar esto.\n\nVente al grupo de telegram para no perderte nada: \nhttps://t.co/4p5sQIdvT1",
+    "items": [
+      {
+        "name": "Gemini Notebook (NotebookLM)",
+        "url": "http://notebook.google.com",
+        "website_url": null,
+        "category": "AI & Machine Learning",
+        "conjunto": "producto",
+        "tags": [
+          "google",
+          "notebooklm",
+          "resumenes",
+          "pdf"
+        ],
+        "summary": "Herramienta de Google (antes NotebookLM) que resume PDFs subidos, responde preguntas sobre ellos y genera un pódcast.",
+        "highlights": [
+          "Sube PDFs y obtén resúmenes y preguntas",
+          "Genera un pódcast a partir de tus documentos"
+        ],
+        "entry_type": "product_showcase"
+      },
+      {
+        "name": "DeepL",
+        "url": "http://deepl.com",
+        "website_url": null,
+        "category": "Productivity & Tools",
+        "conjunto": "producto",
+        "tags": [
+          "traduccion",
+          "ia",
+          "saas"
+        ],
+        "summary": "Traductor con IA usable sin cuenta para textos cortos.",
+        "highlights": [
+          "Sin cuenta hasta 1.500 caracteres; con cuenta gratis 5.000",
+          "El plan free usa tus textos: no pegar datos privados"
+        ],
+        "entry_type": "product_showcase"
+      },
+      {
+        "name": "Suno",
+        "url": "http://suno.com",
+        "website_url": null,
+        "category": "Prompts, Art & Video",
+        "conjunto": "producto",
+        "tags": [
+          "musica",
+          "audio",
+          "ia-generativa"
+        ],
+        "summary": "Generador de canciones con IA con cuota diaria gratuita.",
+        "highlights": [
+          "Unas 10 canciones al día gratis con cuenta",
+          "En el plan free no se pueden monetizar"
+        ],
+        "entry_type": "product_showcase"
+      },
+      {
+        "name": "Gamma",
+        "url": "http://gamma.app",
+        "website_url": null,
+        "category": "Productivity & Tools",
+        "conjunto": "producto",
+        "tags": [
+          "presentaciones",
+          "ia",
+          "saas"
+        ],
+        "summary": "Crea presentaciones con IA a partir de texto.",
+        "highlights": [
+          "400 créditos al registrarse que no se reponen",
+          "Después se puede editar a mano gratis"
+        ],
+        "entry_type": "product_showcase"
+      },
+      {
+        "name": "Napkin",
+        "url": "http://napkin.ai",
+        "website_url": null,
+        "category": "Productivity & Tools",
+        "conjunto": "producto",
+        "tags": [
+          "diagramas",
+          "visualizacion",
+          "ia"
+        ],
+        "summary": "Convierte un texto pegado en un esquema o diagrama visual.",
+        "highlights": [
+          "Requiere cuenta; 500 créditos semanales",
+          "Las exportaciones gratis llevan su logo"
+        ],
+        "entry_type": "product_showcase"
+      },
+      {
+        "name": "remove.bg",
+        "url": "http://remove.bg",
+        "website_url": null,
+        "category": "Prompts, Art & Video",
+        "conjunto": "producto",
+        "tags": [
+          "imagenes",
+          "remove-background",
+          "ia"
+        ],
+        "summary": "Quita el fondo de imágenes sin necesidad de cuenta.",
+        "highlights": [
+          "Uso sin registro",
+          "La descarga gratuita sale en tamaño pequeño (avatar)"
+        ],
+        "entry_type": "product_showcase"
+      },
+      {
+        "name": "Cleanup.pictures",
+        "url": "http://cleanup.pictures",
+        "website_url": null,
+        "category": "Prompts, Art & Video",
+        "conjunto": "producto",
+        "tags": [
+          "imagenes",
+          "inpainting",
+          "edicion-foto"
+        ],
+        "summary": "Borra personas u objetos de una foto con IA, sin cuenta.",
+        "highlights": [
+          "Uso sin registro",
+          "Exporta a 720 px en el plan gratis"
+        ],
+        "entry_type": "product_showcase"
+      }
+    ]
+  },
+  {
+    "tweet_id": "2127796170940387692",
+    "text": "vibecoders, this one is for you:\n\njust found a FREE skill that completely \"unslops\" your web or mobile app:\n\nhttps://t.co/emUGNhCGtN\n\nworks with Claude Code, Codex, or basically any agent you run\n\nsend the repo to your agent &gt; install it &gt; done, looks like you hired a real https://t.co/wvWd93khjF https://t.co/0TKl8Csu1m",
+    "author_name": "Imadierich",
+    "author_handle": "0xdierich",
+    "created_at": "2026-12-01T16:05:14.000Z",
+    "urls": [
+      "http://github.com/erkamyaman/unslop-anything"
+    ],
+    "note_tweet": "vibecoders, this one is for you:\n\njust found a FREE skill that completely \"unslops\" your web or mobile app:\n\nhttps://t.co/ZeWusAUn4d\n\nworks with Claude Code, Codex, or basically any agent you run\n\nsend the repo to your agent > install it > done, looks like you hired a real designer!\n\nonly 1.6k stars right now, way too early.\n\nlook at the before/afters below:",
+    "items": [
+      {
+        "name": "Unslop Anything",
+        "url": "https://github.com/erkamyaman/unslop-anything",
+        "website_url": null,
+        "category": "Frontend & UI",
+        "conjunto": "recursos",
+        "tags": [
+          "agent-skills",
+          "ui-ux",
+          "claude-code",
+          "diseno"
+        ],
+        "summary": "Skill de agente que detecta y corrige la apariencia 'hecha por IA' en la UI/UX de apps web, móviles y sitios.",
+        "highlights": [
+          "Compatible con Claude Code, Codex y otros agentes",
+          "Se instala pasando el repo al agente",
+          "Licencia MIT, también publicado en npm"
+        ],
+        "entry_type": "tool"
+      }
+    ]
+  },
+  {
+    "tweet_id": "2127822312284291495",
+    "text": "SI TRABAJAS EN UI/UX, TEN ESTAS CINCO WEBS A MANO.\n\nPara cuando necesitas una referencia, un efecto visual o una forma distinta de resolver esa sección que no termina de convencerte.\n\nScrolltide reúne prompts de diseño y componentes con código para crear webs con escenas 3D y https://t.co/EYM8CjgBo2",
+    "author_name": "Bruno.",
+    "author_handle": "brunosolenne",
+    "created_at": "2026-12-01T17:49:06.000Z",
+    "urls": [
+      "http://scrolltide.co",
+      "http://scrollshaders.com",
+      "http://footer.design",
+      "http://cta.gallery",
+      "http://styles.refero.design"
+    ],
+    "note_tweet": "SI TRABAJAS EN UI/UX, TEN ESTAS CINCO WEBS A MANO.\n\nPara cuando necesitas una referencia, un efecto visual o una forma distinta de resolver esa sección que no termina de convencerte.\n\nScrolltide reúne prompts de diseño y componentes con código para crear webs con escenas 3D y animaciones al hacer scroll.\nhttps://t.co/HWGEvnfeAF\n\nScroll Shaders ofrece 117 shaders animados repartidos en 11 estilos para darle movimiento a tu web.\nhttps://t.co/Duzh7zHANp\n\nFooter Design es una galería para encontrar ideas y dejar de tratar el pie de página como un detalle de última hora.\nhttps://t.co/eZ7QEH2WWM\n\nCTA Gallery reúne ejemplos de llamadas a la acción para inspirar tus botones, formularios y secciones.\nhttps://t.co/IuM8e9gWrO\n\nRefero Styles permite explorar estilos de productos reales y estudiar sus colores, tipografías y componentes.\nhttps://t.co/oCaVQDhFnA\n\nGuárdalas para tu próximo proyecto. A veces una buena referencia es justo lo que necesitas para seguir.",
+    "items": [
+      {
+        "name": "Scrolltide",
+        "url": "http://scrolltide.co",
+        "website_url": null,
+        "category": "Frontend & UI",
+        "conjunto": "inspiracion",
+        "tags": [
+          "scroll-animation",
+          "3d",
+          "prompts",
+          "componentes"
+        ],
+        "summary": "Colección de prompts de diseño y componentes con código para webs con escenas 3D y animaciones al hacer scroll.",
+        "highlights": [
+          "Prompts de diseño listos para usar",
+          "Componentes con código para animación por scroll"
+        ],
+        "entry_type": "tool"
+      },
+      {
+        "name": "Scroll Shaders",
+        "url": "http://scrollshaders.com",
+        "website_url": null,
+        "category": "Frontend & UI",
+        "conjunto": "inspiracion",
+        "tags": [
+          "shaders",
+          "animacion-web",
+          "scroll"
+        ],
+        "summary": "Catálogo de shaders animados para dar movimiento a una web.",
+        "highlights": [
+          "117 shaders animados",
+          "Organizados en 11 estilos"
+        ],
+        "entry_type": "tool"
+      },
+      {
+        "name": "Footer Design",
+        "url": "http://footer.design",
+        "website_url": null,
+        "category": "Frontend & UI",
+        "conjunto": "inspiracion",
+        "tags": [
+          "galeria-ui",
+          "footer",
+          "diseno-web"
+        ],
+        "summary": "Galería de ideas para diseñar el pie de página de una web.",
+        "highlights": [
+          "Referencias visuales de footers reales",
+          "Útil para no dejar el footer para el final"
+        ],
+        "entry_type": "tool"
+      },
+      {
+        "name": "CTA Gallery",
+        "url": "http://cta.gallery",
+        "website_url": null,
+        "category": "Frontend & UI",
+        "conjunto": "inspiracion",
+        "tags": [
+          "galeria-ui",
+          "cta",
+          "conversion"
+        ],
+        "summary": "Galería de ejemplos de llamadas a la acción para botones, formularios y secciones.",
+        "highlights": [
+          "Ejemplos de CTAs reales",
+          "Inspiración para botones y formularios"
+        ],
+        "entry_type": "tool"
+      },
+      {
+        "name": "Refero Styles",
+        "url": "http://styles.refero.design",
+        "website_url": null,
+        "category": "Frontend & UI",
+        "conjunto": "inspiracion",
+        "tags": [
+          "design-systems",
+          "tipografia",
+          "colores"
+        ],
+        "summary": "Explorador de estilos de productos reales para estudiar colores, tipografías y componentes.",
+        "highlights": [
+          "Estilos extraídos de productos reales",
+          "Colores, tipografías y componentes por producto"
+        ],
+        "entry_type": "tool"
+      }
+    ]
+  },
+  {
+    "tweet_id": "2127598579753627898",
+    "text": "livekit cloud has a free tier for voice + video agents.\n- 1,000 agent-minutes a month\n- 5,000 webrtc minutes a month\n- $2.50 inference credits included\n1. go to https://t.co/0lsgJgudrW\n2. sign up for the build plan\n3. build your voice agent\n&gt; confirmed on https://t.co/Sg2SyU9IXx https://t.co/LzdPKWEAFi",
+    "author_name": "Tuong",
+    "author_handle": "Hu14951738",
+    "created_at": "2026-12-01T03:00:04.000Z",
+    "urls": [
+      "https://livekit.io",
+      "https://livekit.io/pricing"
+    ],
+    "note_tweet": null,
+    "items": [
+      {
+        "name": "LiveKit Cloud",
+        "url": "https://livekit.io",
+        "website_url": null,
+        "category": "Agentes & Protocolo MCP",
+        "conjunto": "producto",
+        "tags": [
+          "voice-agents",
+          "webrtc",
+          "video",
+          "free-tier"
+        ],
+        "summary": "Plataforma cloud para agentes de voz y video con plan gratuito (Build).",
+        "highlights": [
+          "1.000 minutos de agente y 5.000 minutos WebRTC al mes",
+          "Incluye 2,50 USD en créditos de inferencia",
+          "Precios confirmados en livekit.io/pricing"
+        ],
+        "entry_type": "product_showcase"
+      }
+    ]
+  },
+  {
+    "tweet_id": "2127787309244293262",
+    "text": "https://t.co/bXnnguv1Mm",
+    "author_name": "Kadir Uludağ",
+    "author_handle": "kadiruludag",
+    "created_at": "2026-12-01T15:30:01.000Z",
+    "urls": [
+      "https://github.com/sudo-py-dev/reclaim"
+    ],
+    "note_tweet": null,
+    "items": [
+      {
+        "name": "Reclaim",
+        "url": "https://github.com/sudo-py-dev/reclaim",
+        "website_url": null,
+        "category": "Productivity & Tools",
+        "conjunto": "recursos",
+        "tags": [
+          "rust",
+          "recuperacion-archivos",
+          "desktop"
+        ],
+        "summary": "App de escritorio en Rust para recuperar archivos borrados con descubrimiento nativo de unidades.",
+        "highlights": [
+          "Recuperación filtrada de archivos",
+          "Soporte de inglés y hebreo (RTL)"
+        ],
+        "entry_type": "tool"
+      }
+    ]
+  },
+  {
+    "tweet_id": "2127720056914051532",
+    "text": "Source 🔗: github. com/beautifulrem/tdl-next",
+    "author_name": "Ram Maheshwari",
+    "author_handle": "rammcodes",
+    "created_at": "2026-12-01T11:02:47.000Z",
+    "urls": [],
+    "note_tweet": null,
+    "items": [
+      {
+        "name": "tdl-next",
+        "url": "https://github.com/beautifulrem/tdl-next",
+        "website_url": null,
+        "category": "CLI & Terminal",
+        "conjunto": "recursos",
+        "tags": [
+          "rust",
+          "telegram",
+          "tui",
+          "cli"
+        ],
+        "summary": "Descargador, subidor y exportador de Telegram rápido y reanudable, escrito en Rust, con CLI y TUI a pantalla completa.",
+        "highlights": [
+          "Descargas reanudables",
+          "CLI y TUI",
+          "Licencia AGPL-3.0, publicado en npm"
+        ],
+        "entry_type": "tool"
+      }
+    ]
+  },
+  {
+    "tweet_id": "2127644515880333617",
+    "text": "Dayum... someone cooked a private YouTube client without Google looking over your shoulder. 🤯\n\nIt's called TubeHaus, and you can self-host it on your own server. It lets you:\n\n~ Watch YouTube without a Google account \n~ Keep subscriptions and watch history private \n~ Watch https://t.co/pyNDk7skas",
+    "author_name": "Ram Maheshwari",
+    "author_handle": "rammcodes",
+    "created_at": "2026-12-01T06:02:36.000Z",
+    "urls": [],
+    "note_tweet": "Dayum... someone cooked a private YouTube client without Google looking over your shoulder. 🤯\n\nIt's called TubeHaus, and you can self-host it on your own server. It lets you:\n\n~ Watch YouTube without a Google account \n~ Keep subscriptions and watch history private \n~ Watch without YouTube ads \n~ Download videos for offline viewing \n~ Play videos in the background \n~ Skip sponsored segments with SponsorBlock \n~ Sync your library across devices \n~ Watch live streams with real-time captions\n\nYour subscriptions, playlists and watch history can stay on your own server instead of a Google account.\n\nWorks on:\n\n~ Android and Android TV \n~ Windows \n~ macOS \n~ Linux \n~ iPhone and iPad (native app in beta)\n\nWhat a privilege to witness this :)\n\nFollow me for more amazing AI, Coding & Web Dev insights 💎",
+    "items": [
+      {
+        "name": "TubeHaus",
+        "url": "https://x.com/rammcodes/status/2127644515880333617",
+        "website_url": null,
+        "category": "Productivity & Tools",
+        "conjunto": "recursos",
+        "tags": [
+          "self-hosted",
+          "youtube",
+          "privacidad",
+          "sponsorblock"
+        ],
+        "summary": "Cliente privado de YouTube autoalojable que mantiene suscripciones e historial en tu propio servidor, sin cuenta de Google.",
+        "highlights": [
+          "Sin anuncios, con SponsorBlock y descargas offline",
+          "Sincroniza la biblioteca entre dispositivos",
+          "Android/TV, Windows, macOS, Linux; iOS en beta",
+          "El tuit no trae enlace al repo: revisar URL"
+        ],
+        "entry_type": "tool"
+      }
+    ]
+  },
+  {
+    "tweet_id": "2127761131448238247",
+    "text": "UNA ALTERNATIVA GRATIS A LOS MEJORADORES DE IMAGEN DE PAGO PERO EN LOCAL\n\nse llama upscayl. 53K estrellas. open source.\n\n→ sube la resolución de tus fotos con ia, en local\n→ no sube nada a ninguna nube y no pide cuenta\n→ windows, mac y linux (hace falta una gpu con vulkan) https://t.co/7lFmqB6q3F",
+    "author_name": "PA13L0",
+    "author_handle": "Fluyeporlaweb",
+    "created_at": "2026-12-01T13:46:00.000Z",
+    "urls": [
+      "http://upscayl.io",
+      "http://upscayl.org",
+      "https://github.com/upscayl/upscayl"
+    ],
+    "note_tweet": "UNA ALTERNATIVA GRATIS A LOS MEJORADORES DE IMAGEN DE PAGO PERO EN LOCAL\n\nse llama upscayl. 53K estrellas. open source.\n\n→ sube la resolución de tus fotos con ia, en local\n→ no sube nada a ninguna nube y no pide cuenta\n→ windows, mac y linux (hace falta una gpu con vulkan)\n\nojo: https://t.co/lR5SE1zaDq está marcada como estafa. la oficial es https://t.co/juKWTMC7xQ o el repo:\n\nhttps://t.co/Fex3y9hZ5i",
+    "items": [
+      {
+        "name": "Upscayl",
+        "url": "https://github.com/upscayl/upscayl",
+        "website_url": "http://upscayl.org",
+        "category": "Prompts, Art & Video",
+        "conjunto": "recursos",
+        "tags": [
+          "upscaling",
+          "imagenes",
+          "open-source",
+          "vulkan"
+        ],
+        "summary": "Escalador de imágenes con IA, open source y local, para Windows, macOS y Linux.",
+        "highlights": [
+          "Procesa todo en local, sin cuenta ni nube",
+          "Requiere GPU con Vulkan",
+          "Ojo: upscayl.io está marcado como estafa; la oficial es upscayl.org"
+        ],
+        "entry_type": "tool"
+      }
+    ]
+  },
+  {
+    "tweet_id": "2127880900272652364",
+    "text": "Los 10 mejores skills de diseño para Claude, ordenados por estrellas en GitHub 👇\n\nGuía de UI/UX para cualquier stack\nhttps://t.co/4INqocuAz0\n\nDiseño web que no parece de plantilla\nhttps://t.co/GznH7As2Gc\n\nDe idea a diagrama\nhttps://t.co/DVqfby1m3h\n\n45 estilos de diagrama https://t.co/1sreA4pjfE",
+    "author_name": "Lucas",
+    "author_handle": "lucass0x",
+    "created_at": "2026-12-01T21:41:55.000Z",
+    "urls": [
+      "http://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "http://github.com/Leonxlnx/taste-skill",
+      "http://github.com/tt-a1i/archify",
+      "http://github.com/cathrynlavery/diagram-design",
+      "http://github.com/Nutlope/hallmark",
+      "http://github.com/JCodesMore/ai-website-cloner-template",
+      "http://github.com/zarazhangrui/frontend-slides",
+      "http://github.com/jakubkrehel/skills",
+      "http://github.com/oso95/scroll-world",
+      "http://github.com/google-labs-code/stitch-skills"
+    ],
+    "note_tweet": "Los 10 mejores skills de diseño para Claude, ordenados por estrellas en GitHub 👇\n\nGuía de UI/UX para cualquier stack\nhttps://t.co/E344JfkZkv\n\nDiseño web que no parece de plantilla\nhttps://t.co/lnZyxZnr1A\n\nDe idea a diagrama\nhttps://t.co/sWQL0QBwxx\n\n45 estilos de diagrama editorial\nhttps://t.co/D1FMXeHatf\n\nWebs que no parecen hechas con IA\nhttps://t.co/eGC07cPs8l\n\nClona cualquier web a partir de su URL\nhttps://t.co/7ub3KgPeTO\n\nPresentaciones en HTML\nhttps://t.co/WmVv8AcfgV\n\nSkills para interfaces más pulidas\nhttps://t.co/kl2uEoeyPA\n\nLandings con scroll tipo vuelo\nhttps://t.co/DprMulAI5r\n\nSkills para Google Stitch\nhttps://t.co/veOLPtNg5p\n\n🔖 Guárdalo antes de tu próximo proyecto con Claude.",
+    "items": [
+      {
+        "name": "UI UX Pro Max Skill",
+        "url": "http://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+        "website_url": null,
+        "category": "Frontend & UI",
+        "conjunto": "recursos",
+        "tags": [
+          "agent-skills",
+          "ui-ux",
+          "claude"
+        ],
+        "summary": "Skill de IA con inteligencia de diseño para construir UI/UX profesional en cualquier stack.",
+        "highlights": [
+          "Guía de UI/UX multiplataforma",
+          "Skill para Claude y otros agentes"
+        ],
+        "entry_type": "tool"
+      },
+      {
+        "name": "Taste Skill",
+        "url": "http://github.com/Leonxlnx/taste-skill",
+        "website_url": null,
+        "category": "Frontend & UI",
+        "conjunto": "recursos",
+        "tags": [
+          "agent-skills",
+          "diseno-web",
+          "claude-code"
+        ],
+        "summary": "Skills que dan 'gusto' de diseño a agentes de código: dirección de arte, imágenes de referencia y chequeo en navegador.",
+        "highlights": [
+          "Evita páginas genéricas hechas con IA",
+          "Revisión visual en navegador"
+        ],
+        "entry_type": "tool"
+      },
+      {
+        "name": "Archify",
+        "url": "http://github.com/tt-a1i/archify",
+        "website_url": null,
+        "category": "Agentes & Protocolo MCP",
+        "conjunto": "recursos",
+        "tags": [
+          "agent-skills",
+          "diagramas",
+          "arquitectura"
+        ],
+        "summary": "Skill de agente que convierte una idea, plan o codebase en un diagrama interactivo o respuesta de una página.",
+        "highlights": [
+          "10 tipos de diagrama y diagnóstico de arquitectura",
+          "Walkthroughs de PR; funciona con Claude Code, Codex y Cursor"
+        ],
+        "entry_type": "tool"
+      },
+      {
+        "name": "Diagram Design",
+        "url": "http://github.com/cathrynlavery/diagram-design",
+        "website_url": null,
+        "category": "Agentes & Protocolo MCP",
+        "conjunto": "recursos",
+        "tags": [
+          "agent-skills",
+          "diagramas",
+          "svg"
+        ],
+        "summary": "Skill de diseño editorial de diagramas para agentes de código, en HTML + SVG autocontenido.",
+        "highlights": [
+          "Decenas de tipos de diagrama editorial",
+          "Sin Mermaid; HTML + SVG autocontenido"
+        ],
+        "entry_type": "tool"
+      },
+      {
+        "name": "Hallmark",
+        "url": "http://github.com/Nutlope/hallmark",
+        "website_url": null,
+        "category": "Frontend & UI",
+        "conjunto": "recursos",
+        "tags": [
+          "agent-skills",
+          "diseno-web",
+          "claude-code"
+        ],
+        "summary": "Skill anti 'AI slop' para que las webs hechas con Claude Code, Cursor o Codex no parezcan generadas por IA.",
+        "highlights": [
+          "Pensada para Claude Code, Cursor y Codex",
+          "Enfoque en diseño distintivo"
+        ],
+        "entry_type": "tool"
+      },
+      {
+        "name": "AI Website Cloner Template",
+        "url": "http://github.com/JCodesMore/ai-website-cloner-template",
+        "website_url": null,
+        "category": "Agentes & Protocolo MCP",
+        "conjunto": "recursos",
+        "tags": [
+          "agentes",
+          "clonado-web",
+          "typescript"
+        ],
+        "summary": "Plantilla para clonar cualquier web a partir de su URL usando agentes de código.",
+        "highlights": [
+          "Clonado con un solo comando",
+          "Basado en agentes de código de IA"
+        ],
+        "entry_type": "tool"
+      },
+      {
+        "name": "Frontend Slides",
+        "url": "http://github.com/zarazhangrui/frontend-slides",
+        "website_url": null,
+        "category": "Frontend & UI",
+        "conjunto": "recursos",
+        "tags": [
+          "agent-skills",
+          "presentaciones",
+          "html"
+        ],
+        "summary": "Skill para crear presentaciones en HTML usando las capacidades frontend de un agente de código.",
+        "highlights": [
+          "Slides web generadas por el agente",
+          "Licencia MIT"
+        ],
+        "entry_type": "tool"
+      },
+      {
+        "name": "Jakub Krehel Skills",
+        "url": "http://github.com/jakubkrehel/skills",
+        "website_url": null,
+        "category": "Frontend & UI",
+        "conjunto": "recursos",
+        "tags": [
+          "agent-skills",
+          "ui",
+          "interfaces"
+        ],
+        "summary": "Colección de skills de agente para construir interfaces más pulidas.",
+        "highlights": [
+          "Varias skills de UI en un repo",
+          "Licencia MIT"
+        ],
+        "entry_type": "tool"
+      },
+      {
+        "name": "Scroll World",
+        "url": "http://github.com/oso95/scroll-world",
+        "website_url": null,
+        "category": "Frontend & UI",
+        "conjunto": "recursos",
+        "tags": [
+          "agent-skills",
+          "3d",
+          "landing-page",
+          "scroll"
+        ],
+        "summary": "Skill que convierte una marca en una landing page de mundo 3D navegable con scroll.",
+        "highlights": [
+          "Landings tipo vuelo con scroll",
+          "Licencia MIT"
+        ],
+        "entry_type": "tool"
+      },
+      {
+        "name": "Stitch Skills",
+        "url": "http://github.com/google-labs-code/stitch-skills",
+        "website_url": null,
+        "category": "Agentes & Protocolo MCP",
+        "conjunto": "recursos",
+        "tags": [
+          "agent-skills",
+          "mcp",
+          "google-stitch"
+        ],
+        "summary": "Librería de Agent Skills de Google para trabajar con el servidor MCP de Stitch.",
+        "highlights": [
+          "Sigue el estándar abierto de Agent Skills",
+          "Compatible con Gemini CLI, Claude Code, Cursor y Antigravity"
+        ],
+        "entry_type": "tool"
+      }
+    ]
+  },
+  {
+    "tweet_id": "2127809458525077826",
+    "text": "6 free open source tools that do the job of someone you'd pay\n\n1. Nod → your assistant. Chases invoices, preps your calls and cancels free trials\n\n2. Meetily → your note-taker. Transcribes and summarizes meetings on your laptop\n\n3. AutoClip → your video editor. Turns long https://t.co/C4Udp1Ebvo",
+    "author_name": "Alex Veremeyenko",
+    "author_handle": "alex_verem",
+    "created_at": "2026-12-01T16:58:02.000Z",
+    "urls": [],
+    "note_tweet": "6 free open source tools that do the job of someone you'd pay\n\n1. Nod → your assistant. Chases invoices, preps your calls and cancels free trials\n\n2. Meetily → your note-taker. Transcribes and summarizes meetings on your laptop\n\n3. AutoClip → your video editor. Turns long videos into short clips with captions\n\n4. Khoj → your researcher. Answers questions from the web and your own files\n\n5. Sure → your money manager. Tracks every account and budget\n\n6. Vane → your search engine. Answers with sources, like Perplexity\n\nUse these with no monthly fees and your meetings, files and money stay on your machine.\n\n(Bookmark this)",
+    "items": [
+      {
+        "name": "6 herramientas open source que reemplazan servicios de pago",
+        "url": "https://x.com/alex_verem/status/2127809458525077826",
+        "website_url": null,
+        "category": "Productivity & Tools",
+        "conjunto": "consejos",
+        "tags": [
+          "open-source",
+          "self-hosted",
+          "productividad"
+        ],
+        "summary": "Lista de herramientas open source locales que cubren tareas de asistente, notas, video, investigación, finanzas y búsqueda.",
+        "highlights": [
+          "Nod (asistente), Meetily (notas de reuniones), AutoClip (clips de video)",
+          "Khoj (investigador), Sure (finanzas), Vane (buscador con fuentes)",
+          "El tuit no trae enlaces a cada herramienta: revisar"
+        ],
+        "entry_type": "tech_tip"
+      }
+    ]
+  },
+  {
+    "tweet_id": "2127842385350861209",
+    "text": "Si buscas formas de monetizar contenido original en formato corto sin grabar ni editar nada, échale un ojo a esto!!\n\nLiteralmente hicieron una fábrica de contenido en automático jajaja tamos locos ya\n\nA esta plataforma le das una línea de historia y un equipo de IA hace el https://t.co/59TLp3MFSM",
+    "author_name": "Erick",
+    "author_handle": "ErickSky",
+    "created_at": "2026-12-01T19:08:52.000Z",
+    "urls": [
+      "https://twitter.com/usenaive/status/2127833438946533511"
+    ],
+    "note_tweet": "Si buscas formas de monetizar contenido original en formato corto sin grabar ni editar nada, échale un ojo a esto!!\n\nLiteralmente hicieron una fábrica de contenido en automático jajaja tamos locos ya\n\nA esta plataforma le das una línea de historia y un equipo de IA hace el showrunner, el casting (mismo elenco en todos los episodios), la dirección, genera los de 30 segundos con cliffhanger y los publica automáticamente en TikTok, Instagram y YouTube.\n\nUno solo debe aprobar el piloto y el resto sale solo, uno al día.",
+    "items": [
+      {
+        "name": "Fábrica de series cortas con IA (@usenaive)",
+        "url": "https://twitter.com/usenaive/status/2127833438946533511",
+        "website_url": null,
+        "category": "Prompts, Art & Video",
+        "conjunto": "producto",
+        "tags": [
+          "video-ia",
+          "contenido-corto",
+          "automatizacion"
+        ],
+        "summary": "Plataforma que, a partir de una línea de historia, genera con un equipo de IA episodios de 30 segundos y los publica en TikTok, Instagram y YouTube.",
+        "highlights": [
+          "Showrunner, casting fijo y dirección hechos por IA",
+          "Episodios diarios con cliffhanger tras aprobar el piloto",
+          "Nombre exacto del producto no aparece en el tuit: revisar"
+        ],
+        "entry_type": "product_showcase"
+      }
+    ]
+  },
+  {
+    "tweet_id": "2127666429571010831",
+    "text": "5 must-know sites for AI coders.\n\nhttps://t.co/smnYxlhDMb - AI skill for 3D sprites\n\nhttps://t.co/nW2b6ucQeZ - Full-stack hosting for Python, PHP, JavaScript\n\nhttps://t.co/Oq13sNxVLI - Modern frontend guidance for agents\n\nhttps://t.co/9W5dxqiGO8 - Open-source agentic coding https://t.co/j52WbuVV7J",
+    "author_name": "Csaba Kissi",
+    "author_handle": "csaba_kissi",
+    "created_at": "2026-12-01T07:29:41.000Z",
+    "urls": [
+      "http://github.com/danielwh2/sprite-stacking",
+      "http://sevalla.com",
+      "http://github.com/GoogleChrome/modern-web-guidance",
+      "http://github.com/obra/superpowers",
+      "http://sqrap.com"
+    ],
+    "note_tweet": "5 must-know sites for AI coders.\n\nhttps://t.co/ejh0YkWXAN - AI skill for 3D sprites\n\nhttps://t.co/QfIg7QY7Sn - Full-stack hosting for Python, PHP, JavaScript\n\nhttps://t.co/Lhx0zLDWbn - Modern frontend guidance for agents\n\nhttps://t.co/7y5EJ4p7HI - Open-source agentic coding framework\n\nhttps://t.co/1I6UgfzoMV - Free AI-friendly design inspiration",
+    "items": [
+      {
+        "name": "Sprite Stacking",
+        "url": "https://github.com/danielwh2/sprite-stacking",
+        "website_url": null,
+        "category": "Prompts, Art & Video",
+        "conjunto": "recursos",
+        "tags": [
+          "agent-skills",
+          "pixel-art",
+          "3d",
+          "sprites"
+        ],
+        "summary": "Skill de agente que convierte cuatro vistas de pixel art en sprites fake-3D que se pueden girar.",
+        "highlights": [
+          "Compatible con Claude Code, Codex, Cursor, Gemini CLI y más",
+          "Licencia MIT"
+        ],
+        "entry_type": "tool"
+      },
+      {
+        "name": "Sevalla",
+        "url": "https://sevalla.com",
+        "website_url": null,
+        "category": "DevOps & Cloud",
+        "conjunto": "producto",
+        "tags": [
+          "hosting",
+          "paas",
+          "python",
+          "php"
+        ],
+        "summary": "Hosting full-stack para aplicaciones Python, PHP y JavaScript.",
+        "highlights": [
+          "Soporta Python, PHP y JavaScript",
+          "Recomendado para quienes programan con IA"
+        ],
+        "entry_type": "product_showcase"
+      },
+      {
+        "name": "Modern Web Guidance",
+        "url": "https://github.com/GoogleChrome/modern-web-guidance",
+        "website_url": null,
+        "category": "Frontend & UI",
+        "conjunto": "recursos",
+        "tags": [
+          "agentes",
+          "buenas-practicas",
+          "web-platform"
+        ],
+        "summary": "Guía de Google Chrome para mantener a los agentes de código al día con las mejores prácticas web modernas.",
+        "highlights": [
+          "Mantenido por GoogleChrome",
+          "Pensado para agentes de código"
+        ],
+        "entry_type": "tool"
+      },
+      {
+        "name": "Superpowers",
+        "url": "https://github.com/obra/superpowers",
+        "website_url": null,
+        "category": "Agentes & Protocolo MCP",
+        "conjunto": "recursos",
+        "tags": [
+          "agent-skills",
+          "metodologia",
+          "claude-code"
+        ],
+        "summary": "Framework de skills agénticas y metodología de desarrollo de software para agentes de código.",
+        "highlights": [
+          "Framework de skills open source",
+          "Metodología de desarrollo incluida"
+        ],
+        "entry_type": "tool"
+      },
+      {
+        "name": "Sqrap",
+        "url": "http://sqrap.com",
+        "website_url": null,
+        "category": "Frontend & UI",
+        "conjunto": "inspiracion",
+        "tags": [
+          "inspiracion-diseno",
+          "ia",
+          "galeria-ui"
+        ],
+        "summary": "Inspiración de diseño gratuita y amigable para usar con IA.",
+        "highlights": [
+          "Gratis",
+          "Pensada para flujos con IA"
+        ],
+        "entry_type": "tool"
+      }
+    ]
+  },
+  {
+    "tweet_id": "2127689223843008699",
+    "text": "Enlace al repo 👇🏼https://t.co/1LenbcIETa",
+    "author_name": "José Siles | AI | Data",
+    "author_handle": "josesilesdata",
+    "created_at": "2026-12-01T09:00:16.000Z",
+    "urls": [
+      "https://github.com/n8n-io/nod"
+    ],
+    "note_tweet": null,
+    "items": [
+      {
+        "name": "Nod",
+        "url": "https://github.com/n8n-io/nod",
+        "website_url": null,
+        "category": "Agentes & Protocolo MCP",
+        "conjunto": "recursos",
+        "tags": [
+          "agentes",
+          "n8n",
+          "typescript",
+          "automatizacion"
+        ],
+        "summary": "Agente personal open source de n8n con su propio computador que actúa en webs reales y pide confirmación antes de actuar.",
+        "highlights": [
+          "Persigue facturas, prepara llamadas y cancela pruebas gratis",
+          "Corre en tu máquina con el modelo que elijas",
+          "Licencia Apache-2.0"
+        ],
+        "entry_type": "tool"
+      }
+    ]
+  },
+  {
+    "tweet_id": "2127583462576337234",
+    "text": "sandscale gives AI agents a free cloud sandbox.\n- 100 vcpu-hours a month, free\n- run 3 boxes at once\n- no card needed\n1. go to https://t.co/w1siVyJ5ga\n2. sign up free\n3. spin up a box for your agent\n&gt; free tier confirmed on https://t.co/w1siVyJ5ga https://t.co/ktsCoNt8jw",
+    "author_name": "Tuong",
+    "author_handle": "Hu14951738",
+    "created_at": "2026-12-01T02:00:00.000Z",
+    "urls": [
+      "https://sandscale.dev"
+    ],
+    "note_tweet": null,
+    "items": [
+      {
+        "name": "Sandscale",
+        "url": "https://sandscale.dev",
+        "website_url": null,
+        "category": "DevOps & Cloud",
+        "conjunto": "producto",
+        "tags": [
+          "sandbox",
+          "agentes",
+          "cloud",
+          "free-tier"
+        ],
+        "summary": "Sandboxes en la nube para agentes de IA con plan gratuito.",
+        "highlights": [
+          "100 vCPU-horas al mes gratis",
+          "Hasta 3 cajas a la vez, sin tarjeta"
+        ],
+        "entry_type": "product_showcase"
+      }
+    ]
+  },
+  {
+    "tweet_id": "2127681640289984789",
+    "text": "Pulls up the exact timestamp for any spoken word, check it out ⏱️ 👇\nhttps://t.co/ezBiPmxZeH by @grayhatpk",
+    "author_name": "AlternativeTo",
+    "author_handle": "AlternativeTo",
+    "created_at": "2026-12-01T08:30:08.000Z",
+    "urls": [
+      "https://alternativeto.net/software/vidxp/about/"
+    ],
+    "note_tweet": null,
+    "items": [
+      {
+        "name": "VidXP",
+        "url": "https://alternativeto.net/software/vidxp/about/",
+        "website_url": null,
+        "category": "Prompts, Art & Video",
+        "conjunto": "producto",
+        "tags": [
+          "video",
+          "transcripcion",
+          "busqueda"
+        ],
+        "summary": "Herramienta que localiza el timestamp exacto de cualquier palabra hablada en un video.",
+        "highlights": [
+          "Búsqueda por palabra hablada",
+          "Listada en AlternativeTo"
+        ],
+        "entry_type": "product_showcase"
+      }
+    ]
+  },
+  {
+    "tweet_id": "2127508040735957029",
+    "text": "I literally make a new animation every day now, these 16 GitHub repos are my secret\n\nthis is f*cking gold for Fable 5.2 and Opus 5.5 users\n\nLaunches. Explainers. Films. Characters. Motion. Taste.\n\nhuashu-motion → launch films that write their own music\nhttps://t.co/yHMtZdXp03 https://t.co/LifouMoaAz https://t.co/TOf0bwiAyu",
+    "author_name": "Florence",
+    "author_handle": "flxrnc",
+    "created_at": "2026-11-30T21:00:18.000Z",
+    "urls": [
+      "http://github.com/alchaincyf/huashu-motion",
+      "http://github.com/Vincentwei1021/anything2explainer",
+      "http://github.com/feitangyuan/onetake",
+      "http://github.com/lemomo-ai/Lemo-Opuscar",
+      "http://github.com/alexgreensh/anidoodle",
+      "http://github.com/JDhruv14/line-art-animation",
+      "http://github.com/greensock/GSAP",
+      "http://github.com/mrdoob/three.js",
+      "http://github.com/ahujasid/mcp-for-blender",
+      "http://github.com/heygen-com/hyperframes",
+      "http://github.com/remotion-dev/remotion",
+      "http://github.com/remotion-dev/skills",
+      "http://github.com/pbakaus/impeccable",
+      "http://github.com/Leonxlnx/taste-skill",
+      "http://github.com/Nutlope/hallmark",
+      "http://github.com/FFmpeg/FFmpeg"
+    ],
+    "note_tweet": "I literally make a new animation every day now, these 16 GitHub repos are my secret\n\nthis is f*cking gold for Fable 5.2 and Opus 5.5 users\n\nLaunches. Explainers. Films. Characters. Motion. Taste.\n\nhuashu-motion → launch films that write their own music\nhttps://t.co/lOWA4YO7VW\n\nanything2explainer → pick a topic, get a narrated explainer\nhttps://t.co/yUEqO4bT3E\n\nonetake → the whole piece in one unbroken camera move\nhttps://t.co/gzUJEhM1qt\n\nLemo-Opuscar → 99 film looks your agent can shoot in code\nhttps://t.co/a4finhLxtI\n\nanidoodle → doodles and loops, all in code\nhttps://t.co/Mn9hqf9hGs\n\nline-art-animation → hand-drawn ink characters that walk, ride and react\nhttps://t.co/xltYQ9gCDh\n\nGSAP → timelines that make every move smooth\nhttps://t.co/8B97Y23r9O\n\nThree.js → 3D shots straight from a web page\nhttps://t.co/BgbvnRdkK1\n\nBlender MCP → Claude does the heavy 3D lifting in Blender\nhttps://t.co/QWCqTa1DGA\n\nHyperFrames → build in HTML, deliver as video\nhttps://t.co/dOZZVJZWfo\n\nRemotion → videos you can edit like a web page\nhttps://t.co/znpMp7SXCQ\n\nRemotion Skills → your agent learns video the official way\nhttps://t.co/eNG5a2boyK\n\nImpeccable → a final polish pass on every frame\nhttps://t.co/LUVwZwP3zM\n\nTaste Skill → gives your agent a real sense of style\nhttps://t.co/wFIFNz34sX\n\nHallmark → no AI look, ever\nhttps://t.co/xIVofZdM9u\n\nFFmpeg → exports a clean MP4 every time\nhttps://t.co/HlJpuzRBcV\n\nTopic → script → motion → score → post.\n\nBookmark this, then the guide below shows how to make your first animation today ↓",
+    "items": [
+      {
+        "name": "Huashu Motion",
+        "url": "http://github.com/alchaincyf/huashu-motion",
+        "website_url": null,
+        "category": "Prompts, Art & Video",
+        "conjunto": "recursos",
+        "tags": [
+          "agent-skills",
+          "motion-graphics",
+          "video"
+        ],
+        "summary": "Skill para que un agente de código produzca vídeos de lanzamiento con música propia y edición señalando el frame.",
+        "highlights": [
+          "Compone la música del vídeo",
+          "Se corrige apuntando al fotograma"
+        ],
+        "entry_type": "tool"
+      },
+      {
+        "name": "anything2explainer",
+        "url": "http://github.com/Vincentwei1021/anything2explainer",
+        "website_url": null,
+        "category": "Prompts, Art & Video",
+        "conjunto": "recursos",
+        "tags": [
+          "remotion",
+          "video",
+          "tts",
+          "claude-code"
+        ],
+        "summary": "Skill de Claude Code/Codex que convierte un tema en un vídeo explicativo narrado con motion graphics hechos en Remotion.",
+        "highlights": [
+          "Voz TTS, subtítulos y barra de capítulos",
+          "Todo el frame dibujado en código"
+        ],
+        "entry_type": "tool"
+      },
+      {
+        "name": "OneTake",
+        "url": "http://github.com/feitangyuan/onetake",
+        "website_url": null,
+        "category": "Prompts, Art & Video",
+        "conjunto": "recursos",
+        "tags": [
+          "motion-graphics",
+          "video",
+          "agentes"
+        ],
+        "summary": "Vídeos motion de un solo plano continuo para lanzamientos y demos, hechos con un agente de código.",
+        "highlights": [
+          "Cámara continua sin cortes",
+          "Pensado para launch films y demos"
+        ],
+        "entry_type": "tool"
+      },
+      {
+        "name": "Lemo-Opuscar",
+        "url": "http://github.com/lemomo-ai/Lemo-Opuscar",
+        "website_url": null,
+        "category": "Prompts, Art & Video",
+        "conjunto": "recursos",
+        "tags": [
+          "claude-code",
+          "estilos-video",
+          "prompts"
+        ],
+        "summary": "Caja de estilos cinematográficos hechos en código para Claude Code: 99 listos y los tuyos propios.",
+        "highlights": [
+          "Cada estilo es un prompt más una película demo",
+          "Sin modelo de vídeo, todo en código"
+        ],
+        "entry_type": "tool"
+      },
+      {
+        "name": "anidoodle",
+        "url": "http://github.com/alexgreensh/anidoodle",
+        "website_url": null,
+        "category": "Prompts, Art & Video",
+        "conjunto": "recursos",
+        "tags": [
+          "animacion",
+          "arte-generativo",
+          "typescript"
+        ],
+        "summary": "Arte y animación escritos como código: ilustraciones, loops, arte web interactivo y vídeos.",
+        "highlights": [
+          "Docenas de estilos",
+          "Render idéntico en cada ejecución"
+        ],
+        "entry_type": "tool"
+      },
+      {
+        "name": "Line Art Animation",
+        "url": "http://github.com/JDhruv14/line-art-animation",
+        "website_url": null,
+        "category": "Frontend & UI",
+        "conjunto": "recursos",
+        "tags": [
+          "svg",
+          "animacion",
+          "claude",
+          "typescript"
+        ],
+        "summary": "Skill de Claude y librería TypeScript de componentes SVG animados con personajes de tinta.",
+        "highlights": [
+          "Figuras que caminan y reaccionan",
+          "Escenas con ciclo día/noche"
+        ],
+        "entry_type": "tool"
+      },
+      {
+        "name": "GSAP",
+        "url": "http://github.com/greensock/GSAP",
+        "website_url": null,
+        "category": "Frontend & UI",
+        "conjunto": "recursos",
+        "tags": [
+          "animacion-web",
+          "javascript",
+          "timelines"
+        ],
+        "summary": "Librería JavaScript de animación con timelines para movimientos fluidos en la web.",
+        "highlights": [
+          "Timelines de animación",
+          "Estándar en motion web"
+        ],
+        "entry_type": "tool"
+      },
+      {
+        "name": "Three.js",
+        "url": "http://github.com/mrdoob/three.js",
+        "website_url": null,
+        "category": "Prompts, Art & Video",
+        "conjunto": "recursos",
+        "tags": [
+          "3d",
+          "webgl",
+          "javascript"
+        ],
+        "summary": "Librería JavaScript para gráficos 3D en el navegador.",
+        "highlights": [
+          "Escenas 3D desde una página web",
+          "WebGL"
+        ],
+        "entry_type": "tool"
+      },
+      {
+        "name": "Blender MCP",
+        "url": "http://github.com/ahujasid/mcp-for-blender",
+        "website_url": null,
+        "category": "Agentes & Protocolo MCP",
+        "conjunto": "recursos",
+        "tags": [
+          "mcp",
+          "blender",
+          "3d"
+        ],
+        "summary": "Plugin comunitario para controlar Blender con cualquier LLM vía MCP.",
+        "highlights": [
+          "Claude hace el trabajo 3D en Blender",
+          "No afiliado a la Blender Foundation"
+        ],
+        "entry_type": "tool"
+      },
+      {
+        "name": "HyperFrames",
+        "url": "http://github.com/heygen-com/hyperframes",
+        "website_url": null,
+        "category": "Prompts, Art & Video",
+        "conjunto": "recursos",
+        "tags": [
+          "video",
+          "html",
+          "claude-code"
+        ],
+        "summary": "Editor de vídeo open source de HeyGen: escribes HTML y renderizas MP4, con Claude Code, Codex o su app Studio.",
+        "highlights": [
+          "HTML a MP4",
+          "Licencia Apache-2.0"
+        ],
+        "entry_type": "tool"
+      },
+      {
+        "name": "Remotion",
+        "url": "http://github.com/remotion-dev/remotion",
+        "website_url": null,
+        "category": "Prompts, Art & Video",
+        "conjunto": "recursos",
+        "tags": [
+          "react",
+          "video",
+          "programmatic-video"
+        ],
+        "summary": "Framework para crear vídeos programáticamente con React, editables como una web.",
+        "highlights": [
+          "Vídeo como código",
+          "Basado en React"
+        ],
+        "entry_type": "tool"
+      },
+      {
+        "name": "Remotion Skills",
+        "url": "http://github.com/remotion-dev/skills",
+        "website_url": null,
+        "category": "Agentes & Protocolo MCP",
+        "conjunto": "recursos",
+        "tags": [
+          "agent-skills",
+          "remotion",
+          "video"
+        ],
+        "summary": "Agent Skills oficiales de Remotion para que el agente aprenda a hacer vídeo.",
+        "highlights": [
+          "Skills oficiales del equipo de Remotion",
+          "Para agentes de código"
+        ],
+        "entry_type": "tool"
+      },
+      {
+        "name": "Impeccable",
+        "url": "http://github.com/pbakaus/impeccable",
+        "website_url": null,
+        "category": "Frontend & UI",
+        "conjunto": "recursos",
+        "tags": [
+          "agent-skills",
+          "diseno",
+          "ui"
+        ],
+        "summary": "Vocabulario de diseño para agentes de código: pulir, criticar y auditar para detectar 'AI slop'.",
+        "highlights": [
+          "Comandos polish/bolder/critique/audit",
+          "Licencia Apache-2.0"
+        ],
+        "entry_type": "tool"
+      },
+      {
+        "name": "Taste Skill",
+        "url": "http://github.com/Leonxlnx/taste-skill",
+        "website_url": null,
+        "category": "Frontend & UI",
+        "conjunto": "recursos",
+        "tags": [
+          "agent-skills",
+          "diseno-web",
+          "claude-code"
+        ],
+        "summary": "Skills que dan 'gusto' de diseño a agentes de código: dirección de arte, imágenes de referencia y chequeo en navegador.",
+        "highlights": [
+          "Evita páginas genéricas hechas con IA",
+          "Revisión visual en navegador"
+        ],
+        "entry_type": "tool"
+      },
+      {
+        "name": "Hallmark",
+        "url": "http://github.com/Nutlope/hallmark",
+        "website_url": null,
+        "category": "Frontend & UI",
+        "conjunto": "recursos",
+        "tags": [
+          "agent-skills",
+          "diseno-web",
+          "claude-code"
+        ],
+        "summary": "Skill anti 'AI slop' para que las webs hechas con Claude Code, Cursor o Codex no parezcan generadas por IA.",
+        "highlights": [
+          "Pensada para Claude Code, Cursor y Codex",
+          "Enfoque en diseño distintivo"
+        ],
+        "entry_type": "tool"
+      },
+      {
+        "name": "FFmpeg",
+        "url": "http://github.com/FFmpeg/FFmpeg",
+        "website_url": null,
+        "category": "Prompts, Art & Video",
+        "conjunto": "recursos",
+        "tags": [
+          "video",
+          "cli",
+          "encoding"
+        ],
+        "summary": "Herramienta y librerías para procesar, convertir y exportar audio y vídeo.",
+        "highlights": [
+          "Exporta MP4 limpios",
+          "Estándar de facto en encoding"
+        ],
+        "entry_type": "tool"
+      }
+    ]
+  },
+  {
+    "tweet_id": "2127735261442257100",
+    "text": "Rebuilds objects from reference images as code-only, procedural Three.js models.\n\nhttps://t.co/N2TTcb9vGa https://t.co/0EOV0MjJ1b",
+    "author_name": "Tom Dörr",
+    "author_handle": "tom_doerr",
+    "created_at": "2026-12-01T12:03:12.000Z",
+    "urls": [
+      "https://github.com/img2threejs/img2threejs"
+    ],
+    "note_tweet": null,
+    "items": [
+      {
+        "name": "img2threejs",
+        "url": "https://github.com/img2threejs/img2threejs",
+        "website_url": null,
+        "category": "Prompts, Art & Video",
+        "conjunto": "recursos",
+        "tags": [
+          "threejs",
+          "3d",
+          "image-to-3d"
+        ],
+        "summary": "Reconstruye el objeto de una imagen de referencia como un modelo Three.js procedural hecho solo con código.",
+        "highlights": [
+          "Modelos listos para animar",
+          "Enfoque eficiente en tokens",
+          "Licencia Apache-2.0"
+        ],
+        "entry_type": "tool"
+      }
+    ]
+  },
+  {
+    "tweet_id": "2127471860266746147",
+    "text": "F*CK YES... an AI agent that clicks, types and fills out forms for you, right in your browser's side panel\n\nhttps://t.co/gEIGH72lIJ\n\nfree, open source, works in Chrome, Firefox and Edge, and runs fully offline on a local model!!!\n\nBookmark this for later….",
+    "author_name": "MIKE",
+    "author_handle": "mikenevermiss",
+    "created_at": "2026-11-30T18:36:32.000Z",
+    "urls": [
+      "https://github.com/webbrain-one/webbrain"
+    ],
+    "note_tweet": null,
+    "items": [
+      {
+        "name": "WebBrain",
+        "url": "https://github.com/webbrain-one/webbrain",
+        "website_url": null,
+        "category": "Agentes & Protocolo MCP",
+        "conjunto": "recursos",
+        "tags": [
+          "browser-agent",
+          "extension",
+          "llm-local"
+        ],
+        "summary": "Agente de IA open source en el panel lateral del navegador que hace clics, escribe y rellena formularios.",
+        "highlights": [
+          "Chrome, Firefox y Edge",
+          "Funciona offline con un modelo local"
+        ],
+        "entry_type": "tool"
+      }
+    ]
+  },
+  {
+    "tweet_id": "2127669178224226700",
+    "text": "Source 🔗: github. com/heartleo/zlib",
+    "author_name": "Ram Maheshwari",
+    "author_handle": "rammcodes",
+    "created_at": "2026-12-01T07:40:36.000Z",
+    "urls": [],
+    "note_tweet": null,
+    "items": [
+      {
+        "name": "zlib CLI",
+        "url": "https://github.com/heartleo/zlib",
+        "website_url": null,
+        "category": "CLI & Terminal",
+        "conjunto": "recursos",
+        "tags": [
+          "go",
+          "cli",
+          "ebooks",
+          "agentes"
+        ],
+        "summary": "CLI en Go para Z-Library: buscar, descargar y enviar libros a Kindle y WeRead, integrable con agentes de IA.",
+        "highlights": [
+          "Envío a Kindle y WeRead",
+          "Integración con agentes de IA",
+          "Licencia MIT"
+        ],
+        "entry_type": "tool"
+      }
+    ]
+  },
+  {
+    "tweet_id": "2127784705621905888",
+    "text": "Captae - 开源、跨平台的本地媒体下载与管理工具。 支持 macOS、Windows 和 Linux。\n\n👉 https://t.co/qOgyvU4NV1\n\n它不只是一个视频下载器，而是把 视频下载、媒体素材库、格式转换、视频剪辑、字幕提取、网页保存，以及 AI 助手集成 放进了一个应用里。\n\n可理解为：yt-dlp + 媒体素材管理器 + https://t.co/IddQUpeSnA",
+    "author_name": "小弟调调",
+    "author_handle": "jaywcjlove",
+    "created_at": "2026-12-01T15:19:40.000Z",
+    "urls": [
+      "https://github.com/sol1560/Captae"
+    ],
+    "note_tweet": "Captae - 开源、跨平台的本地媒体下载与管理工具。 支持 macOS、Windows 和 Linux。\n\n👉 https://t.co/aS9KmMflzq\n\n它不只是一个视频下载器，而是把 视频下载、媒体素材库、格式转换、视频剪辑、字幕提取、网页保存，以及 AI 助手集成 放进了一个应用里。\n\n可理解为：yt-dlp + 媒体素材管理器 + 视频处理工具 + AI 视频素材助手。",
+    "items": [
+      {
+        "name": "Captae",
+        "url": "https://github.com/sol1560/Captae",
+        "website_url": null,
+        "category": "Productivity & Tools",
+        "conjunto": "recursos",
+        "tags": [
+          "rust",
+          "yt-dlp",
+          "media",
+          "mcp"
+        ],
+        "summary": "Descargador y gestor local de medios multiplataforma con extensión de navegador y servidor MCP para asistentes de IA.",
+        "highlights": [
+          "Descarga, biblioteca, conversión, recorte y subtítulos",
+          "macOS, Windows y Linux",
+          "Licencia AGPL-3.0"
+        ],
+        "entry_type": "tool"
+      }
+    ]
+  },
+  {
+    "tweet_id": "2127628769553010930",
+    "text": "https://t.co/rUtub3U6f6\n\nTarayıcı üzerinden denemek isteyenler için\nhttps://t.co/MO6KMknZgl",
+    "author_name": "Kadir Uludağ",
+    "author_handle": "kadiruludag",
+    "created_at": "2026-12-01T05:00:02.000Z",
+    "urls": [
+      "https://github.com/Microck/openvector",
+      "https://openvector.app/editor/"
+    ],
+    "note_tweet": null,
+    "items": [
+      {
+        "name": "OpenVector",
+        "url": "https://github.com/Microck/openvector",
+        "website_url": "https://openvector.app/editor/",
+        "category": "Prompts, Art & Video",
+        "conjunto": "recursos",
+        "tags": [
+          "vectorizacion",
+          "svg",
+          "rust"
+        ],
+        "summary": "Conversión de imágenes raster a vector en navegador, escritorio, terminal y Node.js.",
+        "highlights": [
+          "Editor web disponible para probar",
+          "Escrito en Rust, licencia AGPL-3.0"
+        ],
+        "entry_type": "tool"
+      }
+    ]
+  },
+  {
+    "tweet_id": "2127773903464407113",
+    "text": "¡Espectacular efecto para tus imágenes! Es un Web Component que le da profundidad a cualquier imagen. \n\nCambia img por img-auto-parallax y lo tienes:\nhttps://t.co/7wuJP48l34 https://t.co/oXZzH12txJ",
+    "author_name": "Miguel Ángel Durán",
+    "author_handle": "midudev",
+    "created_at": "2026-12-01T14:36:45.000Z",
+    "urls": [
+      "https://github.com/antfu/img-auto-parallax"
+    ],
+    "note_tweet": null,
+    "items": [
+      {
+        "name": "img-auto-parallax",
+        "url": "https://github.com/antfu/img-auto-parallax",
+        "website_url": null,
+        "category": "Frontend & UI",
+        "conjunto": "recursos",
+        "tags": [
+          "web-components",
+          "parallax",
+          "typescript"
+        ],
+        "summary": "Web Component que añade profundidad y efecto parallax a cualquier imagen, procesado en el dispositivo.",
+        "highlights": [
+          "Basta cambiar img por img-auto-parallax",
+          "De antfu, licencia MIT"
+        ],
+        "entry_type": "tool"
+      }
+    ]
+  }
+]

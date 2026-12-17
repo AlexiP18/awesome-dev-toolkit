@@ -3,23 +3,32 @@ name: GSAP (GreenSock Animation Platform)
 url: 'https://github.com/greensock/gsap-skills'
 website_url: 'https://gsap.com/'
 category: Frontend & UI
+conjunto: recursos
 tags:
+  - agent-skills
+  - gsap
+  - react
   - animation
+  - ai
   - svg
   - timeline
   - javascript
   - frontend
+  - animacion
 stars: 17889
 status: to_try
 date_added: '2026-11-05'
 created_at: '2026-11-05T03:40:13.019Z'
+updated_at: '2026-12-15T04:24:46.202Z'
 source_tweet: 'https://x.com/Lucy_love_AI/status/2110203192831303920'
-author: 露西的百宝箱
-author_handle: Lucy_love_AI
+source_tweets:
+  - 'https://x.com/Lucy_love_AI/status/2110203192831303920'
+  - 'https://x.com/BenjaminUIX/status/2131997992727286221'
+author: BenjaminUIX
+author_handle: BenjaminUIX
 entry_type: tool
 company: GreenSock
-classified_by: DeepSeek Directo (deepseek-flash)
-conjunto: recursos
+classified_by: Importado del vault
 ---
 # GSAP (GreenSock Animation Platform)
 

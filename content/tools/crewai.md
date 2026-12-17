@@ -2,21 +2,27 @@
 name: CrewAI
 url: 'https://github.com/crewAIInc/crewAI'
 category: Agentes & Protocolo MCP
+conjunto: recursos
 tags:
   - multi-agent
   - agents
   - orchestration
   - python
+  - multi-agente
+  - agentes-ia
 status: to_try
 date_added: '2026-11-06'
 created_at: '2026-11-06T04:24:23.980Z'
+updated_at: '2026-12-06T04:24:52.652Z'
 source_tweet: 'https://x.com/mdancho84/status/2086054601556410832'
-author: Matt Dancho (Business Science)
-author_handle: mdancho84
+source_tweets:
+  - 'https://x.com/mdancho84/status/2086054601556410832'
+  - 'https://x.com/WasimShips/status/2129211879440662876'
+author: Wasim
+author_handle: WasimShips
 entry_type: tool
 company: CrewAI
-classified_by: DeepSeek Directo (deepseek-flash)
-conjunto: recursos
+classified_by: Importado del vault
 ---
 # CrewAI
 

@@ -2,22 +2,30 @@
 name: Social Media Agent
 url: 'https://github.com/langchain-ai/social-media-agent'
 category: Agentes & Protocolo MCP
+conjunto: recursos
 tags:
   - agente-ia
   - langchain
   - social-media
   - human-in-the-loop
+  - agentes-ia
+  - langgraph
+  - redes-sociales
+  - automatizacion
 stars: 2987
 status: to_try
 date_added: '2026-11-05'
 created_at: '2026-11-05T03:38:58.357Z'
+updated_at: '2026-12-06T04:24:49.751Z'
 source_tweet: 'https://x.com/heyrimsha/status/2110687947423088920'
-author: Rimsha Bhardwaj
-author_handle: heyrimsha
+source_tweets:
+  - 'https://x.com/heyrimsha/status/2110687947423088920'
+  - 'https://x.com/dyfwsammy/status/2129148466722943196'
+author: "S \U0001FAE7"
+author_handle: dyfwsammy
 entry_type: tool
 company: LangChain
-classified_by: DeepSeek Directo (deepseek-flash)
-conjunto: recursos
+classified_by: Importado del vault
 ---
 # Social Media Agent
 

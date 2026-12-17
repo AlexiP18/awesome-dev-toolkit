@@ -2,20 +2,26 @@
 name: Logosystem
 url: 'https://logosystem.co/'
 category: Frontend & UI
+conjunto: inspiracion
 tags:
   - logos
   - branding
   - inspiración
   - design-system
+  - diseno
 status: to_try
 date_added: '2026-11-06'
 created_at: '2026-11-06T15:37:09.500Z'
+updated_at: '2026-11-29T04:16:30.621Z'
 source_tweet: 'https://x.com/tranmautritam/status/2080583043929223469'
-author: Tran Mau Tri Tam ✪
-author_handle: tranmautritam
+source_tweets:
+  - 'https://x.com/tranmautritam/status/2080583043929223469'
+  - 'https://x.com/Manixh02/status/2126526488166256798'
+author: Manish Kumar
+author_handle: Manixh02
 entry_type: tool
-classified_by: DeepSeek Directo (deepseek-flash)
-conjunto: recursos
+company: Manish Kumar
+classified_by: Importado del vault
 ---
 # Logosystem
 

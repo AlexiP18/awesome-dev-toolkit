@@ -1,7 +1,9 @@
 ---
 name: OpenDesign
-url: 'https://open-design.ai/'
-category: AI & Machine Learning
+url: 'https://github.com/nexu-io/open-design'
+website_url: 'https://open-design.ai/'
+category: Frontend & UI
+conjunto: recursos
 tags:
   - ai
   - design
@@ -10,16 +12,27 @@ tags:
   - prototyping
   - coding-agent
   - frontend
+  - diseno
+  - ia
+  - agentes-ia
+  - local-first
+  - prototipos
+  - prototipado
 status: to_try
 date_added: '2026-11-03'
 created_at: '2026-11-03T16:37:11.177Z'
+updated_at: '2026-12-15T04:24:45.611Z'
 source_tweet: 'https://x.com/csaba_kissi/status/2112443894319489423'
-author: Csaba Kissi
-author_handle: csaba_kissi
+source_tweets:
+  - 'https://x.com/csaba_kissi/status/2112443894319489423'
+  - 'https://x.com/flxrnc/status/2124231511499026436'
+  - 'https://x.com/nikosolenne/status/2128982192051147024'
+  - 'https://x.com/BenjaminUIX/status/2131997992727286221'
+author: BenjaminUIX
+author_handle: BenjaminUIX
 entry_type: tool
-academic_promo_details: 'null'
-classified_by: Google Gemini (Flash)
-conjunto: recursos
+company: Florence
+classified_by: Importado del vault
 ---
 # OpenDesign
 

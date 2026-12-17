@@ -1,0 +1,326 @@
+[
+ {
+  "tweet_id": "2130961418883318271",
+  "text": "GitHub has some ridiculously powerful tools for content creators.\n\nIf I had to start from 0 followers and chase my first 1M views using AI, these are the 10 open-source repos I'd use.\n\nBookmark this.\n\n1/ https://t.co/xpc7hETqGL\n\n2/ https://t.co/h8WSW8w7E6\n\n3/ https://t.co/AE9CdBbIHx",
+  "author_name": "Sentient",
+  "author_handle": "sentient_agency",
+  "created_at": "2026-12-10T09:42:48.000Z",
+  "urls": [
+   "https://github.com/Jakeschincariol/youtube-agent-skill",
+   "https://github.com/tavily-ai/tavily-mcp",
+   "https://github.com/ZeroPointRepo/youtube-skills",
+   "https://github.com/petergyang/no-ai-slop",
+   "https://github.com/remotion-dev/skills",
+   "https://github.com/OHF-Voice/piper1-gpl",
+   "https://github.com/WyattBlue/auto-editor",
+   "https://github.com/yuzutech/kroki",
+   "https://github.com/inovector/mixpost",
+   "https://github.com/XBuilderLAB/cheat-on-content"
+  ],
+  "note_tweet": "GitHub has some ridiculously powerful tools for content creators.\n\nIf I had to start from 0 followers and chase my first 1M views using AI, these are the 10 open-source repos I'd use.\n\nBookmark this.\n\n1/ https://t.co/sdv8EqZVyw\n\n2/ https://t.co/veonKP5dZ6\n\n3/ https://t.co/C1kxjXHSWJ\n\n4/ https://t.co/491e4Dtl9j\n\n5/ https://t.co/KSUVGQ41gh\n\n6/ https://t.co/pHcs7OFoyi\n\n7/ https://t.co/2e3Jk4PeVq\n\n8/ https://t.co/ooNP6yJopl\n\n9/ https://t.co/4xKm83NkmE\n\n10/ https://t.co/ntyHU3FEvN\n\nWhat did I miss?",
+  "items": [
+   {
+    "name": "youtube-agent-skill",
+    "url": "https://github.com/Jakeschincariol/youtube-agent-skill",
+    "website_url": null,
+    "category": "Agentes & Protocolo MCP",
+    "conjunto": "consejos",
+    "tags": [
+     "claude",
+     "agent-skills",
+     "youtube",
+     "contenido"
+    ],
+    "summary": "Colección de once skills de Claude para operar un canal de YouTube: guiones, títulos, miniaturas, edición y análisis de retención.",
+    "highlights": [
+     "Guiones basados en 21 fórmulas de hook con puntuación",
+     "Título y miniatura revisados como una sola pareja",
+     "Lista de decisiones de edición a partir de la transcripción y lector de retención"
+    ],
+    "entry_type": "tool"
+   },
+   {
+    "name": "Tavily MCP",
+    "url": "https://github.com/tavily-ai/tavily-mcp",
+    "website_url": null,
+    "category": "Agentes & Protocolo MCP",
+    "conjunto": "recursos",
+    "tags": [
+     "mcp",
+     "busqueda-web",
+     "scraping",
+     "agentes"
+    ],
+    "summary": "Servidor MCP listo para producción que da a los agentes búsqueda web en tiempo real, extracción, mapeo y crawling.",
+    "highlights": [
+     "Herramientas de search, extract, map y crawl",
+     "Pensado para conectar a clientes MCP"
+    ],
+    "entry_type": "tool"
+   },
+   {
+    "name": "youtube-skills",
+    "url": "https://github.com/ZeroPointRepo/youtube-skills",
+    "website_url": null,
+    "category": "Agentes & Protocolo MCP",
+    "conjunto": "recursos",
+    "tags": [
+     "agent-skills",
+     "youtube",
+     "transcripciones",
+     "agentes"
+    ],
+    "summary": "Skills para agentes de IA basadas en una API de transcripciones de YouTube: obtener transcripciones, buscar videos y recorrer canales.",
+    "highlights": [
+     "Transcripciones, búsqueda de videos y navegación de canales",
+     "Compatible con OpenClaw, Hermes Agent y otros runtimes de agentes"
+    ],
+    "entry_type": "tool"
+   },
+   {
+    "name": "no-ai-slop",
+    "url": "https://github.com/petergyang/no-ai-slop",
+    "website_url": null,
+    "category": "Agentes & Protocolo MCP",
+    "conjunto": "consejos",
+    "tags": [
+     "agent-skills",
+     "escritura",
+     "redaccion",
+     "ia"
+    ],
+    "summary": "Skill que elimina más de 20 patrones típicos de texto genérico generado por IA en cualquier escrito.",
+    "highlights": [
+     "Detecta y quita más de 20 patrones de 'AI slop'",
+     "Aplicable a cualquier texto antes de publicarlo"
+    ],
+    "entry_type": "tool"
+   },
+   {
+    "name": "Remotion Agent Skills",
+    "url": "https://github.com/remotion-dev/skills",
+    "website_url": null,
+    "category": "Prompts, Art & Video",
+    "conjunto": "recursos",
+    "tags": [
+     "remotion",
+     "agent-skills",
+     "video",
+     "typescript"
+    ],
+    "summary": "Agent skills oficiales de Remotion, en TypeScript, para que un agente genere video programático con React.",
+    "highlights": [
+     "Repositorio oficial de remotion-dev",
+     "Escrito en TypeScript"
+    ],
+    "entry_type": "tool"
+   },
+   {
+    "name": "Piper",
+    "url": "https://github.com/OHF-Voice/piper1-gpl",
+    "website_url": null,
+    "category": "Prompts, Art & Video",
+    "conjunto": "recursos",
+    "tags": [
+     "tts",
+     "audio",
+     "voz",
+     "local"
+    ],
+    "summary": "Motor neuronal de texto a voz rápido que corre en local.",
+    "highlights": [
+     "Síntesis de voz neuronal sin servicio en la nube",
+     "Mantenido por OHF-Voice"
+    ],
+    "entry_type": "tool"
+   },
+   {
+    "name": "auto-editor",
+    "url": "https://github.com/WyattBlue/auto-editor",
+    "website_url": null,
+    "category": "Prompts, Art & Video",
+    "conjunto": "recursos",
+    "tags": [
+     "video",
+     "edicion-video",
+     "cli",
+     "automatizacion"
+    ],
+    "summary": "Herramienta para editar video automáticamente con mínimo esfuerzo.",
+    "highlights": [
+     "Automatiza cortes de edición de video",
+     "Proyecto open source en GitHub"
+    ],
+    "entry_type": "tool"
+   },
+   {
+    "name": "Kroki",
+    "url": "https://github.com/yuzutech/kroki",
+    "website_url": null,
+    "category": "Productivity & Tools",
+    "conjunto": "recursos",
+    "tags": [
+     "diagramas",
+     "diagram-as-code",
+     "api",
+     "documentacion"
+    ],
+    "summary": "Servicio que crea diagramas a partir de descripciones en texto.",
+    "highlights": [
+     "Diagramas como código a partir de texto",
+     "Open source y autohospedable"
+    ],
+    "entry_type": "tool"
+   },
+   {
+    "name": "Mixpost",
+    "url": "https://github.com/inovector/mixpost",
+    "website_url": null,
+    "category": "Productivity & Tools",
+    "conjunto": "recursos",
+    "tags": [
+     "redes-sociales",
+     "self-hosted",
+     "programacion-posts",
+     "alternativa-buffer"
+    ],
+    "summary": "Alternativa autohospedada a Buffer para programar, publicar y gestionar contenido de redes sociales en tu propio servidor.",
+    "highlights": [
+     "Programa y publica posts en redes",
+     "Corre en tu servidor sin suscripciones ni límites"
+    ],
+    "entry_type": "tool"
+   },
+   {
+    "name": "cheat-on-content",
+    "url": "https://github.com/XBuilderLAB/cheat-on-content",
+    "website_url": null,
+    "category": "Agentes & Protocolo MCP",
+    "conjunto": "consejos",
+    "tags": [
+     "agent-skills",
+     "contenido",
+     "redes-sociales",
+     "workflow"
+    ],
+    "summary": "Skill de flujo de trabajo que trata cada publicación como un experimento calibrado: puntuar, predecir a ciegas, revisar y evolucionar.",
+    "highlights": [
+     "Ciclo score → predicción a ciegas → retro → evolución",
+     "Orientado a crecimiento de audiencia en redes"
+    ],
+    "entry_type": "tool"
+   }
+  ]
+ },
+ {
+  "tweet_id": "2130938526053421340",
+  "text": "https://t.co/JRosLlZX5k - AI skill for pixel games\n\nhttps://t.co/v9ZelNDRNY - Animated, interactive chart components for React.\n\nhttps://t.co/YQwg7qWybB - AI skill for visual explainers\n\nhttps://t.co/EIuShNvIDf - 542 free AI engineering lessons\n\nhttps://t.co/l5vP3MWKbq - 169 https://t.co/x0zpDuKxVQ",
+  "author_name": "Csaba Kissi",
+  "author_handle": "csaba_kissi",
+  "created_at": "2026-12-10T08:11:50.000Z",
+  "urls": [
+   "https://github.com/xikhar/pixelcore",
+   "https://evilcharts.com",
+   "https://github.com/Aaryan1524/Visualize",
+   "https://aiengineeringfromscratch.com",
+   "https://uiarchives.com"
+  ],
+  "note_tweet": "https://t.co/k1BPwPU7qV - AI skill for pixel games\n\nhttps://t.co/JZhKM66sbY - Animated, interactive chart components for React.\n\nhttps://t.co/k9CV6GZ12f - AI skill for visual explainers\n\nhttps://t.co/z4c4bucDxM - 542 free AI engineering lessons\n\nhttps://t.co/MN7aIXfyHH - 169 curated UI design examples",
+  "items": [
+   {
+    "name": "pixelcore",
+    "url": "https://github.com/xikhar/pixelcore",
+    "website_url": null,
+    "category": "Prompts, Art & Video",
+    "conjunto": "consejos",
+    "tags": [
+     "agent-skills",
+     "pixel-art",
+     "juegos",
+     "animacion"
+    ],
+    "summary": "Agent skill para crear juegos y animaciones en pixel art.",
+    "highlights": [
+     "Skill instalable para agentes de código",
+     "Enfocada en juegos y animaciones pixel art"
+    ],
+    "entry_type": "tool"
+   },
+   {
+    "name": "Evil Charts",
+    "url": "https://evilcharts.com",
+    "website_url": null,
+    "category": "Frontend & UI",
+    "conjunto": "recursos",
+    "tags": [
+     "react",
+     "shadcn-ui",
+     "charts",
+     "tailwind"
+    ],
+    "summary": "Componentes de gráficos animados e interactivos para React y shadcn/ui, construidos con Recharts, Apache ECharts y Tailwind CSS.",
+    "highlights": [
+     "Gratis y open source, estilo copiar y pegar",
+     "Basado en Recharts, ECharts, shadcn/ui y Tailwind"
+    ],
+    "entry_type": "tool"
+   },
+   {
+    "name": "Visualize",
+    "url": "https://github.com/Aaryan1524/Visualize",
+    "website_url": null,
+    "category": "Agentes & Protocolo MCP",
+    "conjunto": "consejos",
+    "tags": [
+     "agent-skills",
+     "explicaciones-visuales",
+     "educacion"
+    ],
+    "summary": "Agent skill que convierte una petición de una línea en una explicación visual paso a paso, con figura verificada, voz y ejercicios.",
+    "highlights": [
+     "Figura contrastada contra un modelo en ejecución",
+     "Narración por voz y un lector que predice y practica"
+    ],
+    "entry_type": "tool"
+   },
+   {
+    "name": "AI Engineering from Scratch",
+    "url": "https://aiengineeringfromscratch.com",
+    "website_url": null,
+    "category": "Documentation & Resources",
+    "conjunto": "consejos",
+    "tags": [
+     "curso",
+     "ia",
+     "deep-learning",
+     "agentes"
+    ],
+    "summary": "Curso gratuito de ingeniería de IA con 542 lecciones en 20 fases, implementando a mano backprop, tokenizer, atención y el bucle de un agente.",
+    "highlights": [
+     "542 lecciones en 20 fases",
+     "Implementación manual de backprop, tokenizer, atención y agent loop"
+    ],
+    "entry_type": "tool"
+   },
+   {
+    "name": "UIArchives",
+    "url": "https://uiarchives.com",
+    "website_url": null,
+    "category": "Frontend & UI",
+    "conjunto": "inspiracion",
+    "tags": [
+     "ui",
+     "diseno",
+     "componentes",
+     "recursos-frontend"
+    ],
+    "summary": "Archivo curado a mano de librerías de componentes, iconos, fuentes, kits de animación y herramientas de diseño, con alternativas.",
+    "highlights": [
+     "Cada recurso revisado a mano",
+     "Pensado para diseñadores y desarrolladores frontend"
+    ],
+    "entry_type": "tool"
+   }
+  ]
+ }
+]

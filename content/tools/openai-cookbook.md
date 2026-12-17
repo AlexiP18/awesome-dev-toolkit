@@ -2,23 +2,28 @@
 name: OpenAI Cookbook
 url: 'https://github.com/openai/openai-cookbook'
 category: Documentation & Resources
+conjunto: consejos
 tags:
   - openai
   - gpt
   - api
   - ejemplos
   - rag
+  - recetas
 stars: 76971
 status: to_try
 date_added: '2026-11-06'
 created_at: '2026-11-06T03:21:49.349Z'
+updated_at: '2026-12-06T04:24:52.534Z'
 source_tweet: 'https://x.com/dkare1009/status/2098056476170268760'
-author: Dhairya Karekar
-author_handle: dkare1009
+source_tweets:
+  - 'https://x.com/dkare1009/status/2098056476170268760'
+  - 'https://x.com/WasimShips/status/2129211879440662876'
+author: Wasim
+author_handle: WasimShips
 entry_type: tool
 company: OpenAI
-classified_by: DeepSeek Directo (deepseek-flash)
-conjunto: recursos
+classified_by: Importado del vault
 ---
 # OpenAI Cookbook
 

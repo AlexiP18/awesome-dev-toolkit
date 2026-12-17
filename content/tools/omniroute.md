@@ -2,6 +2,7 @@
 name: OmniRoute
 url: 'https://github.com/cheaper-inference/OmniRoute'
 category: AI & Machine Learning
+conjunto: recursos
 tags:
   - ai-gateway
   - llm
@@ -9,17 +10,22 @@ tags:
   - claude
   - openai
   - fallback
+  - typescript
+  - claude-code
 stars: 85063
 status: to_try
 date_added: '2026-11-06'
 created_at: '2026-11-06T16:09:02.842Z'
+updated_at: '2026-12-01T04:23:06.076Z'
 source_tweet: 'https://x.com/Fluyeporlaweb/status/2079943003964096621'
-author: PA13L0
-author_handle: Fluyeporlaweb
+source_tweets:
+  - 'https://x.com/Fluyeporlaweb/status/2079943003964096621'
+  - 'https://x.com/AinreekAI/status/2127104017667104882'
+author: Ainreek
+author_handle: AinreekAI
 entry_type: tool
 company: diegosouzapw
-classified_by: DeepSeek Directo (deepseek-flash)
-conjunto: recursos
+classified_by: Importado del vault
 ---
 # OmniRoute
 

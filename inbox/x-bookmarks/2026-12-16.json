@@ -1,0 +1,39 @@
+[
+  {
+    "tweet_id": "2133275335613645269",
+    "text": "Buah esto me viene de locos para el bot que tengo buscando trabajo por mi \n\nEste finde habrá que integrarlo https://t.co/8x2rMyHPaF",
+    "author_name": "Adrián",
+    "author_handle": "adrifinance",
+    "created_at": "2026-12-16T18:57:29.000Z",
+    "urls": [
+      "https://twitter.com/monidhq/status/2133269865406280136",
+      "https://monid.ai/lp/free-linkedin-api"
+    ],
+    "note_tweet": null,
+    "items": [
+      {
+        "name": "Monid LinkedIn API",
+        "url": "https://monid.ai/lp/free-linkedin-api",
+        "website_url": null,
+        "category": "Agentes & Protocolo MCP",
+        "conjunto": "producto",
+        "tags": [
+          "agentes-ia",
+          "linkedin",
+          "api",
+          "scraping",
+          "busqueda-empleo"
+        ],
+        "summary": "API gratuita de Monid para que un agente de IA busque en LinkedIn y lea perfiles públicos completos; útil para bots que automatizan la búsqueda de empleo o prospección.",
+        "highlights": [
+          "Búsqueda de personas por cargo, empresa y ubicación",
+          "Encuentra a la persona adecuada dentro de una empresa",
+          "Lee perfiles completos: experiencia y educación",
+          "Monid se presenta como un 'OpenRouter para herramientas de agentes'"
+        ],
+        "entry_type": "product_showcase",
+        "company": "Monid"
+      }
+    ]
+  }
+]

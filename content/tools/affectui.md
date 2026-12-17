@@ -1,23 +1,29 @@
 ---
 name: affectUI
-url: 'https://www.affectui.com/'
+url: 'https://affectui.com/'
 category: Frontend & UI
+conjunto: recursos
 tags:
   - react
   - ui-components
   - frontend
   - saas
   - ai-products
+  - componentes
+  - ui
 status: to_try
 date_added: '2026-11-05'
 created_at: '2026-11-05T20:05:44.022Z'
+updated_at: '2026-12-10T04:16:43.456Z'
 source_tweet: 'https://x.com/neropursue/status/2108798041192862144'
+source_tweets:
+  - 'https://x.com/neropursue/status/2108798041192862144'
+  - 'https://x.com/neropursue/status/2130677305538171032'
 author: Nero
 author_handle: neropursue
 entry_type: tool
 company: affectUI
-classified_by: DeepSeek Directo (deepseek-flash)
-conjunto: producto
+classified_by: Importado del vault
 ---
 # affectUI
 

@@ -2,6 +2,7 @@
 name: Paper.js
 url: 'https://github.com/paperjs/paper.js'
 category: Frontend & UI
+conjunto: recursos
 tags:
   - vector-graphics
   - javascript
@@ -10,21 +11,22 @@ tags:
   - scripting
   - drawing
   - vector-editor
+  - graficos-vectoriales
+  - geometria
 stars: 15182
 status: to_try
 date_added: '2026-11-02'
 created_at: '2026-11-02T17:19:17.236Z'
+updated_at: '2026-12-06T04:24:54.114Z'
 source_tweet: 'https://x.com/e1genqq/status/2114445900131013003'
-author: eigen
-author_handle: e1genqq
+source_tweets:
+  - 'https://x.com/e1genqq/status/2114445900131013003'
+  - 'https://x.com/AKhomssi/status/2129097940476256397'
+author: EL KHOMSSI ABDERRAHIM⏳
+author_handle: AKhomssi
 entry_type: tool
 company: paperjs
-location: 'null'
-salary: 'null'
-price: 'null'
-academic_promo_details: 'null'
-classified_by: Google Gemini (Flash)
-conjunto: recursos
+classified_by: Importado del vault
 ---
 # Paper.js
 

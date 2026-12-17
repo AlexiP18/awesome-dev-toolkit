@@ -2,6 +2,7 @@
 name: mg-styles-15
 url: 'https://github.com/Vincentwei1021/mg-styles-15'
 category: 'Prompts, Art & Video'
+conjunto: inspiracion
 tags:
   - motion-design
   - animation
@@ -9,18 +10,23 @@ tags:
   - prompts
   - code-source
   - learning
+  - animacion
+  - claude
 stars: 2885
 status: to_try
 date_added: '2026-11-02'
 created_at: '2026-11-02T17:14:10.415Z'
+updated_at: '2026-12-01T04:23:08.094Z'
 source_tweet: 'https://x.com/romandevz/status/2114655026190618718'
-author: Rodev
-author_handle: romandevz
+source_tweets:
+  - 'https://x.com/romandevz/status/2114655026190618718'
+  - 'https://x.com/brunosolenne/status/2127108234292912266'
+author: Bruno.
+author_handle: brunosolenne
 entry_type: tool
 company: Vincentwei1021
 price: Gratis
-classified_by: Google Gemini (Flash)
-conjunto: recursos
+classified_by: Importado del vault
 ---
 # mg-styles-15
 

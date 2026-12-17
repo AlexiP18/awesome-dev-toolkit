@@ -2,20 +2,26 @@
 name: abtest.design
 url: 'https://abtest.design/'
 category: Frontend & UI
+conjunto: inspiracion
 tags:
   - frontend
   - ux
   - ab-testing
   - design-inspiration
+  - conversion
 status: to_try
 date_added: '2026-11-07'
 created_at: '2026-11-07T20:38:59.244Z'
+updated_at: '2026-11-29T04:16:31.022Z'
 source_tweet: 'https://x.com/noahelhadedy/status/2118750897454944486'
-author: "\U0001D40D\U0001D428\U0001D41A\U0001D421"
-author_handle: noahelhadedy
+source_tweets:
+  - 'https://x.com/noahelhadedy/status/2118750897454944486'
+  - 'https://x.com/notcodesid/status/2126712721211269184'
+author: "sid \U0001F331"
+author_handle: notcodesid
 entry_type: tool
-classified_by: DeepSeek Directo (deepseek-flash)
-conjunto: inspiracion
+company: "sid \U0001F331"
+classified_by: Importado del vault
 ---
 # abtest.design
 

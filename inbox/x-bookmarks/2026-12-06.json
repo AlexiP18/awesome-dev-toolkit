@@ -1,0 +1,260 @@
+[
+ {
+  "tweet_id": "2129548415017370035",
+  "text": "Trending repository of the day 📈\n\nicm-architect\n\nAgent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one\n\nLast 24h: 2,810 ⭐\nTotal: 6,621 ⭐️\nhttps://t.co/izQN1Jhsb1",
+  "author_name": "Trending GitHub Repositories",
+  "author_handle": "trending_repos",
+  "created_at": "2026-12-06T12:08:01.000Z",
+  "urls": [
+   "https://github.com/RinDig/icm-architect"
+  ],
+  "note_tweet": null,
+  "items": [
+   {
+    "name": "ICM Architect",
+    "url": "https://github.com/RinDig/icm-architect",
+    "website_url": null,
+    "category": "Agentes & Protocolo MCP",
+    "conjunto": "recursos",
+    "tags": [
+     "agent-skills",
+     "claude-code",
+     "arquitectura",
+     "workspace"
+    ],
+    "summary": "Skill de agente que diseña cualquier proceso, idea o problema como un workspace ICM (estructura de carpetas como arquitectura del agente), o reestructura una carpeta existente en uno.",
+    "highlights": [
+     "Convierte la estructura de carpetas en la arquitectura del agente",
+     "Puede reorganizar una carpeta existente al formato ICM",
+     "Repo trending del día en GitHub (2,810 estrellas en 24 h, 6,621 en total)"
+    ],
+    "entry_type": "tool"
+   }
+  ]
+ },
+ {
+  "tweet_id": "2129528247784481018",
+  "text": "holy f*ck how is this even opensource!?\n\nhttps://t.co/ExAjUNFYNu https://t.co/DSKjZOFckM",
+  "author_name": "Athrix ☄️",
+  "author_handle": "athrix_codes",
+  "created_at": "2026-12-06T10:47:53.000Z",
+  "urls": [
+   "https://www.obsidianui.dev/"
+  ],
+  "note_tweet": null,
+  "items": [
+   {
+    "name": "ObsidianUI",
+    "url": "https://www.obsidianui.dev/",
+    "website_url": null,
+    "category": "Frontend & UI",
+    "conjunto": "recursos",
+    "tags": [
+     "react",
+     "tailwindcss",
+     "componentes",
+     "ui-library"
+    ],
+    "summary": "Librería open source de componentes de UI construida con React y Tailwind CSS.",
+    "highlights": [
+     "Componentes React estilizados con Tailwind CSS",
+     "Presentada como proyecto open source"
+    ],
+    "entry_type": "tool"
+   }
+  ]
+ },
+ {
+  "tweet_id": "2129520612070834604",
+  "text": "Source 🔗: github. com/boracomet/go-anything",
+  "author_name": "Ram Maheshwari",
+  "author_handle": "rammcodes",
+  "created_at": "2026-12-06T10:17:33.000Z",
+  "urls": [],
+  "note_tweet": null,
+  "items": [
+   {
+    "name": "go-anything",
+    "url": "https://github.com/boracomet/go-anything",
+    "website_url": null,
+    "category": "Backend & APIs",
+    "conjunto": "recursos",
+    "tags": [
+     "go",
+     "migracion",
+     "refactor",
+     "reescritura"
+    ],
+    "summary": "Herramienta para reescribir una app en Go pieza por pieza, verificando cada paso contra la implementación original.",
+    "highlights": [
+     "Migración incremental a Go comparada contra el original en cada paso",
+     "Soporta origen en TypeScript, JavaScript, Python, Rust, Ruby, Java, C, PHP, C#, Kotlin, PowerShell y Swift"
+    ],
+    "entry_type": "tool"
+   }
+  ]
+ },
+ {
+  "tweet_id": "2129591291226849676",
+  "text": "Antes de lanzar tu app, haz esto:\n\nShannon es un pentester autónomo y open-source que, integrando IA, revisa tu aplicación web y tus APIs.\n\nLee tu código, encuentra por dónde atacarla y prueba con un ataque de verdad.\n\nNo es un simple escáner que te llena de avisos dudosos. Si no https://t.co/zuBTp6eF0z https://t.co/z1GJ30l3fq",
+  "author_name": "Capri",
+  "author_handle": "ecapridev",
+  "created_at": "2026-12-06T14:58:24.000Z",
+  "urls": [],
+  "note_tweet": "Antes de lanzar tu app, haz esto:\n\nShannon es un pentester autónomo y open-source que, integrando IA, revisa tu aplicación web y tus APIs.\n\nLee tu código, encuentra por dónde atacarla y prueba con un ataque de verdad.\n\nNo es un simple escáner que te llena de avisos dudosos. Si no logra explotar la falla, no la reporta, así que cada hallazgo viene con su prueba.\n\nCómo funciona:\n\n- Lee el código de tu app y arma un mapa de los puntos por donde se podría atacar.\n- Usa un navegador automatizado y herramientas de tu terminal para probar esos ataques contra tu app corriendo.\n- Descarta todo lo que no puede demostrar: sin ataque efectivo, no hay reporte.\n- Usa tu propia llave de Anthropic, OpenAI y otros proveedores, y guarda los resultados en tu máquina.\n- Ojo: de verdad ejecuta ataques, así que córrelo en un entorno de pruebas, nunca en producción.\n\nPara qué sirve:\n\n- Hacerle un pentest a tu app antes de lanzarla, desde la terminal con un solo comando.\n- Buscar inyección, XSS, SSRF y fallas de login y de permisos.\n- Correrlo en tu CI (GitHub Actions o GitLab) con cada versión nueva.\n- Sacar reportes en PDF y Markdown con la evidencia de cada falla.\n\nTiene 52.7k estrellas en GitHub.\n\nSolo usalo con sistemas que sean tuyos o que te hayan autorizado a revisar.",
+  "items": [
+   {
+    "name": "Shannon",
+    "url": "https://x.com/ecapridev/status/2129591291226849676",
+    "website_url": null,
+    "category": "Agentes & Protocolo MCP",
+    "conjunto": "recursos",
+    "tags": [
+     "pentesting",
+     "seguridad",
+     "agentes-ia",
+     "ci",
+     "revisar"
+    ],
+    "summary": "Pentester autónomo y open source con IA que lee el código de tu app web y APIs, prueba ataques reales con navegador automatizado y solo reporta fallas que logra explotar.",
+    "highlights": [
+     "Mapea puntos de ataque desde el código y los prueba contra la app corriendo",
+     "Busca inyección, XSS, SSRF y fallas de login y permisos; reportes PDF y Markdown con evidencia",
+     "Se integra en CI (GitHub Actions o GitLab) y usa tu propia llave de Anthropic, OpenAI u otros",
+     "Ejecuta ataques reales: solo en entornos de prueba y sistemas autorizados"
+    ],
+    "entry_type": "tool"
+   }
+  ]
+ },
+ {
+  "tweet_id": "2129414274779054246",
+  "text": "STOP PAYING FOR AI IMAGE GENERATORS\n\nunlimited, uncensored, no signup:\nhttps://t.co/cf6Al7OnTd\n\nthank me later",
+  "author_name": "qilua",
+  "author_handle": "qilua02",
+  "created_at": "2026-12-06T03:15:00.000Z",
+  "urls": [
+   "https://perchance.org/ai-text-to-image-generator"
+  ],
+  "note_tweet": null,
+  "items": [
+   {
+    "name": "Perchance AI Image Generator",
+    "url": "https://perchance.org/ai-text-to-image-generator",
+    "website_url": null,
+    "category": "Prompts, Art & Video",
+    "conjunto": "producto",
+    "tags": [
+     "generacion-de-imagenes",
+     "text-to-image",
+     "ia-generativa",
+     "gratis"
+    ],
+    "summary": "Generador web de imágenes por texto con IA, gratuito, ilimitado y sin registro.",
+    "highlights": [
+     "Texto a imagen desde el navegador",
+     "Sin registro ni límite de uso según el tuit"
+    ],
+    "entry_type": "tool"
+   }
+  ]
+ },
+ {
+  "tweet_id": "2129637879647289449",
+  "text": "ما تحتاج تشتري ماك عشان تستخدم تطبيقاته. فيه مشروع يشغّلها على ويندوز.\n\nمشروع WSM يشغّل تطبيقات macOS على ويندوز، وكل تطبيق يفتح في نافذة خاصة فيه، كأنه برنامج ويندوز عادي.\n\nالأداة تقدم:\n- كل تطبيق ماك له نافذة مستقلة وأيقونة في شريط المهام\n- تثبّت التطبيقات من مكتبة داخلية، https://t.co/RFeNsbkYLB",
+  "author_name": "Catnologix | AI Tools & Apps",
+  "author_handle": "Catnologix",
+  "created_at": "2026-12-06T18:03:31.000Z",
+  "urls": [],
+  "note_tweet": "ما تحتاج تشتري ماك عشان تستخدم تطبيقاته. فيه مشروع يشغّلها على ويندوز.\n\nمشروع WSM يشغّل تطبيقات macOS على ويندوز، وكل تطبيق يفتح في نافذة خاصة فيه، كأنه برنامج ويندوز عادي.\n\nالأداة تقدم:\n- كل تطبيق ماك له نافذة مستقلة وأيقونة في شريط المهام\n- تثبّت التطبيقات من مكتبة داخلية، ومتجر تطبيقات الماك ظاهر في صور المشروع\n- النسخ واللصق شغّال بين ويندوز والماك\n- تقدر توصل لملفات ويندوز من داخل تطبيقات الماك\n\nالتثبيت بملف عادي، ونسخة macOS تنزل أثناء الإعداد من سيرفرات Apple.\n\nقبل ما تجرّبه:\nيحتاج ويندوز 10 أو 11 نسخة 64 بت، وذاكرة 6 جيجا على الأقل.\nالمشروع لسه تحت التطوير، وممكن تلاحظ بطء في الاستجابة، ومو كل التطبيقات تشتغل.\n\nعليه أكثر من 3 آلاف نجمة على GitHub.",
+  "items": [
+   {
+    "name": "WSM",
+    "url": "https://x.com/Catnologix/status/2129637879647289449",
+    "website_url": null,
+    "category": "Productivity & Tools",
+    "conjunto": "recursos",
+    "tags": [
+     "macos",
+     "windows",
+     "virtualizacion",
+     "escritorio",
+     "revisar"
+    ],
+    "summary": "Proyecto open source que ejecuta apps de macOS en Windows, cada una en su propia ventana como si fuera un programa nativo.",
+    "highlights": [
+     "Cada app de Mac con ventana e icono propio en la barra de tareas",
+     "Portapapeles compartido y acceso a archivos de Windows desde las apps de Mac",
+     "Requiere Windows 10/11 de 64 bits y al menos 6 GB de RAM; macOS se descarga de servidores de Apple",
+     "En desarrollo: puede ir lento y no todas las apps funcionan"
+    ],
+    "entry_type": "tool"
+   }
+  ]
+ },
+ {
+  "tweet_id": "2129314567994114257",
+  "text": "ServerOS Cloud now has a free plan.\n\n1 server. No card. No time limit. Not a trial.\n\nEverything Pro has on that server:\n• Unlimited apps, sites and databases\n• Deploys and backups\n• Updates, security scan and firewall\n• Uptime monitors and status pages\n• SSO, SCIM and custom",
+  "author_name": "ServerOS",
+  "author_handle": "TheServerOS",
+  "created_at": "2026-12-05T20:38:48.000Z",
+  "urls": [
+   "http://serveros.com/blog/serveros-cloud-free-plan"
+  ],
+  "note_tweet": "ServerOS Cloud now has a free plan.\n\n1 server. No card. No time limit. Not a trial.\n\nEverything Pro has on that server:\n• Unlimited apps, sites and databases\n• Deploys and backups\n• Updates, security scan and firewall\n• Uptime monitors and status pages\n• SSO, SCIM and custom roles\n\nhttps://t.co/aRNScfY52X",
+  "items": [
+   {
+    "name": "ServerOS Cloud (plan gratuito)",
+    "url": "http://serveros.com/blog/serveros-cloud-free-plan",
+    "website_url": null,
+    "category": "DevOps & Cloud",
+    "conjunto": "producto",
+    "tags": [
+     "hosting",
+     "servidores",
+     "deploy",
+     "monitoreo"
+    ],
+    "summary": "Plataforma de gestión de servidores que lanza un plan gratuito sin tarjeta ni límite de tiempo para un servidor, con las funciones del plan Pro.",
+    "highlights": [
+     "1 servidor gratis con apps, sitios y bases de datos ilimitados",
+     "Deploys, backups, actualizaciones, escaneo de seguridad y firewall",
+     "Monitores de uptime, status pages, SSO, SCIM y roles personalizados"
+    ],
+    "entry_type": "product_showcase",
+    "company": "ServerOS"
+   }
+  ]
+ },
+ {
+  "tweet_id": "2129553491383214290",
+  "text": "https://t.co/nuTs9pF1md",
+  "author_name": "Erick",
+  "author_handle": "ErickSky",
+  "created_at": "2026-12-06T12:28:12.000Z",
+  "urls": [
+   "https://github.com/ibelick/skills"
+  ],
+  "note_tweet": null,
+  "items": [
+   {
+    "name": "ibelick/skills",
+    "url": "https://github.com/ibelick/skills",
+    "website_url": null,
+    "category": "Agentes & Protocolo MCP",
+    "conjunto": "recursos",
+    "tags": [
+     "agent-skills",
+     "agentes-ia",
+     "claude-code"
+    ],
+    "summary": "Colección de skills para agentes de ibelick, con el lema \"Making things with agents\".",
+    "highlights": [
+     "Repositorio de skills reutilizables para agentes de código",
+     "Compartido sin más contexto en el tuit: revisar el README antes de usar"
+    ],
+    "entry_type": "tool"
+   }
+  ]
+ }
+]

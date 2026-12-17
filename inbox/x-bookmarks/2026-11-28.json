@@ -1,0 +1,819 @@
+[
+  {
+    "tweet_id": "2126526488166256798",
+    "text": "GO TO WEBSITES FOR LOGO INSPO\n\n1. https://t.co/Nf7n5pBRNl\n\n2. https://t.co/0hT4elc7qX\n\n3. https://t.co/pYOPa4Vl52 \n\n4. https://t.co/HQL0NMihp4\n\n5. https://t.co/SatKu2EIxm\n\nBest to bookmark,so you don’t lose it.",
+    "author_name": "Manish Kumar",
+    "author_handle": "Manixh02",
+    "created_at": "2026-11-28T03:59:58.000Z",
+    "urls": [
+      "https://logosystem.co",
+      "https://logobook.com",
+      "https://logggos.club",
+      "https://logo-archive.org",
+      "https://designinspiration.com"
+    ],
+    "note_tweet": null,
+    "items": [
+      {
+        "name": "Logosystem",
+        "url": "https://logosystem.co",
+        "website_url": null,
+        "category": "Frontend & UI",
+        "conjunto": "inspiracion",
+        "tags": [
+          "logos",
+          "branding",
+          "diseno"
+        ],
+        "summary": "Galería web de sistemas de logotipos para buscar referencias al diseñar una identidad de marca.",
+        "highlights": [
+          "Recomendada como fuente de inspiración para logos",
+          "Útil para explorar identidades visuales completas"
+        ],
+        "entry_type": "tool"
+      },
+      {
+        "name": "Logobook",
+        "url": "https://logobook.com",
+        "website_url": null,
+        "category": "Frontend & UI",
+        "conjunto": "inspiracion",
+        "tags": [
+          "logos",
+          "branding",
+          "diseno"
+        ],
+        "summary": "Archivo de logotipos para buscar referencias visuales antes de diseñar una marca.",
+        "highlights": [
+          "Incluida en una lista de webs de inspiración de logos",
+          "Sirve como banco de referencias de marcas"
+        ],
+        "entry_type": "tool"
+      },
+      {
+        "name": "Logggos Club",
+        "url": "https://logggos.club",
+        "website_url": null,
+        "category": "Frontend & UI",
+        "conjunto": "inspiracion",
+        "tags": [
+          "logos",
+          "branding",
+          "inspiracion-visual"
+        ],
+        "summary": "Colección de logotipos pensada como inspiración para diseñadores de marca.",
+        "highlights": [
+          "Recomendada para inspiración de logos",
+          "Directorio visual para mirar, no para instalar"
+        ],
+        "entry_type": "tool"
+      },
+      {
+        "name": "Logo Archive",
+        "url": "https://logo-archive.org",
+        "website_url": null,
+        "category": "Frontend & UI",
+        "conjunto": "inspiracion",
+        "tags": [
+          "logos",
+          "branding",
+          "archivo"
+        ],
+        "summary": "Archivo de logotipos para consultar referencias históricas y actuales de identidad visual.",
+        "highlights": [
+          "Parte de una lista de 5 webs de inspiración de logos",
+          "Útil para comparar estilos de marca"
+        ],
+        "entry_type": "tool"
+      },
+      {
+        "name": "Design Inspiration",
+        "url": "https://designinspiration.com",
+        "website_url": null,
+        "category": "Frontend & UI",
+        "conjunto": "inspiracion",
+        "tags": [
+          "diseno",
+          "inspiracion-visual",
+          "branding"
+        ],
+        "summary": "Sitio de inspiración de diseño recomendado para buscar ideas de logos y piezas visuales.",
+        "highlights": [
+          "Incluido en la lista de webs de inspiración de logos",
+          "Galería para explorar referencias de diseño"
+        ],
+        "entry_type": "tool"
+      }
+    ]
+  },
+  {
+    "tweet_id": "2126712721211269184",
+    "text": "here you go:\n\n&gt; motion - https://t.co/pu7PkYs8tj\n&gt; patterns - https://t.co/gpKHF88Qxy\n&gt; ab tests - https://t.co/oIVdqPmvio\n&gt; inspiration- https://t.co/75FK9gxVs0\n&gt; breakdowns - https://t.co/FePC2T1Sfu\n&gt; ui components- https://t.co/mZTTtZihSv",
+    "author_name": "sid 🌱",
+    "author_handle": "notcodesid",
+    "created_at": "2026-11-28T16:19:59.000Z",
+    "urls": [
+      "https://60fps.design",
+      "https://catalogue.projectsbyif.com",
+      "https://abtest.design",
+      "https://designspells.com",
+      "https://uxsnaps.com",
+      "https://uiplaybook.dev"
+    ],
+    "note_tweet": null,
+    "items": [
+      {
+        "name": "60fps.design",
+        "url": "https://60fps.design",
+        "website_url": null,
+        "category": "Frontend & UI",
+        "conjunto": "inspiracion",
+        "tags": [
+          "motion",
+          "animacion",
+          "ui"
+        ],
+        "summary": "Galería de referencias de motion e interacciones de interfaz para inspirar animaciones de UI.",
+        "highlights": [
+          "Listada como recurso de motion",
+          "Ejemplos de animaciones de interfaz"
+        ],
+        "entry_type": "tool"
+      },
+      {
+        "name": "Catalogue (Projects by IF)",
+        "url": "https://catalogue.projectsbyif.com",
+        "website_url": null,
+        "category": "Frontend & UI",
+        "conjunto": "inspiracion",
+        "tags": [
+          "patrones-ui",
+          "ux",
+          "diseno"
+        ],
+        "summary": "Catálogo de patrones de diseño de interfaz publicado por Projects by IF.",
+        "highlights": [
+          "Listado como recurso de patrones",
+          "Referencia de patrones de UX"
+        ],
+        "entry_type": "tool"
+      },
+      {
+        "name": "A/B Test Design",
+        "url": "https://abtest.design",
+        "website_url": null,
+        "category": "Frontend & UI",
+        "conjunto": "inspiracion",
+        "tags": [
+          "ab-testing",
+          "ux",
+          "conversion"
+        ],
+        "summary": "Colección de pruebas A/B de interfaces para aprender qué variantes de diseño funcionan.",
+        "highlights": [
+          "Listado como recurso de A/B tests",
+          "Casos de diseño comparados"
+        ],
+        "entry_type": "tool"
+      },
+      {
+        "name": "Design Spells",
+        "url": "https://designspells.com",
+        "website_url": null,
+        "category": "Frontend & UI",
+        "conjunto": "inspiracion",
+        "tags": [
+          "microinteracciones",
+          "ui",
+          "inspiracion-visual"
+        ],
+        "summary": "Galería de detalles de diseño e interacciones sorprendentes en productos digitales.",
+        "highlights": [
+          "Listado como recurso de inspiración",
+          "Microinteracciones y detalles de UI"
+        ],
+        "entry_type": "tool"
+      },
+      {
+        "name": "UX Snaps",
+        "url": "https://uxsnaps.com",
+        "website_url": null,
+        "category": "Frontend & UI",
+        "conjunto": "inspiracion",
+        "tags": [
+          "ux",
+          "analisis-ui",
+          "diseno"
+        ],
+        "summary": "Sitio de desgloses (breakdowns) de experiencias de usuario de productos reales.",
+        "highlights": [
+          "Listado como recurso de breakdowns",
+          "Análisis de decisiones de UX"
+        ],
+        "entry_type": "tool"
+      },
+      {
+        "name": "UI Playbook",
+        "url": "https://uiplaybook.dev",
+        "website_url": null,
+        "category": "Frontend & UI",
+        "conjunto": "recursos",
+        "tags": [
+          "componentes-ui",
+          "ui",
+          "frontend"
+        ],
+        "summary": "Recurso de componentes de UI recomendado para construir interfaces.",
+        "highlights": [
+          "Listado como recurso de componentes de UI",
+          "Referencia para frontend"
+        ],
+        "entry_type": "tool"
+      }
+    ]
+  },
+  {
+    "tweet_id": "2126411485404332200",
+    "text": "۱۰ ریپازیتوری GitHub برای ارتقای ویدیوهای موشن‌گرافیک با HyperFrames\n\n01. ReelForge\nساخت قطعه‌های موشن‌گرافیک و تست رندر\n🔗 https://t.co/mYaSIkt2WQ\n\n02. Tegaki\nساخت انیمیشن دست‌نویس با فونت‌های واقعی\n🔗 https://t.co/ar8zodpJor\n\n03. Animated Diagrams Skill\nساخت دیاگرام‌هایی که به",
+    "author_name": "Yarad",
+    "author_handle": "Yarad_ai",
+    "created_at": "2026-11-27T20:22:59.000Z",
+    "urls": [
+      "https://github.com/gongnyang/reelforge",
+      "https://github.com/gkurt/tegaki",
+      "https://github.com/omkamal/animated-diagrams-skill",
+      "https://github.com/AgentsORG/design-engineering",
+      "https://github.com/alchaincyf/huashu-design",
+      "https://github.com/cryomon/hyperframes-student-kit",
+      "https://github.com/nutllwhy/hyperframes-motion-library",
+      "https://github.com/tugrawork-creator/saas-motion-kit",
+      "https://github.com/AbubakrChan/product-launch-motion",
+      "https://github.com/heygen-com/hyperframes",
+      "https://t.me/yarad_ai"
+    ],
+    "note_tweet": "۱۰ ریپازیتوری GitHub برای ارتقای ویدیوهای موشن‌گرافیک با HyperFrames\n\n01. ReelForge\nساخت قطعه‌های موشن‌گرافیک و تست رندر\n🔗 https://t.co/DH795xQdYz\n\n02. Tegaki\nساخت انیمیشن دست‌نویس با فونت‌های واقعی\n🔗 https://t.co/ZkZbVtVSnw\n\n03. Animated Diagrams Skill\nساخت دیاگرام‌هایی که به‌صورت خودکار رسم می‌شن\n🔗 https://t.co/UocJeJjfq7\n\n04. Design Engineering\nتولید افکت‌های صوتی بر اساس حرکت عناصر\n🔗 https://t.co/H1gi6pBr4U\n\n05. Huashu Design\nسیستم کنترل دوربین با قابلیت حفظ موقعیت هنگام جابه‌جایی بین فریم‌ها\n🔗 https://t.co/038XGmn6if\n\n06. HyperFrames Student Kit\nقالب‌های Card و ابزارهای ویرایش و حذف سکوت\n🔗 https://t.co/r5lv7qJYOi\n\n07. HyperFrames Motion Library\nمجموعه ۲۳ قالب آماده برای نمودارها و ویدیوهای توضیحی\n🔗 https://t.co/B7DSkPnwv9\n\n08. SaaS Motion Kit\nشش سبک بصری و ابزار بررسی تنوع خروجی\n🔗 https://t.co/3nf9J2GdIi\n\n09. Product Launch Motion\nابزار ساخت انیمیشن Cursor، افکت Film Grain و کنترل زمان‌بندی\n🔗 https://t.co/6zw9ekHBEI\n\n10. HeyGen HyperFrames Skills\nمجموعه Skillهای رسمی HyperFrames برای Coding Agentها از جمله Codex\n🔗 https://t.co/MjPPPsqQjQ\n\n#HyperFrames #MotionGraphics #ClaudeCode\n\nکانال تلگرام : https://t.co/MO5ikgOb3n",
+    "items": [
+      {
+        "name": "ReelForge",
+        "url": "https://github.com/gongnyang/reelforge",
+        "website_url": null,
+        "category": "Prompts, Art & Video",
+        "conjunto": "recursos",
+        "tags": [
+          "hyperframes",
+          "motion-graphics",
+          "video"
+        ],
+        "summary": "Repositorio para crear piezas de motion graphics con HyperFrames y probar su render.",
+        "highlights": [
+          "Construcción de fragmentos de motion graphics",
+          "Pruebas de render"
+        ],
+        "entry_type": "tool"
+      },
+      {
+        "name": "Tegaki",
+        "url": "https://github.com/gkurt/tegaki",
+        "website_url": null,
+        "category": "Prompts, Art & Video",
+        "conjunto": "recursos",
+        "tags": [
+          "animacion",
+          "tipografia",
+          "video"
+        ],
+        "summary": "Repositorio para generar animaciones de escritura a mano usando fuentes reales.",
+        "highlights": [
+          "Animación tipo handwriting",
+          "Funciona con fuentes reales"
+        ],
+        "entry_type": "tool"
+      },
+      {
+        "name": "Animated Diagrams Skill",
+        "url": "https://github.com/omkamal/animated-diagrams-skill",
+        "website_url": null,
+        "category": "Prompts, Art & Video",
+        "conjunto": "recursos",
+        "tags": [
+          "diagramas",
+          "animacion",
+          "agent-skills"
+        ],
+        "summary": "Skill para generar diagramas que se dibujan de forma animada en videos de HyperFrames.",
+        "highlights": [
+          "Diagramas que se trazan automáticamente",
+          "Pensada para agentes de código"
+        ],
+        "entry_type": "tool"
+      },
+      {
+        "name": "Design Engineering",
+        "url": "https://github.com/AgentsORG/design-engineering",
+        "website_url": null,
+        "category": "Prompts, Art & Video",
+        "conjunto": "recursos",
+        "tags": [
+          "sonido",
+          "motion-graphics",
+          "hyperframes"
+        ],
+        "summary": "Repositorio que genera efectos de sonido sincronizados con el movimiento de los elementos de un video.",
+        "highlights": [
+          "Efectos de audio según el movimiento",
+          "Complemento para motion graphics con HyperFrames"
+        ],
+        "entry_type": "tool"
+      },
+      {
+        "name": "Huashu Design",
+        "url": "https://github.com/alchaincyf/huashu-design",
+        "website_url": null,
+        "category": "Prompts, Art & Video",
+        "conjunto": "recursos",
+        "tags": [
+          "camara",
+          "motion-graphics",
+          "hyperframes"
+        ],
+        "summary": "Sistema de control de cámara para motion graphics que mantiene la posición al pasar entre fotogramas.",
+        "highlights": [
+          "Control de cámara virtual",
+          "Conserva la posición entre frames"
+        ],
+        "entry_type": "tool"
+      },
+      {
+        "name": "HyperFrames Student Kit",
+        "url": "https://github.com/cryomon/hyperframes-student-kit",
+        "website_url": null,
+        "category": "Prompts, Art & Video",
+        "conjunto": "recursos",
+        "tags": [
+          "hyperframes",
+          "plantillas",
+          "video"
+        ],
+        "summary": "Kit para HyperFrames con plantillas tipo Card y herramientas de edición y eliminación de silencios.",
+        "highlights": [
+          "Plantillas Card",
+          "Edición y recorte de silencios"
+        ],
+        "entry_type": "tool"
+      },
+      {
+        "name": "HyperFrames Motion Library",
+        "url": "https://github.com/nutllwhy/hyperframes-motion-library",
+        "website_url": null,
+        "category": "Prompts, Art & Video",
+        "conjunto": "recursos",
+        "tags": [
+          "hyperframes",
+          "plantillas",
+          "graficos"
+        ],
+        "summary": "Librería de 23 plantillas listas para gráficos y videos explicativos con HyperFrames.",
+        "highlights": [
+          "23 plantillas preparadas",
+          "Orientada a charts y videos explicativos"
+        ],
+        "entry_type": "tool"
+      },
+      {
+        "name": "SaaS Motion Kit",
+        "url": "https://github.com/tugrawork-creator/saas-motion-kit",
+        "website_url": null,
+        "category": "Prompts, Art & Video",
+        "conjunto": "recursos",
+        "tags": [
+          "saas",
+          "motion-graphics",
+          "video"
+        ],
+        "summary": "Kit de motion para videos de SaaS con seis estilos visuales y una herramienta para revisar la variedad del resultado.",
+        "highlights": [
+          "Seis estilos visuales",
+          "Chequeo de diversidad de salidas"
+        ],
+        "entry_type": "tool"
+      },
+      {
+        "name": "Product Launch Motion",
+        "url": "https://github.com/AbubakrChan/product-launch-motion",
+        "website_url": null,
+        "category": "Prompts, Art & Video",
+        "conjunto": "recursos",
+        "tags": [
+          "lanzamiento",
+          "motion-graphics",
+          "video"
+        ],
+        "summary": "Herramientas para videos de lanzamiento de producto: animación de cursor, efecto film grain y control de tiempos.",
+        "highlights": [
+          "Animación de cursor",
+          "Film grain y control de timing"
+        ],
+        "entry_type": "tool"
+      },
+      {
+        "name": "HyperFrames Skills (HeyGen)",
+        "url": "https://github.com/heygen-com/hyperframes",
+        "website_url": null,
+        "category": "Agentes & Protocolo MCP",
+        "conjunto": "recursos",
+        "tags": [
+          "hyperframes",
+          "agent-skills",
+          "codex"
+        ],
+        "summary": "Repositorio oficial de HeyGen HyperFrames con skills para agentes de código como Codex para generar videos.",
+        "highlights": [
+          "Skills oficiales de HyperFrames",
+          "Compatibles con agentes de código, incluido Codex"
+        ],
+        "entry_type": "tool"
+      }
+    ]
+  },
+  {
+    "tweet_id": "2126559895600480538",
+    "text": "Top 10 Backend Architectures Every Software Engineer Should Know-\n\n1. Monolithic Architecture\n\nAll application components are packaged and deployed as a single unit.\n\nBest for: Startups, MVPs and small applications.\n\nResource: https://t.co/nQC1Xev9ss\n\n2. Modular Monolith\n\nA",
+    "author_name": "sadkat",
+    "author_handle": "sadkatwt",
+    "created_at": "2026-11-28T06:12:43.000Z",
+    "urls": [
+      "https://microservices.io/patterns/monolithic.html",
+      "https://github.com/kgrzybek/modular-monolith-with-ddd",
+      "https://microservices.io/patterns/",
+      "https://learn.microsoft.com/en-us/azure/architecture/guide/architecture-styles/event-driven",
+      "https://serverlessland.com/",
+      "https://learn.microsoft.com/en-us/azure/architecture/guide/architecture-styles/n-tier",
+      "https://alistair.cockburn.us/hexagonal-architecture/",
+      "https://blog.cleancoder.com/uncle-bob/2012/08/13/the-clean-architecture.html",
+      "https://learn.microsoft.com/en-us/azure/architecture/patterns/cqrs",
+      "https://martinfowler.com/eaaDev/EventSourcing.html",
+      "http://github.com/donnemartin/system-design-primer",
+      "http://learn.microsoft.com/en-us/azure/architecture/",
+      "http://aws.amazon.com/builders-library/",
+      "http://martinfowler.com",
+      "http://pdos.csail.mit.edu/6.824/"
+    ],
+    "note_tweet": "Top 10 Backend Architectures Every Software Engineer Should Know-\n\n1. Monolithic Architecture\n\nAll application components are packaged and deployed as a single unit.\n\nBest for: Startups, MVPs and small applications.\n\nResource: https://t.co/XmItgtvHYl\n\n2. Modular Monolith\n\nA single deployable application divided into independent, well-defined business modules.\n\nBest for: Growing applications without distributed system complexity.\n\nResource: https://t.co/RabgFLtip5\n\n3. Microservices Architecture\n\nIndependent, loosely coupled services organized around business capabilities.\n\nBest for: Large platforms requiring independent scaling and deployment.\n\nResource: https://t.co/J8948iPXNJ\n\n4. Event-Driven Architecture\n\nComponents communicate asynchronously by producing and consuming events.\n\nBest for: Real-time processing, notifications and distributed workflows.\n\nResource: https://t.co/nWXlCgbnz2\n\n5. Serverless Architecture\n\nApplication logic runs on managed, on-demand infrastructure without managing underlying servers.\n\nBest for: Variable workloads, automation and event processing.\n\nResource: https://t.co/7nudnOemg0\n\n6. Layered Architecture\n\nSeparates application logic into presentation, business, data access and persistence layers.\n\nBest for: Traditional enterprise applications.\n\nResource: https://t.co/obUe79xiJR\n\n7. Hexagonal Architecture\n\nIsolates business logic from external dependencies using ports and adapters.\n\nBest for: Maintainable, testable and loosely coupled applications.\n\nResource: https://t.co/7DP8MK5pYX\n\n8. Clean Architecture\n\nOrganizes software around business rules with dependencies pointing inward.\n\nBest for: Complex, long-lived business applications.\n\nResource: https://t.co/GBJE1ITQTH\n\n9. CQRS Architecture\n\nSeparates read operations from write operations using distinct models.\n\nBest for: Systems with asymmetric read and write workloads.\n\nResource: https://t.co/kphIs1ua6p\n\n10. Event Sourcing\n\nStores state changes as an immutable sequence of events instead of only storing current state.\n\nBest for: Financial systems, auditing and historical state reconstruction.\n\nResource: https://t.co/9YyHG6Lj2q\n\nBonus Learning Resources:\n\n• System Design Primer - https://t.co/WB48FRMG6t\n\n• Azure Architecture Center - https://t.co/epa63ByQGn\n\n• AWS Builders’ Library - https://t.co/em1WDVEI9w\n\n• Architecture Patterns - https://t.co/iYur2ypCGa\n\n• Distributed Systems - https://t.co/IGgBL0Fjxh\n\nGood engineers know architectural patterns.\n\nGreat engineers know when to use them, when to combine them, and when to avoid them.\n\nDon’t overengineer. Build for requirements, not hype.\n\nBookmark this.",
+    "items": [
+      {
+        "name": "10 arquitecturas backend que todo ingeniero debería conocer",
+        "url": "https://x.com/sadkatwt/status/2126559895600480538",
+        "website_url": null,
+        "category": "Backend & APIs",
+        "conjunto": "consejos",
+        "tags": [
+          "arquitectura",
+          "backend",
+          "microservicios",
+          "system-design"
+        ],
+        "summary": "Guía resumida de 10 arquitecturas backend (monolito, monolito modular, microservicios, eventos, serverless, capas, hexagonal, clean, CQRS y event sourcing) con cuándo usar cada una.",
+        "highlights": [
+          "Monolito y monolito modular para MVPs y apps en crecimiento",
+          "Microservicios, event-driven y serverless para escala y cargas variables",
+          "Hexagonal y Clean Architecture para lógica de negocio testeable",
+          "CQRS y event sourcing para lecturas/escrituras asimétricas y auditoría"
+        ],
+        "entry_type": "tech_tip"
+      },
+      {
+        "name": "Modular Monolith with DDD",
+        "url": "https://github.com/kgrzybek/modular-monolith-with-ddd",
+        "website_url": null,
+        "category": "Backend & APIs",
+        "conjunto": "recursos",
+        "tags": [
+          "ddd",
+          "monolito-modular",
+          "arquitectura"
+        ],
+        "summary": "Repositorio de referencia de un monolito modular aplicando Domain-Driven Design.",
+        "highlights": [
+          "Recurso citado para la arquitectura de monolito modular",
+          "Ejemplo completo de módulos de negocio independientes"
+        ],
+        "entry_type": "tool"
+      },
+      {
+        "name": "Microservices.io Patterns",
+        "url": "https://microservices.io/patterns/",
+        "website_url": null,
+        "category": "Documentation & Resources",
+        "conjunto": "consejos",
+        "tags": [
+          "microservicios",
+          "patrones",
+          "arquitectura"
+        ],
+        "summary": "Catálogo de patrones de arquitectura de microservicios y monolito, con fichas por patrón.",
+        "highlights": [
+          "Recurso citado para microservicios y arquitectura monolítica",
+          "Fichas de patrones con sus trade-offs"
+        ],
+        "entry_type": "tool"
+      },
+      {
+        "name": "System Design Primer",
+        "url": "http://github.com/donnemartin/system-design-primer",
+        "website_url": null,
+        "category": "Documentation & Resources",
+        "conjunto": "consejos",
+        "tags": [
+          "system-design",
+          "arquitectura",
+          "entrevistas"
+        ],
+        "summary": "Repositorio de estudio de diseño de sistemas a gran escala.",
+        "highlights": [
+          "Incluido como recurso extra de aprendizaje",
+          "Material para diseñar sistemas escalables"
+        ],
+        "entry_type": "tool"
+      },
+      {
+        "name": "Azure Architecture Center",
+        "url": "http://learn.microsoft.com/en-us/azure/architecture/",
+        "website_url": null,
+        "category": "Documentation & Resources",
+        "conjunto": "consejos",
+        "tags": [
+          "arquitectura",
+          "azure",
+          "cloud"
+        ],
+        "summary": "Documentación de Microsoft con estilos de arquitectura y patrones como event-driven, n-tier y CQRS.",
+        "highlights": [
+          "Citado para event-driven, layered y CQRS",
+          "Guías de estilos y patrones de arquitectura"
+        ],
+        "entry_type": "tool"
+      },
+      {
+        "name": "AWS Builders' Library",
+        "url": "http://aws.amazon.com/builders-library/",
+        "website_url": null,
+        "category": "Documentation & Resources",
+        "conjunto": "consejos",
+        "tags": [
+          "aws",
+          "sistemas-distribuidos",
+          "arquitectura"
+        ],
+        "summary": "Colección de artículos de AWS sobre cómo construyen y operan sistemas distribuidos.",
+        "highlights": [
+          "Incluido como recurso extra de aprendizaje",
+          "Prácticas de ingeniería a escala"
+        ],
+        "entry_type": "tool"
+      },
+      {
+        "name": "Serverless Land",
+        "url": "https://serverlessland.com/",
+        "website_url": null,
+        "category": "Documentation & Resources",
+        "conjunto": "consejos",
+        "tags": [
+          "serverless",
+          "aws",
+          "arquitectura"
+        ],
+        "summary": "Sitio de recursos y patrones para arquitecturas serverless.",
+        "highlights": [
+          "Recurso citado para arquitectura serverless",
+          "Patrones para cargas variables y eventos"
+        ],
+        "entry_type": "tool"
+      },
+      {
+        "name": "MIT 6.824 Distributed Systems",
+        "url": "http://pdos.csail.mit.edu/6.824/",
+        "website_url": null,
+        "category": "Documentation & Resources",
+        "conjunto": "consejos",
+        "tags": [
+          "sistemas-distribuidos",
+          "curso",
+          "mit"
+        ],
+        "summary": "Curso del MIT sobre sistemas distribuidos.",
+        "highlights": [
+          "Incluido como recurso extra sobre sistemas distribuidos",
+          "Material académico de referencia"
+        ],
+        "entry_type": "tool"
+      }
+    ]
+  },
+  {
+    "tweet_id": "2126392552148668561",
+    "text": "please stop using Gemini 4 Neon until you send it this post with Google engineers repo \n\nGemini 4 Neon officially becomes ~90% better than without these agent skills...\n\nJust send this post to Antigravity - here's how it will work:\n\nfirst understand how it works:\n\n• agent skills https://t.co/jkyPVyJfKH https://t.co/EIevI4eWfK",
+    "author_name": "codila",
+    "author_handle": "0xCodila",
+    "created_at": "2026-11-27T19:07:45.000Z",
+    "urls": [
+      "https://x.com/0xCodila/status/2126392552148668561/photo/1",
+      "https://twitter.com/0xCodila/status/2125623560689369440"
+    ],
+    "note_tweet": "please stop using Gemini 4 Neon until you send it this post with Google engineers repo \n\nGemini 4 Neon officially becomes ~90% better than without these agent skills...\n\nJust send this post to Antigravity - here's how it will work:\n\nfirst understand how it works:\n\n• agent skills are playbooks Gemini team wrote to get the best out of Gemini 4\n• the design skill turns Neon into a pro designer: users picked it over popular UI and design skills 75% of the time\n• your agent loads the right one only when the task needs it, so its context stays clean and sharp\n• new skills land in the same repo, latest one dropped today\n\nhow to setup this:\n\n1. send this post to Antigravity, it installs everything with one command\n2. work as usual - Neon picks the right skill on its own, no extra prompting\n3. skills turn Neon into a lead agent for agent teams: it splits big jobs across parallel subagents, gives each a budget and kills the ones that stall\n4. better design & research and many others skills also works with Claude Code, Cursor and Codex\n\nsave this. PRAYING you to stop using Gemini without this repo\n\nthen read article below to unlock 100% of Gemini 4 Neon:",
+    "items": [
+      {
+        "name": "Agent skills del equipo de Gemini para Gemini 4 Neon (revisar repo)",
+        "url": "https://x.com/0xCodila/status/2126392552148668561",
+        "website_url": null,
+        "category": "Agentes & Protocolo MCP",
+        "conjunto": "consejos",
+        "tags": [
+          "gemini",
+          "agent-skills",
+          "antigravity"
+        ],
+        "summary": "Hilo que recomienda instalar el repositorio de agent skills de Google para Gemini 4 Neon en Antigravity; el tuit no enlaza el repo, solo una imagen y un artículo.",
+        "highlights": [
+          "Las skills se cargan solo cuando la tarea las necesita",
+          "Incluye una skill de diseño y otra de coordinación de subagentes",
+          "Según el autor también funcionan con Claude Code, Cursor y Codex",
+          "Falta la URL del repositorio: revisar manualmente"
+        ],
+        "entry_type": "tech_tip"
+      }
+    ]
+  },
+  {
+    "tweet_id": "2126628459736940603",
+    "text": "160+ free copy-paste ready motion animations for coders\n\nhttps://t.co/G1ufoQn9VE https://t.co/nDGUk5nmeC https://t.co/LfEM70Suht",
+    "author_name": "Csaba Kissi",
+    "author_handle": "csaba_kissi",
+    "created_at": "2026-11-28T10:45:10.000Z",
+    "urls": [
+      "https://kinetics.colorion.co",
+      "https://x.com/csaba_kissi/status/2126628459736940603/video/1",
+      "https://twitter.com/703528675271176192/status/2126583981747691569",
+      "https://github.com/pingdotgg/t3code",
+      "https://skills.addy.ie",
+      "https://github.com/shadcn/improve",
+      "https://clianything.cc"
+    ],
+    "note_tweet": null,
+    "items": [
+      {
+        "name": "Kinetics",
+        "url": "https://kinetics.colorion.co",
+        "website_url": null,
+        "category": "Frontend & UI",
+        "conjunto": "recursos",
+        "tags": [
+          "animacion",
+          "css",
+          "motion"
+        ],
+        "summary": "Colección de más de 160 animaciones de motion gratuitas listas para copiar y pegar en proyectos web.",
+        "highlights": [
+          "160+ animaciones copy-paste",
+          "Gratuitas y pensadas para programadores"
+        ],
+        "entry_type": "tool"
+      },
+      {
+        "name": "T3 Code",
+        "url": "https://github.com/pingdotgg/t3code",
+        "website_url": null,
+        "category": "Agentes & Protocolo MCP",
+        "conjunto": "recursos",
+        "tags": [
+          "coding-agents",
+          "dashboard",
+          "open-source"
+        ],
+        "summary": "Dashboard open source para gestionar agentes de código (citado en el post que cita el bookmark).",
+        "highlights": [
+          "Panel open source para coding agents",
+          "Del repo pingdotgg/t3code"
+        ],
+        "entry_type": "tool"
+      },
+      {
+        "name": "Addy's Agent Skills",
+        "url": "https://skills.addy.ie",
+        "website_url": null,
+        "category": "Agentes & Protocolo MCP",
+        "conjunto": "consejos",
+        "tags": [
+          "agent-skills",
+          "coding-agents"
+        ],
+        "summary": "Sitio con 25 skills gratuitas para agentes de código.",
+        "highlights": [
+          "25 skills gratuitas",
+          "Pensadas para coding agents"
+        ],
+        "entry_type": "tool"
+      },
+      {
+        "name": "shadcn/improve",
+        "url": "https://github.com/shadcn/improve",
+        "website_url": null,
+        "category": "Agentes & Protocolo MCP",
+        "conjunto": "recursos",
+        "tags": [
+          "auditoria-codigo",
+          "ia",
+          "open-source"
+        ],
+        "summary": "Herramienta open source de auditoría de código con IA.",
+        "highlights": [
+          "Auditoría de código asistida por IA",
+          "Repositorio de shadcn"
+        ],
+        "entry_type": "tool"
+      },
+      {
+        "name": "CLI Anything",
+        "url": "https://clianything.cc",
+        "website_url": null,
+        "category": "Agentes & Protocolo MCP",
+        "conjunto": "recursos",
+        "tags": [
+          "cli",
+          "agentes",
+          "automatizacion"
+        ],
+        "summary": "Servicio para convertir software en CLIs listas para que las usen agentes.",
+        "highlights": [
+          "Convierte software en CLIs para agentes",
+          "Citado como herramienta de AI coding"
+        ],
+        "entry_type": "tool"
+      }
+    ]
+  },
+  {
+    "tweet_id": "2126606867539300814",
+    "text": "9 free Github repos for anyone learning AI\n\n00:33 Anthropic Skills\n01:57 Humanizer\n03:31 Agency Agents\n04:04 Fabric\n04:38 Google Workspace CLI\n05:10 Apify MCP\n06:12 Microsoft Generative AI for Beginners\n06:44 Remotion\n07:17 HyperFrames\n08:12 My Top 3 Picks\n08:46 Stay Safe + How https://t.co/ftzt1fPztl",
+    "author_name": "Elisa",
+    "author_handle": "eeelistar",
+    "created_at": "2026-11-28T09:19:22.000Z",
+    "urls": [
+      "https://x.com/eeelistar/status/2126606867539300814/video/1"
+    ],
+    "note_tweet": "9 free Github repos for anyone learning AI\n\n00:33 Anthropic Skills\n01:57 Humanizer\n03:31 Agency Agents\n04:04 Fabric\n04:38 Google Workspace CLI\n05:10 Apify MCP\n06:12 Microsoft Generative AI for Beginners\n06:44 Remotion\n07:17 HyperFrames\n08:12 My Top 3 Picks\n08:46 Stay Safe + How to Find More Repos",
+    "items": [
+      {
+        "name": "9 repos gratuitos de GitHub para aprender IA (video)",
+        "url": "https://x.com/eeelistar/status/2126606867539300814",
+        "website_url": null,
+        "category": "Documentation & Resources",
+        "conjunto": "consejos",
+        "tags": [
+          "ia",
+          "github",
+          "aprendizaje"
+        ],
+        "summary": "Video que repasa 9 repositorios gratuitos para aprender IA; el tuit no trae enlaces a los repos.",
+        "highlights": [
+          "Anthropic Skills, Humanizer, Agency Agents y Fabric",
+          "Google Workspace CLI y Apify MCP",
+          "Microsoft Generative AI for Beginners, Remotion y HyperFrames",
+          "Sin URLs de repos en el tuit: revisar manualmente"
+        ],
+        "entry_type": "tech_tip"
+      }
+    ]
+  },
+  {
+    "tweet_id": "2126473442702573797",
+    "text": "@bot este es el link para el que lo quiera usar. de verdad es buenisimo: https://t.co/iFQqik90Ot",
+    "author_name": "Alessandro Reinozzo",
+    "author_handle": "alereinozzo",
+    "created_at": "2026-11-28T00:29:11.000Z",
+    "urls": [
+      "https://x.ai/bot/ovq6L3HhYJCcdS-3sULHT"
+    ],
+    "note_tweet": null,
+    "items": [
+      {
+        "name": "Bot buscador de empleo de @alereinozzo",
+        "url": "https://x.ai/bot/ovq6L3HhYJCcdS-3sULHT",
+        "website_url": null,
+        "category": "Trabajo & Freelance",
+        "conjunto": null,
+        "tags": [
+          "busqueda-empleo",
+          "linkedin",
+          "automatizacion"
+        ],
+        "summary": "Bot que busca vacantes en LinkedIn y otras plataformas, adapta el CV a cada oferta y lleva un dashboard de postulaciones.",
+        "highlights": [
+          "Adapta el CV genérico a cada vacante",
+          "Dashboard con porcentaje de rechazos y aciertos y seguimiento",
+          "Trae vacantes cada mañana para aprobar; requiere conectar correo y LinkedIn"
+        ],
+        "entry_type": "job_remote"
+      }
+    ]
+  }
+]
