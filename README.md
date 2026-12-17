@@ -2,7 +2,7 @@
 
 > Colección curada en **3 apartados esenciales** (Herramientas, Consejos Técnicos y Trabajo Remoto/Freelance) y clasificada por **Conjuntos** (📦 Recursos, 💡 Inspiración, 🚀 Producto y 🧠 Consejos) descubiertos en **X/Twitter**, sincronizados automáticamente con notas individuales de **Obsidian** y un catálogo interactivo con IA.
 
-[![Herramientas](https://img.shields.io/badge/🛠️_Herramientas-1342-blue?style=for-the-badge)]()
+[![Herramientas](https://img.shields.io/badge/🛠️_Herramientas-1343-blue?style=for-the-badge)]()
 [![Consejos](https://img.shields.io/badge/💡_Consejos-47-8E75C2?style=for-the-badge)]()
 [![Trabajo Remoto](https://img.shields.io/badge/💼_Trabajo_Remoto-83-0284C7?style=for-the-badge)]()
 [![Obsidian Ready](https://img.shields.io/badge/Obsidian-Segundo_Cerebro-7C3AED?style=for-the-badge&logo=obsidian)]()
@@ -11,13 +11,13 @@
 
 ## 📑 Los 3 Apartados del Toolkit
 
-- [🛠️ Apartado 1: Herramientas de Desarrollo](#-apartado-1-herramientas--repositorios-de-software-1342) (1342)
+- [🛠️ Apartado 1: Herramientas de Desarrollo](#-apartado-1-herramientas--repositorios-de-software-1343) (1343)
 - [💡 Apartado 2: Consejos Técnicos & Buenas Prácticas](#-apartado-2-consejos-técnicos--buenas-prácticas-47) (47)
 - [💼 Apartado 3: Trabajo Remoto & Freelance](#-apartado-3-trabajo-remoto--oportunidades-freelance-83) (83)
 
 ---
 
-## 🛠️ Apartado 1: Herramientas & Repositorios de Software (1342)
+## 🛠️ Apartado 1: Herramientas & Repositorios de Software (1343)
 
 > Bibliotecas, utilidades CLI, herramientas de desarrollo, devtools, productos técnicos y hardware guardados desde X.
 
@@ -2152,7 +2152,10 @@
 - **[Cursor Plugins](https://github.com/cursor/plugins)** `🧠 Consejos` (`🏢 Cursor`) (`💰 Gratis`) ⭐ **15,035** [𝕏 Tweet](https://x.com/csaba_kissi/status/2116071103206724053) `🟡 Por probar`  
   Colección de plugins de codificación asistida por IA para la plataforma Cursor, diseñados para mejorar la productividad del desarrollador con funcionalidades inteligentes. [📝 Ver ficha](content/tools/cursor-plugins.md) `#ai` `#coding` `#plugins` `#ia` `#desarrollo` `#typescript` `#gratis`
 
-### 🤖 Agentes & Protocolo MCP (161)
+### 🤖 Agentes & Protocolo MCP (162)
+
+- **[Monid LinkedIn API](https://monid.ai/lp/free-linkedin-api)** `🚀 Producto` (`🏢 Adrián`) [𝕏 Tweet](https://x.com/adrifinance/status/2133275335613645269) `🟡 Por probar`  
+  API gratuita de Monid para que un agente de IA busque en LinkedIn y lea perfiles públicos completos; útil para bots que automatizan la búsqueda de empleo o prospección. [📝 Ver ficha](content/tools/monid-linkedin-api.md) `#agentes-ia` `#linkedin` `#api` `#scraping` `#busqueda-empleo`
 
 - **[Plumb](https://github.com/Exploit-Garbage/Plumb)** `📦 Recursos` (`🏢 0xMarioNawfal`) [𝕏 Tweet](https://x.com/RoundtableSpace/status/2132570069095899578) `🟡 Por probar`  
   Sistema multiagente autónomo de investigación de vulnerabilidades 0-day en software autoalojado de código cerrado, con verificación de RCE en vivo. [📝 Ver ficha](content/tools/plumb.md) `#seguridad` `#multiagente` `#python`
